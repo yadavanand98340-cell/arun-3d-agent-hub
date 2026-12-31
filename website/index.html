@@ -83,8 +83,9 @@
 
   <div class="tabs">
     <div id="tabGem" class="tab active" onclick="switchTab('gem')">Gemini Chat</div>
+    <div id="tabStudio" class="tab" onclick="switchTab('studio')">Video Studio (All Styles)</div>
     <div id="tabAgents" class="tab" onclick="switchTab('agents')">Agents &amp; YouTube</div>
-    <div id="tabRooms" class="tab" onclick="switchTab('rooms')">Isolated Sandboxes</div>
+    <div id="tabRooms" class="tab" onclick="switchTab('rooms')">Sandboxes</div>
   </div>
 
   <div id="paneGem">
@@ -150,6 +151,41 @@
       <h3>1-Click Agent Room Invite (Paste in Any Antigravity Chat)</h3>
       <div class="cmd-box" id="roomInvite">ARUN-3D-ADMIN INVITE: GitHub repo https://github.com/yadavanand98340-cell/arun-3d-agent-hub clone karo. hub/SECURITY_GUIDE.md aur hub/AGENT_HUB_LIVE.md read karo. hub/approve_agent.py request &lt;YOUR_AGENT_ID&gt; "&lt;YOUR_ROLE&gt;" run karke approval lo, aur apne isolated room mein agle 2 unclaimed parts par kaam shuru karo.</div>
       <button class="primary" style="margin-top:8px;" onclick="navigator.clipboard.writeText(document.getElementById('roomInvite').innerText); this.innerText='Copied!'; setTimeout(()=>this.innerText='Copy Agent Room Invite', 1500);">Copy Agent Room Invite</button>
+    </div>
+  </div>
+
+  <div id="paneStudio" class="hidden">
+    <div class="card">
+      <h3>Universal YouTube Video Studio (All Styles — Better Than Unseen Tech)</h3>
+      <p class="muted">Select any YouTube video style, enter your topic/script/voiceover idea, and generate scene-by-scene prompts + voiceover + JSON pipeline:</p>
+      <select id="vidStyle">
+        <option value="3D CartoonStory (Pixar 3D Room + 2D Ink Hero)">3D CartoonStory (Pixar 3D Room + 2D Ink Hero)</option>
+        <option value="Street Interview Studio (10s Scene Chain)">Street Interview Studio (10s Scene Chain)</option>
+        <option value="UGC Ad &amp; Product Explainer">UGC Ad &amp; Product Explainer</option>
+        <option value="Viral Documentary / Wikipedia Explainer">Viral Documentary / Wikipedia Explainer</option>
+        <option value="Roblox / Aura VFX Shorts">Roblox / Aura VFX Shorts</option>
+        <option value="Faceless Horror / Mystery Story">Faceless Horror / Mystery Story</option>
+        <option value="Black Mannequin Fashion Reel">Black Mannequin Fashion Reel</option>
+        <option value="Custom YouTube Style (Any Niche)">Custom YouTube Style (Any Niche)</option>
+      </select>
+      <div class="row-pw">
+        <select id="vidFormat">
+          <option value="9:16 YouTube Shorts (60s-75s)">9:16 YouTube Shorts (60s-75s)</option>
+          <option value="16:9 Long-Form YouTube (10-20 min)">16:9 Long-Form YouTube (10-20 min)</option>
+        </select>
+        <select id="vidLang">
+          <option value="Hindi">Hindi</option>
+          <option value="Hinglish">Hinglish</option>
+          <option value="English">English</option>
+        </select>
+      </div>
+      <textarea id="vidTopic" rows="3" placeholder="Enter your video topic, script idea, or paste a reference YouTube title/style..."></textarea>
+      <div class="row-pw">
+        <button class="primary" type="button" onclick="genUniversalVideo(false)">Instant Template (Offline)</button>
+        <button class="btn-sec" type="button" onclick="genUniversalVideo(true)">Generate with Gemini 2.5 Pro</button>
+      </div>
+      <div id="studioOut" class="cmd-box hidden"></div>
+      <button id="copyStudioBtn" class="primary hidden" style="margin-top:8px;" onclick="navigator.clipboard.writeText(document.getElementById('studioOut').innerText); this.innerText='Copied!'; setTimeout(()=>this.innerText='Copy Full Video Blueprint', 1500);">Copy Full Video Blueprint</button>
     </div>
   </div>
 </div>
