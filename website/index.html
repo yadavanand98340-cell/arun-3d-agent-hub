@@ -15,13 +15,15 @@
     --accent: #ffd34d;
     --green: #3ddc97;
     --blue: #4ea8de;
-    --purple: #a78bfa;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
   body { background: var(--bg); color: var(--text); padding: 18px; line-height: 1.5; }
   .wrap { max-width: 1120px; margin: 0 auto; }
-  .lock-box { max-width: 440px; margin: 70px auto; background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 24px; text-align: center; }
-  .lock-box input, select { width: 100%; padding: 11px 14px; margin: 12px 0 10px; border-radius: 8px; border: 1px solid var(--border); background: #070a12; color: var(--text); font-size: 15px; }
+  .lock-box { max-width: 440px; margin: 40px auto; background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 22px; text-align: center; }
+  .lock-box input, select { width: 100%; padding: 11px 14px; margin: 10px 0; border-radius: 8px; border: 1px solid var(--border); background: #070a12; color: var(--text); font-size: 15px; }
+  .row-pw { display: flex; gap: 8px; align-items: center; }
+  .row-pw input { flex: 1; }
+  .btn-sec { background: #1e2942; color: var(--text); border: 1px solid var(--border); padding: 10px 12px; border-radius: 8px; cursor: pointer; font-size: 13px; margin-top: 0; }
   .header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; padding-bottom: 16px; border-bottom: 1px solid var(--border); margin-bottom: 20px; }
   .badge { background: rgba(255,211,77,0.15); color: var(--accent); border: 1px solid rgba(255,211,77,0.4); padding: 4px 12px; border-radius: 999px; font-size: 13px; font-weight: 700; }
   .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; margin-bottom: 18px; }
@@ -31,7 +33,8 @@
   .tag.done { background: rgba(61,220,151,0.18); color: var(--green); }
   .muted { color: var(--muted); font-size: 13px; }
   .cmd-box { background: #070a12; border: 1px solid var(--border); border-radius: 10px; padding: 14px; font-family: ui-monospace, monospace; font-size: 12.5px; color: #c7d5eb; white-space: pre-wrap; margin-top: 10px; }
-  button { background: var(--accent); color: #111; border: none; padding: 9px 16px; border-radius: 8px; font-weight: 700; cursor: pointer; margin-top: 8px; }
+  button.primary { background: var(--accent); color: #111; border: none; padding: 10px 18px; border-radius: 8px; font-weight: 700; cursor: pointer; margin-top: 8px; width: 100%; font-size: 15px; }
+  .link-btn { background: none; border: none; color: var(--blue); cursor: pointer; font-size: 13px; margin-top: 12px; text-decoration: underline; }
   table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 13px; }
   th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); }
   th { color: var(--muted); font-weight: 600; }
@@ -44,8 +47,21 @@
 <div id="lockScreen" class="lock-box">
   <h2 style="font-size:20px; margin-bottom:6px;">ARUN-3D-ADMIN Hub</h2>
   <p class="muted">Private Multi-Agent Workspace &bull; Search-Blocked (noindex)</p>
-  <input id="pwInput" type="password" placeholder="Enter Admin Password" onkeydown="if(event.key==='Enter') unlock();" />
-  <button onclick="unlock()">Unlock Hub</button>
+  <div id="loginView">
+    <div class="row-pw">
+      <input id="pwInput" type="password" placeholder="Enter Admin Password" onkeydown="if(event.key==='Enter') unlock();" />
+      <button class="btn-sec" type="button" onclick="toggleEye()">Show</button>
+    </div>
+    <button class="primary" onclick="unlock()">Unlock Hub</button>
+    <button class="link-btn" type="button" onclick="showReset()">Forgot / Reset Password?</button>
+  </div>
+  <div id="resetView" class="hidden">
+    <p class="muted" style="margin-top:8px;">Enter Recovery Code (<code>ARUN-3D-ADMIN</code>) and set a new password:</p>
+    <input id="recInput" type="text" placeholder="Recovery Code (ARUN-3D-ADMIN)" />
+    <input id="newPwInput" type="password" placeholder="New Password" />
+    <button class="primary" onclick="doReset()">Save New Password</button>
+    <button class="link-btn" type="button" onclick="hideReset()">Back to Login</button>
+  </div>
   <p id="err" class="muted" style="color:#ff6b6b; margin-top:10px;"></p>
 </div>
 
@@ -62,15 +78,15 @@
     <h3>Join Any Agent (From Any Account — Zero Drive Access Needed)</h3>
     <p class="muted">Share repo <code>yadavanand98340-cell/arun-3d-agent-hub</code> with another account or paste this command in any Antigravity chat:</p>
     <div class="cmd-box" id="joinCmd">ARUN-3D-ADMIN: GitHub repo yadavanand98340-cell/arun-3d-agent-hub clone karo aur hub/AGENT_HUB_LIVE.md read karo. Main Admin hoon. Apna Agent Name hub/project_notes.json mein register karo, agle 2 unclaimed parts claim karke build, Whisper sync-verify aur render karo, aur reports GitHub par push karo.</div>
-    <button onclick="navigator.clipboard.writeText(document.getElementById('joinCmd').innerText); this.innerText='Copied!'; setTimeout(()=>this.innerText='Copy Join Command', 1500);">Copy Join Command</button>
+    <button class="primary" style="width:auto;" onclick="navigator.clipboard.writeText(document.getElementById('joinCmd').innerText); this.innerText='Copied!'; setTimeout(()=>this.innerText='Copy Join Command', 1500);">Copy Join Command</button>
   </div>
 
   <div class="card">
     <h3>YouTube Content Studio (Auto-Generate Title, Description &amp; Thumbnail Prompt)</h3>
-    <p class="muted">Select any Part (1–29) of 3D CartoonStory Hindi ("The Extra Floor") to copy ready-to-upload YouTube Shorts metadata:</p>
+    <p class="muted">Select any Part (1–29) of 3D CartoonStory Hindi ("The Extra Floor"):</p>
     <select id="partSel" onchange="genYT()"></select>
     <div class="cmd-box" id="ytOut"></div>
-    <button onclick="navigator.clipboard.writeText(document.getElementById('ytOut').innerText); this.innerText='Copied!'; setTimeout(()=>this.innerText='Copy YouTube Metadata', 1500);">Copy YouTube Metadata</button>
+    <button class="primary" style="width:auto;" onclick="navigator.clipboard.writeText(document.getElementById('ytOut').innerText); this.innerText='Copied!'; setTimeout(()=>this.innerText='Copy YouTube Metadata', 1500);">Copy YouTube Metadata</button>
   </div>
 
   <div class="card">
@@ -100,20 +116,91 @@
 </div>
 
 <script>
-const TARGET_HASH = "34184fe31db42dadc642c0dda51b0e39220068565d9aaa3e2d5e0ae8aacdbd0f";
-async function sha256(str) {
-  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(str));
-  return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, "0")).join("");
+// Pure-JS SHA-256 (works offline, in file://, and in sandboxed iframes without crypto.subtle)
+function sha256(ascii) {
+  function rightRotate(value, amount) { return (value >>> amount) | (value << (32 - amount)); }
+  var mathPow = Math.pow, maxWord = mathPow(2, 32), lengthProperty = 'length';
+  var i, j, result = '', words = [], asciiBitLength = ascii[lengthProperty] * 8;
+  var hash = sha256.h = sha256.h || [], k = sha256.k = sha256.k || [], primeCounter = k[lengthProperty];
+  var isComposite = {};
+  for (var candidate = 2; primeCounter < 64; candidate++) {
+    if (!isComposite[candidate]) {
+      for (i = 0; i < 313; i += candidate) isComposite[i] = candidate;
+      hash[primeCounter] = (mathPow(candidate, .5) * maxWord) | 0;
+      k[primeCounter++] = (mathPow(candidate, 1 / 3) * maxWord) | 0;
+    }
+  }
+  ascii += '\x80';
+  while (ascii[lengthProperty] % 64 - 56) ascii += '\x00';
+  for (i = 0; i < ascii[lengthProperty]; i++) {
+    j = ascii.charCodeAt(i);
+    if (j >> 8) return;
+    words[i >> 2] |= j << ((3 - i) % 4) * 8;
+  }
+  words[words[lengthProperty]] = ((asciiBitLength / maxWord) | 0);
+  words[words[lengthProperty]] = (asciiBitLength);
+  for (j = 0; j < words[lengthProperty];) {
+    var w = words.slice(j, j += 16), oldHash = hash;
+    hash = hash.slice(0, 8);
+    for (i = 0; i < 64; i++) {
+      var w15 = w[i - 15], w2 = w[i - 2];
+      var a = hash[0], e = hash[4];
+      var temp1 = hash[7] + (rightRotate(e, 6) ^ rightRotate(e, 11) ^ rightRotate(e, 25))
+        + ((e & hash[5]) ^ ((~e) & hash[6])) + k[i]
+        + (w[i] = (i < 16) ? w[i] : (w[i - 16] + (rightRotate(w15, 7) ^ rightRotate(w15, 18) ^ (w15 >>> 3)) + w[i - 7] + (rightRotate(w2, 17) ^ rightRotate(w2, 19) ^ (w2 >>> 10))) | 0);
+      var temp2 = (rightRotate(a, 2) ^ rightRotate(a, 13) ^ rightRotate(a, 22)) + ((a & hash[1]) ^ (a & hash[2]) ^ (hash[1] & hash[2]));
+      hash = [(temp1 + temp2) | 0].concat(hash);
+      hash[4] = (hash[4] + temp1) | 0;
+    }
+    for (i = 0; i < 8; i++) hash[i] = (hash[i] + oldHash[i]) | 0;
+  }
+  for (i = 0; i < 8; i++) {
+    for (j = 3; j + 1; j--) {
+      var b = (hash[i] >> (j * 8)) & 255;
+      result += ((b < 16) ? 0 : '') + b.toString(16);
+    }
+  }
+  return result;
 }
-async function unlock() {
+
+const DEFAULT_HASH = "34184fe31db42dadc642c0dda51b0e39220068565d9aaa3e2d5e0ae8aacdbd0f";
+const RECOVERY_HASH = "95a29c140e6a3228ef1f4a562c0b7a78e67e3801b1cbcb77f70b8e578be3e906";
+function getTargetHash() {
+  try { return localStorage.getItem("arun_hub_hash") || DEFAULT_HASH; } catch(e) { return DEFAULT_HASH; }
+}
+function toggleEye() {
+  const inp = document.getElementById("pwInput");
+  inp.type = inp.type === "password" ? "text" : "password";
+}
+function showReset() {
+  document.getElementById("loginView").classList.add("hidden");
+  document.getElementById("resetView").classList.remove("hidden");
+  document.getElementById("err").innerText = "";
+}
+function hideReset() {
+  document.getElementById("resetView").classList.add("hidden");
+  document.getElementById("loginView").classList.remove("hidden");
+  document.getElementById("err").innerText = "";
+}
+function doReset() {
+  const rec = document.getElementById("recInput").value.trim();
+  const np = document.getElementById("newPwInput").value.trim();
+  if (rec !== "ARUN-3D-ADMIN") { document.getElementById("err").innerText = "Wrong recovery code."; return; }
+  if (!np) { document.getElementById("err").innerText = "Enter a new password."; return; }
+  try { localStorage.setItem("arun_hub_hash", sha256(np)); } catch(e) {}
+  document.getElementById("err").style.color = "#3ddc97";
+  document.getElementById("err").innerText = "Password updated! Please log in.";
+  hideReset();
+}
+function unlock() {
   const val = document.getElementById("pwInput").value.trim();
-  const h = await sha256(val);
-  if (h === TARGET_HASH) {
+  if (sha256(val) === getTargetHash()) {
     document.getElementById("lockScreen").classList.add("hidden");
     document.getElementById("mainApp").classList.remove("hidden");
     initYT();
   } else {
-    document.getElementById("err").innerText = "Wrong password.";
+    document.getElementById("err").style.color = "#ff6b6b";
+    document.getElementById("err").innerText = "Wrong password. Try again or click Forgot Password.";
   }
 }
 function initYT() {
