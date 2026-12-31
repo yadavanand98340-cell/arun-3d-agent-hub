@@ -90,6 +90,18 @@
   </div>
 
   <div class="card">
+    <h3>Gemini AI Assistant (Your Private API Key — Saved Only in Your Browser)</h3>
+    <p class="muted">Never paste your API key in chat. Enter your Gemini API key here (stored only in your browser <code>localStorage</code>) to chat with Gemini anytime, even if Antigravity credits run out:</p>
+    <div class="row-pw" style="margin-top:8px;">
+      <input id="gemKey" type="password" placeholder="Paste Gemini API Key (saved locally in browser)" />
+      <button class="btn-sec" type="button" onclick="saveGemKey()">Save Key</button>
+    </div>
+    <input id="gemPrompt" type="text" placeholder="Ask Gemini to improve website, write Hindi script, or generate YouTube tags..." onkeydown="if(event.key==='Enter') askGemini();" />
+    <button class="primary" style="width:auto;" onclick="askGemini()">Ask Gemini</button>
+    <div id="gemOut" class="cmd-box hidden"></div>
+  </div>
+
+  <div class="card">
     <h3>Active Real Antigravity Agents (14 Total: 13 Local + 1 Partner)</h3>
     <table>
       <thead><tr><th>Agent Name / Role</th><th>Real Agent ID</th><th>Assigned Parts</th><th>Status</th></tr></thead>
@@ -226,6 +238,36 @@ Agar subah uthte hi aapke ghar mein ek rahasyamayi naya floor aa jaye toh kya ho
 
 GOOGLE FLOW THUMBNAIL PROMPT (9:16):
 Pixar-inspired sunny 3D diorama room with a shocked 2D ink-outlined boy (spiky orange hair, yellow raincoat, teal scarf, freckles, thick dark indigo outlines) staring at a glowing floating "FL ${p}" floor plaque, dramatic lighting, vibrant colors, no text clutter.`;
+}
+function saveGemKey() {
+  const k = document.getElementById("gemKey").value.trim();
+  if (!k) return;
+  try { localStorage.setItem("arun_gemini_key", k); } catch(e) {}
+  const out = document.getElementById("gemOut");
+  out.classList.remove("hidden");
+  out.innerText = "Gemini API Key saved locally in your browser (never sent to GitHub or chat).";
+}
+async function askGemini() {
+  let key = document.getElementById("gemKey").value.trim();
+  if (!key) { try { key = localStorage.getItem("arun_gemini_key") || ""; } catch(e) {} }
+  const prompt = document.getElementById("gemPrompt").value.trim();
+  const out = document.getElementById("gemOut");
+  out.classList.remove("hidden");
+  if (!key) { out.innerText = "Please paste your Gemini API Key and click Save Key first."; return; }
+  if (!prompt) { out.innerText = "Please enter a question or instruction for Gemini."; return; }
+  out.innerText = "Thinking...";
+  try {
+    const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(key)}`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }] })
+    });
+    const data = await res.json();
+    const reply = data?.candidates?.[0]?.content?.parts?.[0]?.text || JSON.stringify(data, null, 2);
+    out.innerText = reply;
+  } catch (err) {
+    out.innerText = "Error calling Gemini API: " + err.message;
+  }
 }
 </script>
 </body>
