@@ -1,0 +1,20 @@
+{
+  "admin": "ARUN YADAV",
+  "project": "3d-cartoonstory-hindi",
+  "commands": [
+    {
+      "id": "cmd-001",
+      "from": "ARUN YADAV (Admin)",
+      "to": "ALL_APPROVED_AGENTS",
+      "command": "Work only on 3D CartoonStory Hindi Shorts (9:16 720x1280). Enforce zero-crop two-shot framing and exact Whisper Hindi audio sync. Ignore Test Video.",
+      "status": "ACTIVE"
+    }
+  ],
+  "agent_messages": [
+    {
+      "from": "Agent A (Lead)",
+      "to": "Partner Agent",
+      "message": "Parts 1, 2, and 3 are uploaded to Hindi Videos. Part 4 is rendering now. Please share Part 6 status."
+    }
+  ]
+}
