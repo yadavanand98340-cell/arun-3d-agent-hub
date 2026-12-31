@@ -262,9 +262,64 @@ function unlock() {
 }
 function switchTab(t) {
   document.getElementById("tabGem").classList.toggle("active", t === "gem");
+  document.getElementById("tabStudio").classList.toggle("active", t === "studio");
   document.getElementById("tabAgents").classList.toggle("active", t === "agents");
+  document.getElementById("tabRooms").classList.toggle("active", t === "rooms");
   document.getElementById("paneGem").classList.toggle("hidden", t !== "gem");
+  document.getElementById("paneStudio").classList.toggle("hidden", t !== "studio");
   document.getElementById("paneAgents").classList.toggle("hidden", t !== "agents");
+  document.getElementById("paneRooms").classList.toggle("hidden", t !== "rooms");
+}
+async function genUniversalVideo(useAI) {
+  const style = document.getElementById("vidStyle").value;
+  const fmt = document.getElementById("vidFormat").value;
+  const lang = document.getElementById("vidLang").value;
+  const topic = document.getElementById("vidTopic").value.trim() || "Mystery of the Secret 13th Floor";
+  const out = document.getElementById("studioOut");
+  const copyBtn = document.getElementById("copyStudioBtn");
+  out.classList.remove("hidden");
+  copyBtn.classList.remove("hidden");
+  if (!useAI) {
+    out.innerText =
+`=== UNIVERSAL VIDEO BLUEPRINT (OFFLINE TEMPLATE) ===
+STYLE: ${style}
+FORMAT: ${fmt} | LANGUAGE: ${lang}
+TOPIC: ${topic}
+
+[SCENE 1: HOOK (0.0s - 2.5s)]
+- Voiceover (${lang}): "Kya hoga agar ${topic} sach ho jaye?!"
+- Visual Prompt: Extreme close-up dramatic angle, ${style}, vibrant contrast, fast zoom-in, whoosh + boom SFX.
+
+[SCENE 2: ESCALATION (2.5s - 25.0s)]
+- Voiceover (${lang}): Build tension with 1.5s fast cuts, numbers counter, and clear character reactions.
+- Visual Prompt: Medium two-shot + 3D environment props, zero cropped subjects, dynamic camera push.
+
+[SCENE 3: TWIST & CLIFFHANGER (25.0s - End)]
+- Voiceover (${lang}): Reveal unexpected twist + "Agle part ke liye Subscribe karein!"
+- Visual Prompt: Dark vignette + golden pop-in text "WAIT FOR PART 2!" + riser + boom SFX.
+
+NEXT STEP: Paste this blueprint into any active Antigravity agent chat (with ARUN-3D-ADMIN) to render the final MP4.`;
+    return;
+  }
+  let key = document.getElementById("gemKey").value.trim();
+  if (!key) { try { key = localStorage.getItem("arun_gemini_key") || ""; } catch(e) {} }
+  if (!key || !key.startsWith("AIza")) {
+    out.innerText = "Gemini AI mode ke liye pehle Gemini Chat tab mein valid 'AIza...' API Key Save karein (ya Offline Template button use karein).";
+    return;
+  }
+  out.innerText = "Generating complete scene-by-scene blueprint with Gemini...";
+  const prompt = `Create a complete viral YouTube video production blueprint.\nStyle: ${style}\nFormat: ${fmt}\nLanguage: ${lang}\nTopic/Idea: ${topic}\nInclude:\n1. Viral Hook & Full Voiceover Script\n2. Scene-by-Scene Visual Prompts (every 1.5-3s cut, camera preset, SFX)\n3. YouTube Title, Description & Hashtags.`;
+  try {
+    const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(key)}`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }] })
+    });
+    const data = await res.json();
+    out.innerText = data?.candidates?.[0]?.content?.parts?.[0]?.text || ("Error: " + (data?.error?.message || "Failed"));
+  } catch (e) {
+    out.innerText = "Network Error: " + e.message;
+  }
 }
 function addMsg(role, txt) {
   const log = document.getElementById("chatLog");
