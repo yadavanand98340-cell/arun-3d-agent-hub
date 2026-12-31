@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>ARUN-3D-ADMIN — Private Multi-Agent Hub</title>
+<style>
+  :root {
+    --bg: #0b0f19;
+    --card: #131a2a;
+    --border: #232f4b;
+    --text: #e6edf7;
+    --muted: #8b9bb4;
+    --accent: #ffd34d;
+    --green: #3ddc97;
+    --blue: #4ea8de;
+    --purple: #a78bfa;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+  body { background: var(--bg); color: var(--text); padding: 18px; line-height: 1.5; }
+  .wrap { max-width: 1120px; margin: 0 auto; }
+  .lock-box { max-width: 440px; margin: 70px auto; background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 24px; text-align: center; }
+  .lock-box input, select { width: 100%; padding: 11px 14px; margin: 12px 0 10px; border-radius: 8px; border: 1px solid var(--border); background: #070a12; color: var(--text); font-size: 15px; }
+  .header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; padding-bottom: 16px; border-bottom: 1px solid var(--border); margin-bottom: 20px; }
+  .badge { background: rgba(255,211,77,0.15); color: var(--accent); border: 1px solid rgba(255,211,77,0.4); padding: 4px 12px; border-radius: 999px; font-size: 13px; font-weight: 700; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; margin-bottom: 18px; }
+  .card h3 { font-size: 15px; margin-bottom: 8px; }
+  .tag { font-size: 11px; padding: 2px 8px; border-radius: 6px; font-weight: 600; display: inline-block; }
+  .tag.run { background: rgba(78,168,222,0.18); color: var(--blue); }
+  .tag.done { background: rgba(61,220,151,0.18); color: var(--green); }
+  .muted { color: var(--muted); font-size: 13px; }
+  .cmd-box { background: #070a12; border: 1px solid var(--border); border-radius: 10px; padding: 14px; font-family: ui-monospace, monospace; font-size: 12.5px; color: #c7d5eb; white-space: pre-wrap; margin-top: 10px; }
+  button { background: var(--accent); color: #111; border: none; padding: 9px 16px; border-radius: 8px; font-weight: 700; cursor: pointer; margin-top: 8px; }
+  table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 13px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); }
+  th { color: var(--muted); font-weight: 600; }
+  code { font-family: ui-monospace, monospace; font-size: 12px; color: #9ecbff; }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+
+<div id="lockScreen" class="lock-box">
+  <h2 style="font-size:20px; margin-bottom:6px;">ARUN-3D-ADMIN Hub</h2>
+  <p class="muted">Private Multi-Agent Workspace &bull; Search-Blocked (noindex)</p>
+  <input id="pwInput" type="password" placeholder="Enter Admin Password" onkeydown="if(event.key==='Enter') unlock();" />
+  <button onclick="unlock()">Unlock Hub</button>
+  <p id="err" class="muted" style="color:#ff6b6b; margin-top:10px;"></p>
+</div>
+
+<div id="mainApp" class="wrap hidden">
+  <div class="header">
+    <div>
+      <h1 style="font-size:22px;">ARUN-3D-ADMIN — Private GitHub Multi-Agent Hub</h1>
+      <p class="muted">Repo: <code>yadavanand98340-cell/arun-3d-agent-hub</code> (Private) &bull; Zero Drive Access for Subagents</p>
+    </div>
+    <span class="badge">ADMIN: ARUN YADAV</span>
+  </div>
+
+  <div class="card">
+    <h3>Join Any Agent (From Any Account — Zero Drive Access Needed)</h3>
+    <p class="muted">Share repo <code>yadavanand98340-cell/arun-3d-agent-hub</code> with another account or paste this command in any Antigravity chat:</p>
+    <div class="cmd-box" id="joinCmd">ARUN-3D-ADMIN: GitHub repo yadavanand98340-cell/arun-3d-agent-hub clone karo aur hub/AGENT_HUB_LIVE.md read karo. Main Admin hoon. Apna Agent Name hub/project_notes.json mein register karo, agle 2 unclaimed parts claim karke build, Whisper sync-verify aur render karo, aur reports GitHub par push karo.</div>
+    <button onclick="navigator.clipboard.writeText(document.getElementById('joinCmd').innerText); this.innerText='Copied!'; setTimeout(()=>this.innerText='Copy Join Command', 1500);">Copy Join Command</button>
+  </div>
+
+  <div class="card">
+    <h3>YouTube Content Studio (Auto-Generate Title, Description &amp; Thumbnail Prompt)</h3>
+    <p class="muted">Select any Part (1–29) of 3D CartoonStory Hindi ("The Extra Floor") to copy ready-to-upload YouTube Shorts metadata:</p>
+    <select id="partSel" onchange="genYT()"></select>
+    <div class="cmd-box" id="ytOut"></div>
+    <button onclick="navigator.clipboard.writeText(document.getElementById('ytOut').innerText); this.innerText='Copied!'; setTimeout(()=>this.innerText='Copy YouTube Metadata', 1500);">Copy YouTube Metadata</button>
+  </div>
+
+  <div class="card">
+    <h3>Active Real Antigravity Agents (14 Total: 13 Local + 1 Partner)</h3>
+    <table>
+      <thead><tr><th>Agent Name / Role</th><th>Real Agent ID</th><th>Assigned Parts</th><th>Status</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Agent A (Lead Coordinator)</strong></td><td><code>1ef4f916-7642-4e61-af3e-10b97ba0ee84</code></td><td>Part 1 (Uploaded) &amp; Part 2</td><td><span class="tag run">RENDERING PART 2</span></td></tr>
+        <tr><td><strong>Partner Agent (Other Account)</strong></td><td><code>Drive Sync</code></td><td>Part 5 (Uploaded) &amp; Part 6</td><td><span class="tag done">PART 5 UPLOADED</span></td></tr>
+        <tr><td><strong>Builder &amp; Anti-Repeat Engineer</strong></td><td><code>41df7ea86904af6390340193ec053b83</code></td><td>Builder Upgrade</td><td><span class="tag done">COMPLETED</span></td></tr>
+        <tr><td><strong>Hindi Voice-Sync Auditor</strong></td><td><code>4dffa37b58ea67d3bc1fa206b6539031</code></td><td>Lines 1–60 Whisper Patch</td><td><span class="tag done">COMPLETED</span></td></tr>
+        <tr><td><strong>Parts 3 &amp; 4 Specialist</strong></td><td><code>eceb2fe92280103c0894203e509030e9</code></td><td>Part 3 &amp; Part 4</td><td><span class="tag done">BUILT &amp; VERIFIED</span></td></tr>
+        <tr><td><strong>Parts 7 &amp; 8 Specialist</strong></td><td><code>01dcc460dbf696164050854041dad9bf</code></td><td>Part 7 &amp; Part 8</td><td><span class="tag done">BUILT &amp; VERIFIED</span></td></tr>
+        <tr><td><strong>Parts 9 &amp; 10 Specialist</strong></td><td><code>bcb71de54c9f8146545a15525c6352c4</code></td><td>Part 9 &amp; Part 10</td><td><span class="tag done">BUILT &amp; VERIFIED</span></td></tr>
+        <tr><td><strong>Parts 11 &amp; 12 Specialist</strong></td><td><code>b4f0fcf8de9f1c1c5f3d7ee6b4251691</code></td><td>Part 11 &amp; Part 12</td><td><span class="tag done">BUILT &amp; VERIFIED</span></td></tr>
+        <tr><td><strong>Parts 13 &amp; 14 Specialist</strong></td><td><code>fa9b96dbaff7a64838ffebb585c9913d</code></td><td>Part 13 &amp; Part 14</td><td><span class="tag done">BUILT &amp; VERIFIED</span></td></tr>
+        <tr><td><strong>Parts 15 &amp; 16 Specialist</strong></td><td><code>7e9edcd25bd1c993ad3154c5f2c7e552</code></td><td>Part 15 &amp; Part 16</td><td><span class="tag done">BUILT &amp; VERIFIED</span></td></tr>
+        <tr><td><strong>Parts 17 &amp; 18 Specialist</strong></td><td><code>59070a81873bc059c036ac4a0559d109</code></td><td>Part 17 &amp; Part 18</td><td><span class="tag done">BUILT &amp; VERIFIED</span></td></tr>
+        <tr><td><strong>Parts 19 &amp; 20 Specialist</strong></td><td><code>de07c62e403d2d38e270bfd887f73296</code></td><td>Part 19 &amp; Part 20</td><td><span class="tag done">BUILT &amp; VERIFIED</span></td></tr>
+        <tr><td><strong>Parts 21 &amp; 22 Specialist</strong></td><td><code>f0568b278f7e6bb8043c5bc6df004276</code></td><td>Part 21 &amp; Part 22</td><td><span class="tag done">BUILT &amp; VERIFIED</span></td></tr>
+        <tr><td><strong>Parts 23 &amp; 24 Specialist</strong></td><td><code>35cca5414c27222643737aedb9ae0ed2</code></td><td>Part 23 &amp; Part 24</td><td><span class="tag done">BUILT &amp; VERIFIED</span></td></tr>
+        <tr><td><strong>Parts 25 &amp; 26 Specialist</strong></td><td><code>d2fc7498cff9ea7ebee18502cb196f2a</code></td><td>Part 25 &amp; Part 26</td><td><span class="tag done">BUILT &amp; VERIFIED</span></td></tr>
+        <tr><td><strong>Parts 27–29 Finale Specialist</strong></td><td><code>521b3f5121eabae97974548d217b2df1</code></td><td>Part 27, Part 28 &amp; Part 29</td><td><span class="tag done">BUILT &amp; VERIFIED</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<script>
+const TARGET_HASH = "34184fe31db42dadc642c0dda51b0e39220068565d9aaa3e2d5e0ae8aacdbd0f";
+async function sha256(str) {
+  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(str));
+  return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, "0")).join("");
+}
+async function unlock() {
+  const val = document.getElementById("pwInput").value.trim();
+  const h = await sha256(val);
+  if (h === TARGET_HASH) {
+    document.getElementById("lockScreen").classList.add("hidden");
+    document.getElementById("mainApp").classList.remove("hidden");
+    initYT();
+  } else {
+    document.getElementById("err").innerText = "Wrong password.";
+  }
+}
+function initYT() {
+  const sel = document.getElementById("partSel");
+  if (sel.options.length > 0) return;
+  for (let i = 1; i <= 29; i++) {
+    const o = document.createElement("option");
+    o.value = i;
+    o.text = `Part ${String(i).padStart(2, '0')} — What If Your House Had an Extra Floor? (Hindi 3D Short)`;
+    sel.appendChild(o);
+  }
+  genYT();
+}
+function genYT() {
+  const p = document.getElementById("partSel").value || 1;
+  document.getElementById("ytOut").innerText =
+`TITLE:
+Ek Raat Mein Ghar Mein Naya Floor Ban Gaya?! 😱 (Part ${p}) #shorts #hindikahani
+
+DESCRIPTION:
+Agar subah uthte hi aapke ghar mein ek rahasyamayi naya floor aa jaye toh kya hoga? Dekhiye Part ${p} is viral 3D Cartoon Story ka! Agle part ke liye Subscribe karein!
+#3dcartoon #hindistory #whatif #youtubeshorts #viralshorts #animation
+
+GOOGLE FLOW THUMBNAIL PROMPT (9:16):
+Pixar-inspired sunny 3D diorama room with a shocked 2D ink-outlined boy (spiky orange hair, yellow raincoat, teal scarf, freckles, thick dark indigo outlines) staring at a glowing floating "FL ${p}" floor plaque, dramatic lighting, vibrant colors, no text clutter.`;
+}
+</script>
+</body>
+</html>

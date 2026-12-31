@@ -1,0 +1,1932 @@
+[
+ {
+  "l": 250,
+  "insert": {
+   "k": "clock",
+   "from": 12.0,
+   "to": 18.0,
+   "t": "6 HOURS LEFT",
+   "bgc": [
+    "#ffe0cc",
+    "#e8926d"
+   ]
+  }
+ },
+ {
+  "l": 251,
+  "set": "oakpark",
+  "cam": {
+   "p": "wide",
+   "a": -4,
+   "move": "drift"
+  },
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     0.5,
+     -0.3
+    ],
+    "f": "l",
+    "do": "hold",
+    "hold": {
+     "k": "cardboard_fact",
+     "s": 1.25
+    },
+    "ex": "grin"
+   },
+   {
+    "c": "you",
+    "at": [
+     -0.6,
+     -0.3
+    ],
+    "f": "r",
+    "do": "wave",
+    "ex": "happy"
+   }
+  ]
+ },
+ {
+  "l": 251,
+  "set": "oakpark",
+  "cam": {
+   "p": "two",
+   "a": 4,
+   "move": "drift",
+   "on": 1
+  },
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     0.5,
+     -0.3
+    ],
+    "f": "l",
+    "do": "hold",
+    "hold": {
+     "k": "cardboard_fact",
+     "s": 1.25
+    },
+    "ex": "happy"
+   },
+   {
+    "c": "you",
+    "at": [
+     -0.6,
+     -0.3
+    ],
+    "f": "r",
+    "do": "wave",
+    "ex": "grin"
+   }
+  ],
+  "at": 0.333
+ },
+ {
+  "l": 251,
+  "set": "oakpark",
+  "cam": {
+   "p": "face",
+   "a": 4,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     0.5,
+     -0.3
+    ],
+    "f": "l",
+    "do": "hold",
+    "hold": {
+     "k": "cardboard_fact",
+     "s": 1.25
+    },
+    "ex": "happy"
+   },
+   {
+    "c": "you",
+    "at": [
+     -0.6,
+     -0.3
+    ],
+    "f": "r",
+    "do": "wave",
+    "ex": "grin"
+   }
+  ],
+  "at": 0.667
+ },
+ {
+  "l": 252,
+  "set": "oakpark",
+  "cam": {
+   "p": "wide",
+   "a": 5,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.4,
+     -0.2
+    ],
+    "f": "r",
+    "ex": "wow"
+   }
+  ],
+  "crowd": {
+   "n": 6,
+   "area": [
+    0.4,
+    2.2,
+    -0.8,
+    0.2
+   ],
+   "f": "l",
+   "do": [
+    "stand",
+    "wave"
+   ],
+   "ex": [
+    "happy",
+    "neutral"
+   ],
+   "kind": "adults"
+  }
+ },
+ {
+  "l": 253,
+  "set": "oakpark",
+  "cam": {
+   "p": "two",
+   "a": -4,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.2
+    ],
+    "f": "r",
+    "do": "point",
+    "ex": "happy"
+   },
+   {
+    "c": "coach",
+    "at": [
+     0.7,
+     -0.2
+    ],
+    "f": "l",
+    "do": "stand",
+    "hold": "bottle",
+    "ex": "grin"
+   }
+  ]
+ },
+ {
+  "l": 254,
+  "set": "oakpark",
+  "cam": {
+   "p": "close",
+   "a": 5
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.2
+    ],
+    "f": "r",
+    "do": "cheer",
+    "ex": "happy",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 255,
+  "set": "oakpark",
+  "cam": {
+   "p": "close",
+   "on": 0,
+   "a": -4
+  },
+  "who": [
+   {
+    "c": "coach",
+    "at": [
+     0.7,
+     -0.2
+    ],
+    "f": "l",
+    "ex": "proud",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 256,
+  "set": "oakpark",
+  "cam": {
+   "p": "two",
+   "a": 0,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.2
+    ],
+    "f": "r",
+    "ex": "bored",
+    "still": 1
+   },
+   {
+    "c": "coach",
+    "at": [
+     0.7,
+     -0.2
+    ],
+    "f": "l",
+    "ex": "grin",
+    "still": 1
+   }
+  ]
+ },
+ {
+  "l": 257,
+  "set": "oakpark",
+  "cam": {
+   "p": "face",
+   "a": -5
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.2
+    ],
+    "f": "r",
+    "ex": "panic",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 258,
+  "set": "oakpark",
+  "cam": {
+   "p": "close",
+   "on": 0,
+   "a": 5,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "coach",
+    "at": [
+     0.7,
+     -0.2
+    ],
+    "f": "l",
+    "do": "shrug",
+    "ex": "soft",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 259,
+  "set": "oakpark",
+  "cam": {
+   "p": "wide",
+   "a": -4,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.2
+    ],
+    "f": "c",
+    "do": "facepalm",
+    "ex": "tired"
+   }
+  ]
+ },
+ {
+  "l": 260,
+  "set": "oakpark",
+  "cam": {
+   "p": "medium",
+   "a": 6,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.4,
+     -0.2
+    ],
+    "f": "r",
+    "ex": "bored"
+   }
+  ],
+  "crowd": {
+   "n": 4,
+   "area": [
+    0.6,
+    2.0,
+    -0.8,
+    0.2
+   ],
+   "f": "l",
+   "do": [
+    "stand"
+   ],
+   "ex": [
+    "happy"
+   ],
+   "kind": "adults"
+  }
+ },
+ {
+  "l": 261,
+  "set": "oakpark",
+  "cam": {
+   "p": "close",
+   "a": -5
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.4,
+     -0.2
+    ],
+    "f": "c",
+    "ex": "bored",
+    "still": 1
+   }
+  ]
+ },
+ {
+  "l": 262,
+  "set": "oakpark",
+  "cam": {
+   "p": "face",
+   "a": 4
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.4,
+     -0.2
+    ],
+    "f": "c",
+    "ex": "angry",
+    "still": 1
+   }
+  ]
+ },
+ {
+  "l": 263,
+  "set": "oakpark",
+  "cam": {
+   "p": "close",
+   "a": -6,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.4,
+     -0.2
+    ],
+    "f": "c",
+    "do": "facepalm",
+    "ex": "tired"
+   }
+  ]
+ },
+ {
+  "l": 264,
+  "set": "oakpark",
+  "cam": {
+   "p": "medium",
+   "a": 5,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.4,
+     -0.2
+    ],
+    "f": "c",
+    "do": "fists",
+    "ex": "panic",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 264,
+  "set": "oakpark",
+  "cam": {
+   "p": "close",
+   "a": -5,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.4,
+     -0.2
+    ],
+    "f": "c",
+    "do": "fists",
+    "ex": "shock",
+    "talk": true
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 265,
+  "set": "oakpark",
+  "cam": {
+   "p": "full",
+   "a": -6
+  },
+  "who": [
+   {
+    "c": "marsh",
+    "at": [
+     1.5,
+     -0.2
+    ],
+    "f": "l",
+    "do": "walk",
+    "to": [
+     0.5,
+     -0.2
+    ],
+    "ex": "neutral"
+   }
+  ]
+ },
+ {
+  "l": 265,
+  "set": "oakpark",
+  "cam": {
+   "p": "close",
+   "a": 6,
+   "move": "creep"
+  },
+  "who": [
+   {
+    "c": "marsh",
+    "at": [
+     1.5,
+     -0.2
+    ],
+    "f": "l",
+    "do": "walk",
+    "to": [
+     0.5,
+     -0.2
+    ],
+    "ex": "suspicious"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 266,
+  "set": "oakpark",
+  "cam": {
+   "p": "close",
+   "a": 4
+  },
+  "who": [
+   {
+    "c": "marsh",
+    "at": [
+     0.5,
+     -0.2
+    ],
+    "f": "lc",
+    "do": "hold",
+    "hold": "cup",
+    "ex": "strain"
+   }
+  ]
+ },
+ {
+  "l": 266,
+  "set": "oakpark",
+  "cam": {
+   "p": "face",
+   "a": -4,
+   "move": "drift"
+  },
+  "who": [
+   {
+    "c": "marsh",
+    "at": [
+     0.5,
+     -0.2
+    ],
+    "f": "lc",
+    "do": "hold",
+    "hold": "cup",
+    "ex": "strain"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 267,
+  "set": "oakpark",
+  "cam": {
+   "p": "two",
+   "a": -4,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.2
+    ],
+    "f": "r",
+    "ex": "wow"
+   },
+   {
+    "c": "marsh",
+    "at": [
+     0.6,
+     -0.2
+    ],
+    "f": "l",
+    "hold": "cup",
+    "ex": "neutral",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 268,
+  "set": "oakpark",
+  "cam": {
+   "p": "close",
+   "a": 6,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.2
+    ],
+    "f": "r",
+    "do": "pray",
+    "ex": "panic",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 269,
+  "set": "oakpark",
+  "cam": {
+   "p": "medium",
+   "on": 0,
+   "a": -5,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "marsh",
+    "at": [
+     0.5,
+     -0.2
+    ],
+    "f": "lc",
+    "do": "whisper",
+    "ex": "soft"
+   }
+  ]
+ },
+ {
+  "l": 269,
+  "set": "oakpark",
+  "cam": {
+   "p": "close",
+   "on": 0,
+   "a": 5,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "marsh",
+    "at": [
+     0.5,
+     -0.2
+    ],
+    "f": "lc",
+    "do": "whisper",
+    "ex": "sad"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 270,
+  "set": "oakpark",
+  "cam": {
+   "p": "face",
+   "on": 0,
+   "a": 3,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "marsh",
+    "at": [
+     0.5,
+     -0.2
+    ],
+    "f": "lc",
+    "ex": "soft",
+    "talk": true,
+    "still": 1
+   }
+  ]
+ },
+ {
+  "l": 270,
+  "set": "oakpark",
+  "cam": {
+   "p": "close",
+   "on": 0,
+   "a": -3,
+   "move": "creep"
+  },
+  "who": [
+   {
+    "c": "marsh",
+    "at": [
+     0.5,
+     -0.2
+    ],
+    "f": "lc",
+    "ex": "sad",
+    "talk": true,
+    "still": 1
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 271,
+  "set": "oakpark",
+  "cam": {
+   "p": "face",
+   "a": -5
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.2
+    ],
+    "f": "r",
+    "ex": "shock",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 272,
+  "set": "oakpark",
+  "cam": {
+   "p": "close",
+   "on": 0,
+   "a": 4
+  },
+  "who": [
+   {
+    "c": "marsh",
+    "at": [
+     0.5,
+     -0.2
+    ],
+    "f": "lc",
+    "ex": "happy",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 272,
+  "set": "oakpark",
+  "cam": {
+   "p": "face",
+   "on": 0,
+   "a": -4,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "marsh",
+    "at": [
+     0.5,
+     -0.2
+    ],
+    "f": "lc",
+    "ex": "grin",
+    "talk": true
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 273,
+  "set": "oakpark",
+  "cam": {
+   "p": "wide",
+   "a": -8,
+   "move": "pull"
+  },
+  "shake": 0.14,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.2
+    ],
+    "f": "c",
+    "do": "cheer",
+    "ex": "wow"
+   },
+   {
+    "c": "marsh",
+    "at": [
+     0.5,
+     -0.2
+    ],
+    "f": "c",
+    "do": "stand",
+    "ex": "proud"
+   }
+  ],
+  "over": [
+   {
+    "k": "sparkle",
+    "at": 0.2
+   },
+   {
+    "k": "label",
+    "t": "FLOOR 38!",
+    "at": 0.2
+   }
+  ],
+  "sfx": [
+   [
+    "whoosh-medium-soft",
+    0.1,
+    0.75
+   ]
+  ]
+ },
+ {
+  "l": 274,
+  "insert": {
+   "k": "dial",
+   "from": 39,
+   "to": 38,
+   "max": 50,
+   "suf": " FL",
+   "t": "IT WORKED!",
+   "bgc": [
+    "#c8f5df",
+    "#68c79c"
+   ]
+  }
+ },
+ {
+  "l": 275,
+  "set": "oakpark",
+  "cam": {
+   "p": "wide",
+   "a": 4
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.2
+    ],
+    "f": "c",
+    "do": "cheer",
+    "ex": "laugh"
+   }
+  ],
+  "crowd": {
+   "n": 6,
+   "area": [
+    -2.0,
+    2.0,
+    -0.9,
+    0.1
+   ],
+   "f": "c",
+   "do": [
+    "cheer"
+   ],
+   "ex": [
+    "happy",
+    "laugh"
+   ],
+   "kind": "adults"
+  }
+ },
+ {
+  "l": 276,
+  "set": "oakpark",
+  "cam": {
+   "p": "close",
+   "a": -5,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     0.2,
+     -0.2
+    ],
+    "f": "c",
+    "do": "jump",
+    "ex": "laugh",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 276,
+  "set": "oakpark",
+  "cam": {
+   "p": "face",
+   "a": 5,
+   "move": "drift"
+  },
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     0.2,
+     -0.2
+    ],
+    "f": "c",
+    "do": "jump",
+    "ex": "grin",
+    "talk": true
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 277,
+  "set": "oakpark",
+  "cam": {
+   "p": "wide",
+   "a": -6,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.2
+    ],
+    "f": "r",
+    "ex": "shock"
+   }
+  ],
+  "props": [
+   {
+    "k": "truck",
+    "at": [
+     -4.0,
+     0.8
+    ],
+    "to": [
+     1.5,
+     0.8
+    ],
+    "rot": 0,
+    "c": "#2f6cd9"
+   }
+  ]
+ },
+ {
+  "l": 277,
+  "set": "oakpark",
+  "cam": {
+   "p": "medium",
+   "a": 6,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.2
+    ],
+    "f": "r",
+    "ex": "panic"
+   }
+  ],
+  "props": [
+   {
+    "k": "truck",
+    "at": [
+     -4.0,
+     0.8
+    ],
+    "to": [
+     1.5,
+     0.8
+    ],
+    "rot": 0,
+    "c": "#2f6cd9"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 278,
+  "set": "oakpark",
+  "cam": {
+   "p": "two",
+   "a": 5,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "reporter",
+    "at": [
+     0.7,
+     -0.2
+    ],
+    "f": "l",
+    "do": "run",
+    "hold": {
+     "k": "mic",
+     "s": 1.25
+    },
+    "ex": "grin"
+   },
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.2
+    ],
+    "f": "r",
+    "ex": "panic"
+   }
+  ]
+ },
+ {
+  "l": 278,
+  "set": "oakpark",
+  "cam": {
+   "p": "close",
+   "a": -5,
+   "move": "pull",
+   "on": 1
+  },
+  "who": [
+   {
+    "c": "reporter",
+    "at": [
+     0.7,
+     -0.2
+    ],
+    "f": "l",
+    "do": "run",
+    "hold": {
+     "k": "mic",
+     "s": 1.25
+    },
+    "ex": "happy"
+   },
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.2
+    ],
+    "f": "r",
+    "ex": "shock"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 279,
+  "set": "oakpark",
+  "cam": {
+   "p": "close",
+   "on": 0,
+   "a": -4
+  },
+  "who": [
+   {
+    "c": "reporter",
+    "at": [
+     0.6,
+     -0.2
+    ],
+    "f": "l",
+    "hold": "mic",
+    "ex": "happy",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 279,
+  "set": "oakpark",
+  "cam": {
+   "p": "face",
+   "on": 0,
+   "a": 4,
+   "move": "hold"
+  },
+  "who": [
+   {
+    "c": "reporter",
+    "at": [
+     0.6,
+     -0.2
+    ],
+    "f": "l",
+    "hold": "mic",
+    "ex": "grin",
+    "talk": true
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 280,
+  "set": "oakpark",
+  "cam": {
+   "p": "two",
+   "a": 4,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "reporter",
+    "at": [
+     0.6,
+     -0.2
+    ],
+    "f": "l",
+    "hold": "mic",
+    "ex": "grin",
+    "talk": true
+   },
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.2
+    ],
+    "f": "r",
+    "ex": "panic"
+   }
+  ]
+ },
+ {
+  "l": 281,
+  "set": "oakpark",
+  "cam": {
+   "p": "wide",
+   "a": -5,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.8,
+     -0.2
+    ],
+    "f": "r",
+    "ex": "shock"
+   }
+  ],
+  "crowd": {
+   "n": 6,
+   "area": [
+    0.4,
+    2.2,
+    -0.9,
+    0.1
+   ],
+   "f": "l",
+   "do": [
+    "stand"
+   ],
+   "ex": [
+    "neutral"
+   ],
+   "kind": "adults"
+  }
+ },
+ {
+  "l": 281,
+  "set": "oakpark",
+  "cam": {
+   "p": "medium",
+   "a": 5,
+   "move": "drift"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.8,
+     -0.2
+    ],
+    "f": "r",
+    "ex": "panic"
+   }
+  ],
+  "crowd": {
+   "n": 6,
+   "area": [
+    0.4,
+    2.2,
+    -0.9,
+    0.1
+   ],
+   "f": "l",
+   "do": [
+    "stand"
+   ],
+   "ex": [
+    "neutral"
+   ],
+   "kind": "adults"
+  },
+  "at": 0.5
+ },
+ {
+  "l": 282,
+  "set": "oakpark",
+  "cam": {
+   "p": "close",
+   "a": 6,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "reporter",
+    "at": [
+     0.5,
+     -0.2
+    ],
+    "f": "l",
+    "hold": "mic",
+    "ex": "happy",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 283,
+  "set": "oakpark",
+  "cam": {
+   "p": "face",
+   "a": -5
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.2
+    ],
+    "f": "c",
+    "ex": "panic",
+    "still": 1
+   }
+  ]
+ },
+ {
+  "l": 283,
+  "set": "oakpark",
+  "cam": {
+   "p": "close",
+   "a": 5,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.2
+    ],
+    "f": "c",
+    "ex": "shock",
+    "still": 1
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 284,
+  "set": "oakpark",
+  "cam": {
+   "p": "medium",
+   "a": 7,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.2
+    ],
+    "f": "r",
+    "do": "wave",
+    "ex": "panic",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 284,
+  "set": "oakpark",
+  "cam": {
+   "p": "close",
+   "a": -7,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.2
+    ],
+    "f": "r",
+    "do": "wave",
+    "ex": "shock",
+    "talk": true
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 285,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "low",
+   "a": -10,
+   "move": "push"
+  },
+  "shake": 0.2,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.4,
+     -0.2
+    ],
+    "f": "c",
+    "do": "shock",
+    "ex": "shock"
+   }
+  ],
+  "sfx": [
+   [
+    "boom-hit-strong",
+    0.15,
+    0.9
+   ]
+  ]
+ },
+ {
+  "l": 285,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "medium",
+   "a": 10,
+   "move": "creep"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.4,
+     -0.2
+    ],
+    "f": "c",
+    "do": "shock",
+    "ex": "panic"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 286,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "wide",
+   "a": 8,
+   "move": "tilt"
+  },
+  "shake": 0.2,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.4,
+     -0.2
+    ],
+    "f": "c",
+    "do": "fallback",
+    "ex": "panic"
+   }
+  ]
+ },
+ {
+  "l": 287,
+  "set": "oakpark",
+  "cam": {
+   "p": "wide",
+   "a": -4,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.2
+    ],
+    "f": "c",
+    "do": "scared",
+    "ex": "panic"
+   }
+  ],
+  "crowd": {
+   "n": 8,
+   "area": [
+    -2.2,
+    2.2,
+    -0.9,
+    0.2
+   ],
+   "f": "c",
+   "do": [
+    "wave"
+   ],
+   "ex": [
+    "grin",
+    "happy"
+   ],
+   "kind": "adults"
+  }
+ },
+ {
+  "l": 287,
+  "set": "oakpark",
+  "cam": {
+   "p": "medium",
+   "a": 4,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.2
+    ],
+    "f": "c",
+    "do": "scared",
+    "ex": "shock"
+   }
+  ],
+  "crowd": {
+   "n": 8,
+   "area": [
+    -2.2,
+    2.2,
+    -0.9,
+    0.2
+   ],
+   "f": "c",
+   "do": [
+    "wave"
+   ],
+   "ex": [
+    "grin",
+    "happy"
+   ],
+   "kind": "adults"
+  },
+  "at": 0.333
+ },
+ {
+  "l": 287,
+  "set": "oakpark",
+  "cam": {
+   "p": "face",
+   "a": 4,
+   "move": "creep"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.2
+    ],
+    "f": "c",
+    "do": "scared",
+    "ex": "shock"
+   }
+  ],
+  "crowd": {
+   "n": 8,
+   "area": [
+    -2.2,
+    2.2,
+    -0.9,
+    0.2
+   ],
+   "f": "c",
+   "do": [
+    "wave"
+   ],
+   "ex": [
+    "grin",
+    "happy"
+   ],
+   "kind": "adults"
+  },
+  "at": 0.667
+ },
+ {
+  "l": 288,
+  "set": "oakpark",
+  "cam": {
+   "p": "face",
+   "a": 6
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.2,
+     -0.2
+    ],
+    "f": "c",
+    "ex": "cry",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 288,
+  "set": "oakpark",
+  "cam": {
+   "p": "close",
+   "a": -6,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.2,
+     -0.2
+    ],
+    "f": "c",
+    "ex": "sad",
+    "talk": true
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 289,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "low",
+   "a": -12
+  },
+  "shake": 0.22,
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     0.4,
+     -0.2
+    ],
+    "f": "c",
+    "do": "jump",
+    "ex": "shock"
+   }
+  ],
+  "sfx": [
+   [
+    "roar-2",
+    0.1,
+    0.65
+   ]
+  ]
+ },
+ {
+  "l": 289,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "medium",
+   "a": 12,
+   "move": "hold"
+  },
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     0.4,
+     -0.2
+    ],
+    "f": "c",
+    "do": "jump",
+    "ex": "panic"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 290,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "wide",
+   "a": 0,
+   "move": "tilt"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.4,
+     -0.2
+    ],
+    "f": "c",
+    "do": "look",
+    "look": "up",
+    "ex": "shock"
+   }
+  ]
+ },
+ {
+  "l": 290,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "medium",
+   "a": -4,
+   "move": "creep"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.4,
+     -0.2
+    ],
+    "f": "c",
+    "do": "look",
+    "look": "up",
+    "ex": "panic"
+   }
+  ],
+  "at": 0.333
+ },
+ {
+  "l": 290,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "face",
+   "a": -4,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.4,
+     -0.2
+    ],
+    "f": "c",
+    "do": "look",
+    "look": "up",
+    "ex": "panic"
+   }
+  ],
+  "at": 0.667
+ },
+ {
+  "l": 291,
+  "insert": {
+   "k": "dial",
+   "from": 38,
+   "to": 114,
+   "max": 120,
+   "suf": " FL",
+   "t": "NEW RECORD!",
+   "bgc": [
+    "#ffb8b0",
+    "#c94238"
+   ]
+  },
+  "sfx": [
+   [
+    "boom-hit-strong",
+    0.2,
+    0.85
+   ]
+  ]
+ },
+ {
+  "l": 292,
+  "set": "oakpark",
+  "cam": {
+   "p": "close",
+   "a": -5,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     0.2,
+     -0.2
+    ],
+    "f": "c",
+    "do": "shock",
+    "ex": "shock"
+   }
+  ]
+ },
+ {
+  "l": 293,
+  "set": "oakpark",
+  "cam": {
+   "p": "face",
+   "a": 4
+  },
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     0.2,
+     -0.2
+    ],
+    "f": "c",
+    "ex": "wow",
+    "talk": true,
+    "still": 1
+   }
+  ]
+ },
+ {
+  "l": 293,
+  "set": "oakpark",
+  "cam": {
+   "p": "close",
+   "a": -4,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     0.2,
+     -0.2
+    ],
+    "f": "c",
+    "ex": "shock",
+    "talk": true,
+    "still": 1
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 294,
+  "insert": {
+   "k": "bars",
+   "t": "HOW TALL?",
+   "items": [
+    [
+     "2 FL",
+     2
+    ],
+    [
+     "15 FL",
+     15
+    ],
+    [
+     "YOU?",
+     60
+    ],
+    [
+     "114 FL",
+     114
+    ]
+   ],
+   "bgc": [
+    "#fff1cc",
+    "#f2bd6b"
+   ]
+  }
+ },
+ {
+  "l": 295,
+  "set": "oakpark",
+  "cam": {
+   "p": "medium",
+   "a": 0
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.0,
+     -0.2
+    ],
+    "f": "c",
+    "do": "point",
+    "ex": "grin",
+    "talk": true
+   }
+  ],
+  "over": [
+   {
+    "k": "cta",
+    "v": 0,
+    "at": 0.2
+   }
+  ]
+ },
+ {
+  "l": 295,
+  "set": "oakpark",
+  "cam": {
+   "p": "close",
+   "a": -4,
+   "move": "creep"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.0,
+     -0.2
+    ],
+    "f": "c",
+    "do": "point",
+    "ex": "happy",
+    "talk": true
+   }
+  ],
+  "at": 0.333
+ },
+ {
+  "l": 295,
+  "set": "oakpark",
+  "cam": {
+   "p": "face",
+   "a": -4,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.0,
+     -0.2
+    ],
+    "f": "c",
+    "do": "point",
+    "ex": "happy",
+    "talk": true
+   }
+  ],
+  "at": 0.667
+ },
+ {
+  "l": 296,
+  "set": "oakpark",
+  "cam": {
+   "p": "close",
+   "a": -4,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.0,
+     -0.2
+    ],
+    "f": "c",
+    "do": "shrug",
+    "ex": "wow"
+   }
+  ]
+ },
+ {
+  "l": 297,
+  "set": "oakpark",
+  "cam": {
+   "p": "face",
+   "a": 4
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.0,
+     -0.2
+    ],
+    "f": "c",
+    "ex": "happy",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 297,
+  "set": "oakpark",
+  "cam": {
+   "p": "close",
+   "a": -4,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.0,
+     -0.2
+    ],
+    "f": "c",
+    "ex": "grin",
+    "talk": true
+   }
+  ],
+  "at": 0.5
+ }
+]

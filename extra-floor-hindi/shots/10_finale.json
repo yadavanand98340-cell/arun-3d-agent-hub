@@ -1,0 +1,5869 @@
+[
+ {
+  "l": 298,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "wide",
+   "a": -5,
+   "move": "drift"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.6,
+     -0.2
+    ],
+    "f": "c",
+    "do": "look",
+    "look": "up",
+    "ex": "panic"
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ],
+  "sfx": [
+   [
+    "thunder-1",
+    0.15,
+    0.7
+   ]
+  ]
+ },
+ {
+  "l": 298,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "medium",
+   "a": 5,
+   "move": "hold"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.6,
+     -0.2
+    ],
+    "f": "c",
+    "do": "look",
+    "look": "up",
+    "ex": "shock"
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 299,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "low",
+   "a": 8,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "pike",
+    "at": [
+     0.9,
+     -0.2
+    ],
+    "f": "l",
+    "do": "pointup",
+    "ex": "angry"
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ]
+ },
+ {
+  "l": 299,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "medium",
+   "a": -8,
+   "move": "creep"
+  },
+  "who": [
+   {
+    "c": "pike",
+    "at": [
+     0.9,
+     -0.2
+    ],
+    "f": "l",
+    "do": "pointup",
+    "ex": "glare"
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 300,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "medium",
+   "a": -6,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "pike",
+    "at": [
+     0.8,
+     -0.2
+    ],
+    "f": "lc",
+    "do": "hips",
+    "ex": "glare"
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ]
+ },
+ {
+  "l": 301,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "close",
+   "a": 4
+  },
+  "who": [
+   {
+    "c": "pike",
+    "at": [
+     0.8,
+     -0.2
+    ],
+    "f": "l",
+    "hold": "clipboard",
+    "ex": "glare"
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ],
+  "sfx": [
+   [
+    "click-mouse-medium",
+    0.3,
+    0.6
+   ]
+  ]
+ },
+ {
+  "l": 302,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "close",
+   "a": -4
+  },
+  "who": [
+   {
+    "c": "pike",
+    "at": [
+     0.8,
+     -0.2
+    ],
+    "f": "l",
+    "do": "call",
+    "hold": {
+     "k": "megaphone",
+     "s": 1.2
+    },
+    "ex": "angry",
+    "talk": true
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   },
+   {
+    "k": "text",
+    "t": "45 MIN",
+    "at": 0.15,
+    "x": 960,
+    "y": 150,
+    "s": 115,
+    "c": "#ff5b4a"
+   }
+  ]
+ },
+ {
+  "l": 302,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "face",
+   "a": 4,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "pike",
+    "at": [
+     0.8,
+     -0.2
+    ],
+    "f": "l",
+    "do": "call",
+    "hold": {
+     "k": "megaphone",
+     "s": 1.2
+    },
+    "ex": "glare",
+    "talk": true
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ],
+  "at": 0.333
+ },
+ {
+  "l": 302,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "face",
+   "a": 4,
+   "move": "drift"
+  },
+  "who": [
+   {
+    "c": "pike",
+    "at": [
+     0.8,
+     -0.2
+    ],
+    "f": "l",
+    "do": "call",
+    "hold": {
+     "k": "megaphone",
+     "s": 1.2
+    },
+    "ex": "glare",
+    "talk": true
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ],
+  "at": 0.667
+ },
+ {
+  "l": 303,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "wide",
+   "a": 0,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.3,
+     -0.3
+    ],
+    "f": "c",
+    "do": "hold",
+    "hold": {
+     "k": "umbrella",
+     "s": 1.4
+    },
+    "ex": "sad",
+    "look": "up"
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ]
+ },
+ {
+  "l": 303,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "medium",
+   "a": -4,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.3,
+     -0.3
+    ],
+    "f": "c",
+    "do": "hold",
+    "hold": {
+     "k": "umbrella",
+     "s": 1.4
+    },
+    "ex": "soft",
+    "look": "up"
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ],
+  "at": 0.333
+ },
+ {
+  "l": 303,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "face",
+   "a": -4,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.3,
+     -0.3
+    ],
+    "f": "c",
+    "do": "hold",
+    "hold": {
+     "k": "umbrella",
+     "s": 1.4
+    },
+    "ex": "soft",
+    "look": "up"
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ],
+  "at": 0.667
+ },
+ {
+  "l": 304,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "close",
+   "a": 5
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.2
+    ],
+    "f": "r",
+    "ex": "cry",
+    "talk": true
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ]
+ },
+ {
+  "l": 304,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "face",
+   "a": -5,
+   "move": "creep"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.2
+    ],
+    "f": "r",
+    "ex": "sad",
+    "talk": true
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 305,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "two",
+   "a": -5
+  },
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     0.5,
+     -0.2
+    ],
+    "f": "r",
+    "do": "run",
+    "to": [
+     1.5,
+     -0.2
+    ],
+    "ex": "proud"
+   },
+   {
+    "c": "you",
+    "at": [
+     -0.6,
+     -0.2
+    ],
+    "f": "r",
+    "ex": "shock"
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ]
+ },
+ {
+  "l": 305,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "close",
+   "a": 5,
+   "move": "drift",
+   "on": 1
+  },
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     0.5,
+     -0.2
+    ],
+    "f": "r",
+    "do": "run",
+    "to": [
+     1.5,
+     -0.2
+    ],
+    "ex": "proud"
+   },
+   {
+    "c": "you",
+    "at": [
+     -0.6,
+     -0.2
+    ],
+    "f": "r",
+    "ex": "panic"
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ],
+  "at": 0.333
+ },
+ {
+  "l": 305,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "face",
+   "a": 5,
+   "move": "hold"
+  },
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     0.5,
+     -0.2
+    ],
+    "f": "r",
+    "do": "run",
+    "to": [
+     1.5,
+     -0.2
+    ],
+    "ex": "proud"
+   },
+   {
+    "c": "you",
+    "at": [
+     -0.6,
+     -0.2
+    ],
+    "f": "r",
+    "ex": "panic"
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ],
+  "at": 0.667
+ },
+ {
+  "l": 306,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "medium",
+   "a": 6
+  },
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     -0.2,
+     -0.2
+    ],
+    "f": "c",
+    "do": "jump",
+    "hold": {
+     "k": "megaphone",
+     "s": 1.25
+    },
+    "ex": "proud"
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ]
+ },
+ {
+  "l": 306,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "close",
+   "a": -6,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     -0.2,
+     -0.2
+    ],
+    "f": "c",
+    "do": "jump",
+    "hold": {
+     "k": "megaphone",
+     "s": 1.25
+    },
+    "ex": "proud"
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 307,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "close",
+   "a": -4,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     -0.2,
+     -0.2
+    ],
+    "f": "c",
+    "do": "call",
+    "hold": "megaphone",
+    "ex": "angry",
+    "talk": true
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ]
+ },
+ {
+  "l": 307,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "face",
+   "a": 4,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     -0.2,
+     -0.2
+    ],
+    "f": "c",
+    "do": "call",
+    "hold": "megaphone",
+    "ex": "glare",
+    "talk": true
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 308,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "wide",
+   "a": 4
+  },
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     -0.2,
+     -0.2
+    ],
+    "f": "c",
+    "do": "call",
+    "hold": "megaphone",
+    "ex": "grin",
+    "talk": true
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ]
+ },
+ {
+  "l": 308,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "medium",
+   "a": -4,
+   "move": "hold"
+  },
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     -0.2,
+     -0.2
+    ],
+    "f": "c",
+    "do": "call",
+    "hold": "megaphone",
+    "ex": "happy",
+    "talk": true
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ],
+  "at": 0.333
+ },
+ {
+  "l": 308,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "face",
+   "a": -4,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     -0.2,
+     -0.2
+    ],
+    "f": "c",
+    "do": "call",
+    "hold": "megaphone",
+    "ex": "happy",
+    "talk": true
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ],
+  "at": 0.667
+ },
+ {
+  "l": 309,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "medium",
+   "a": 0
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.2
+    ],
+    "f": "c",
+    "ex": "sad",
+    "still": 1
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ]
+ },
+ {
+  "l": 309,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "close",
+   "a": -4,
+   "move": "creep"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.2
+    ],
+    "f": "c",
+    "ex": "soft",
+    "still": 1
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 310,
+  "set": "bakeryext",
+  "cam": {
+   "p": "wide",
+   "a": -5
+  },
+  "who": [
+   {
+    "c": "cho",
+    "at": [
+     -0.3,
+     -0.3
+    ],
+    "f": "c",
+    "do": "run",
+    "ex": "angry"
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ]
+ },
+ {
+  "l": 311,
+  "set": "bakeryext",
+  "cam": {
+   "p": "medium",
+   "a": 5
+  },
+  "who": [
+   {
+    "c": "cho",
+    "at": [
+     -0.3,
+     -0.3
+    ],
+    "f": "rc",
+    "do": "wave",
+    "hold": "megaphone",
+    "ex": "panic"
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ]
+ },
+ {
+  "l": 311,
+  "set": "bakeryext",
+  "cam": {
+   "p": "close",
+   "a": -5,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "cho",
+    "at": [
+     -0.3,
+     -0.3
+    ],
+    "f": "rc",
+    "do": "wave",
+    "hold": "megaphone",
+    "ex": "shock"
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 312,
+  "set": "bakeryext",
+  "cam": {
+   "p": "close",
+   "a": -4
+  },
+  "who": [
+   {
+    "c": "cho",
+    "at": [
+     -0.3,
+     -0.3
+    ],
+    "f": "c",
+    "do": "call",
+    "hold": "megaphone",
+    "ex": "grin",
+    "talk": true
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ]
+ },
+ {
+  "l": 312,
+  "set": "bakeryext",
+  "cam": {
+   "p": "face",
+   "a": 4,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "cho",
+    "at": [
+     -0.3,
+     -0.3
+    ],
+    "f": "c",
+    "do": "call",
+    "hold": "megaphone",
+    "ex": "happy",
+    "talk": true
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 313,
+  "insert": {
+   "k": "dial",
+   "from": 114,
+   "to": 113,
+   "max": 120,
+   "suf": " FL",
+   "t": "DOWN!",
+   "bgc": [
+    "#c8f5df",
+    "#5ec298"
+   ]
+  },
+  "sfx": [
+   [
+    "whoosh-medium-soft",
+    0.1,
+    0.7
+   ]
+  ]
+ },
+ {
+  "l": 314,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "wide",
+   "a": -4,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.6,
+     -0.2
+    ],
+    "f": "r",
+    "ex": "wow"
+   }
+  ],
+  "crowd": {
+   "n": 6,
+   "area": [
+    0.2,
+    2.2,
+    -0.8,
+    0.2
+   ],
+   "f": "l",
+   "do": [
+    "run",
+    "wave"
+   ],
+   "ex": [
+    "grin",
+    "laugh"
+   ],
+   "kind": "adults"
+  },
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ]
+ },
+ {
+  "l": 315,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "close",
+   "a": 5,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "coach",
+    "at": [
+     0.4,
+     -0.2
+    ],
+    "f": "lc",
+    "do": "call",
+    "hold": "clipboard",
+    "ex": "grin",
+    "talk": true
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ]
+ },
+ {
+  "l": 315,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "face",
+   "a": -5,
+   "move": "drift"
+  },
+  "who": [
+   {
+    "c": "coach",
+    "at": [
+     0.4,
+     -0.2
+    ],
+    "f": "lc",
+    "do": "call",
+    "hold": "clipboard",
+    "ex": "happy",
+    "talk": true
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 316,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "face",
+   "a": -4
+  },
+  "who": [
+   {
+    "c": "coach",
+    "at": [
+     0.4,
+     -0.2
+    ],
+    "f": "c",
+    "ex": "laugh",
+    "talk": true
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ]
+ },
+ {
+  "l": 317,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "wide",
+   "a": 6,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.6,
+     -0.2
+    ],
+    "f": "c",
+    "do": "laugh",
+    "ex": "laugh"
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   },
+   {
+    "k": "label",
+    "t": "112 FL!",
+    "at": 0.15
+   }
+  ]
+ },
+ {
+  "l": 317,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "medium",
+   "a": -6,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.6,
+     -0.2
+    ],
+    "f": "c",
+    "do": "laugh",
+    "ex": "grin"
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 318,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "medium",
+   "a": -4,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "alvarez",
+    "at": [
+     0.3,
+     -0.2
+    ],
+    "f": "c",
+    "do": "cheer",
+    "ex": "laugh"
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ]
+ },
+ {
+  "l": 319,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "close",
+   "a": 5,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "clerk",
+    "at": [
+     0.2,
+     -0.2
+    ],
+    "f": "c",
+    "do": "laugh",
+    "ex": "grin"
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ]
+ },
+ {
+  "l": 319,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "face",
+   "a": -5,
+   "move": "creep"
+  },
+  "who": [
+   {
+    "c": "clerk",
+    "at": [
+     0.2,
+     -0.2
+    ],
+    "f": "c",
+    "do": "laugh",
+    "ex": "happy"
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 320,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "medium",
+   "a": -6,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "paul",
+    "at": [
+     0.0,
+     -0.2
+    ],
+    "f": "c",
+    "do": "cheer",
+    "hold": "postcard",
+    "ex": "happy"
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ]
+ },
+ {
+  "l": 320,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "close",
+   "a": 6,
+   "move": "drift"
+  },
+  "who": [
+   {
+    "c": "paul",
+    "at": [
+     0.0,
+     -0.2
+    ],
+    "f": "c",
+    "do": "cheer",
+    "hold": "postcard",
+    "ex": "grin"
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ],
+  "at": 0.333
+ },
+ {
+  "l": 320,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "face",
+   "a": 6,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "paul",
+    "at": [
+     0.0,
+     -0.2
+    ],
+    "f": "c",
+    "do": "cheer",
+    "hold": "postcard",
+    "ex": "grin"
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ],
+  "at": 0.667
+ },
+ {
+  "l": 321,
+  "insert": {
+   "k": "dial",
+   "from": 96,
+   "to": 64,
+   "max": 120,
+   "suf": " FL",
+   "t": "DROPPING FAST!",
+   "bgc": [
+    "#b8f2dc",
+    "#47b58a"
+   ]
+  },
+  "sfx": [
+   [
+    "whoosh-medium-soft",
+    0.1,
+    0.7
+   ]
+  ]
+ },
+ {
+  "l": 322,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "wide",
+   "a": 0,
+   "move": "pan"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.4,
+     -0.2
+    ],
+    "f": "r",
+    "do": "run",
+    "to": [
+     0.6,
+     -0.2
+    ],
+    "ex": "wow"
+   }
+  ],
+  "crowd": {
+   "n": 7,
+   "area": [
+    -2.0,
+    2.0,
+    -0.9,
+    0.2
+   ],
+   "f": "c",
+   "do": [
+    "cheer"
+   ],
+   "ex": [
+    "laugh",
+    "happy"
+   ],
+   "kind": "adults"
+  },
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ]
+ },
+ {
+  "l": 322,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "medium",
+   "a": -4,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.4,
+     -0.2
+    ],
+    "f": "r",
+    "do": "run",
+    "to": [
+     0.6,
+     -0.2
+    ],
+    "ex": "shock"
+   }
+  ],
+  "crowd": {
+   "n": 7,
+   "area": [
+    -2.0,
+    2.0,
+    -0.9,
+    0.2
+   ],
+   "f": "c",
+   "do": [
+    "cheer"
+   ],
+   "ex": [
+    "laugh",
+    "happy"
+   ],
+   "kind": "adults"
+  },
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 323,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "close",
+   "a": -5
+  },
+  "who": [
+   {
+    "c": "pike",
+    "at": [
+     0.8,
+     -0.2
+    ],
+    "f": "l",
+    "ex": "panic",
+    "talk": true
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   },
+   {
+    "k": "text",
+    "t": "5:55 PM",
+    "at": 0.1,
+    "x": 960,
+    "y": 150,
+    "s": 110,
+    "c": "#ffd34d"
+   }
+  ]
+ },
+ {
+  "l": 323,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "face",
+   "a": 5,
+   "move": "hold"
+  },
+  "who": [
+   {
+    "c": "pike",
+    "at": [
+     0.8,
+     -0.2
+    ],
+    "f": "l",
+    "ex": "shock",
+    "talk": true
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 324,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "full",
+   "a": 5,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -1.0,
+     -0.2
+    ],
+    "f": "r",
+    "do": "run",
+    "to": [
+     0.8,
+     -0.2
+    ],
+    "ex": "happy",
+    "talk": true
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ]
+ },
+ {
+  "l": 324,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "close",
+   "a": -5,
+   "move": "creep"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -1.0,
+     -0.2
+    ],
+    "f": "r",
+    "do": "run",
+    "to": [
+     0.8,
+     -0.2
+    ],
+    "ex": "grin",
+    "talk": true
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 325,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "medium",
+   "a": -4
+  },
+  "who": [
+   {
+    "c": "dentist",
+    "at": [
+     0.2,
+     -0.2
+    ],
+    "f": "c",
+    "do": "walk",
+    "ex": "soft"
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ]
+ },
+ {
+  "l": 325,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "close",
+   "a": 4,
+   "move": "drift"
+  },
+  "who": [
+   {
+    "c": "dentist",
+    "at": [
+     0.2,
+     -0.2
+    ],
+    "f": "c",
+    "do": "walk",
+    "ex": "sad"
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 326,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "close",
+   "a": 4,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "dentist",
+    "at": [
+     0.2,
+     -0.2
+    ],
+    "f": "c",
+    "do": "cry",
+    "ex": "laugh",
+    "talk": true
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ]
+ },
+ {
+  "l": 326,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "face",
+   "a": -4,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "dentist",
+    "at": [
+     0.2,
+     -0.2
+    ],
+    "f": "c",
+    "do": "cry",
+    "ex": "grin",
+    "talk": true
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 327,
+  "insert": {
+   "k": "dial",
+   "from": 51,
+   "to": 36,
+   "max": 120,
+   "suf": " FL",
+   "t": "HALFWAY!",
+   "bgc": [
+    "#b8f2dc",
+    "#47b58a"
+   ]
+  }
+ },
+ {
+  "l": 328,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "wide",
+   "a": -8,
+   "move": "tilt"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.3,
+     -0.2
+    ],
+    "f": "c",
+    "do": "cheer",
+    "ex": "happy"
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ]
+ },
+ {
+  "l": 328,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "medium",
+   "a": 8,
+   "move": "hold"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.3,
+     -0.2
+    ],
+    "f": "c",
+    "do": "cheer",
+    "ex": "grin"
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 329,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "wide",
+   "a": 5,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.4,
+     -0.2
+    ],
+    "f": "c",
+    "do": "pointup",
+    "ex": "wow"
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ]
+ },
+ {
+  "l": 329,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "medium",
+   "a": -5,
+   "move": "creep"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.4,
+     -0.2
+    ],
+    "f": "c",
+    "do": "pointup",
+    "ex": "shock"
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 330,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "close",
+   "a": -4,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "kyle",
+    "at": [
+     0.2,
+     -0.2
+    ],
+    "f": "c",
+    "do": "call",
+    "ex": "grin",
+    "talk": true
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   },
+   {
+    "k": "label",
+    "t": "30 FL!",
+    "at": 0.15
+   }
+  ]
+ },
+ {
+  "l": 331,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "close",
+   "a": 5
+  },
+  "who": [
+   {
+    "c": "alvarez",
+    "at": [
+     0.2,
+     -0.2
+    ],
+    "f": "c",
+    "do": "call",
+    "ex": "laugh",
+    "talk": true
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   },
+   {
+    "k": "label",
+    "t": "22 FL!",
+    "at": 0.15
+   }
+  ]
+ },
+ {
+  "l": 331,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "face",
+   "a": -5,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "alvarez",
+    "at": [
+     0.2,
+     -0.2
+    ],
+    "f": "c",
+    "do": "call",
+    "ex": "grin",
+    "talk": true
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 332,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "close",
+   "a": -5
+  },
+  "who": [
+   {
+    "c": "marsh",
+    "at": [
+     0.2,
+     -0.2
+    ],
+    "f": "c",
+    "do": "shrug",
+    "ex": "soft",
+    "talk": true
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   },
+   {
+    "k": "label",
+    "t": "15 FL!",
+    "at": 0.15
+   }
+  ]
+ },
+ {
+  "l": 333,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "medium",
+   "a": 6
+  },
+  "who": [
+   {
+    "c": "pike",
+    "at": [
+     0.8,
+     -0.2
+    ],
+    "f": "l",
+    "do": "pointup",
+    "ex": "angry",
+    "talk": true
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   },
+   {
+    "k": "text",
+    "t": "10",
+    "at": 0.15,
+    "x": 960,
+    "y": 170,
+    "s": 170,
+    "c": "#ff5b4a"
+   }
+  ]
+ },
+ {
+  "l": 333,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "close",
+   "a": -6,
+   "move": "hold"
+  },
+  "who": [
+   {
+    "c": "pike",
+    "at": [
+     0.8,
+     -0.2
+    ],
+    "f": "l",
+    "do": "pointup",
+    "ex": "glare",
+    "talk": true
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ],
+  "at": 0.333
+ },
+ {
+  "l": 333,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "face",
+   "a": -6,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "pike",
+    "at": [
+     0.8,
+     -0.2
+    ],
+    "f": "l",
+    "do": "pointup",
+    "ex": "glare",
+    "talk": true
+   }
+  ],
+  "over": [
+   {
+    "k": "rain",
+    "at": 0
+   }
+  ],
+  "at": 0.667
+ },
+ {
+  "l": 334,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "two",
+   "a": -5,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     -0.5,
+     -0.2
+    ],
+    "f": "r",
+    "do": "point",
+    "ex": "angry"
+   },
+   {
+    "c": "pike",
+    "at": [
+     0.8,
+     -0.2
+    ],
+    "f": "l",
+    "ex": "shock"
+   }
+  ]
+ },
+ {
+  "l": 335,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "close",
+   "a": 4
+  },
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     -0.5,
+     -0.2
+    ],
+    "f": "r",
+    "do": "call",
+    "hold": "megaphone",
+    "ex": "angry",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 335,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "face",
+   "a": -4,
+   "move": "drift"
+  },
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     -0.5,
+     -0.2
+    ],
+    "f": "r",
+    "do": "call",
+    "hold": "megaphone",
+    "ex": "glare",
+    "talk": true
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 336,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "face",
+   "a": 0,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "pike",
+    "at": [
+     0.6,
+     -0.2
+    ],
+    "f": "c",
+    "ex": "panic",
+    "still": 1
+   }
+  ]
+ },
+ {
+  "l": 337,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "close",
+   "a": -3
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.4,
+     -0.2
+    ],
+    "f": "c",
+    "do": "pray",
+    "ex": "panic"
+   }
+  ],
+  "over": [
+   {
+    "k": "text",
+    "t": "5",
+    "at": 0.15,
+    "x": 960,
+    "y": 170,
+    "s": 170,
+    "c": "#ff5b4a"
+   }
+  ]
+ },
+ {
+  "l": 338,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "wide",
+   "a": 0
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.6,
+     -0.2
+    ],
+    "f": "r",
+    "ex": "shock",
+    "still": 1
+   }
+  ],
+  "crowd": {
+   "n": 7,
+   "area": [
+    -2.0,
+    2.0,
+    -0.9,
+    0.2
+   ],
+   "f": "c",
+   "do": [
+    "stand"
+   ],
+   "ex": [
+    "shock"
+   ],
+   "kind": "adults"
+  }
+ },
+ {
+  "l": 339,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "close",
+   "a": 3,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "pike",
+    "at": [
+     0.6,
+     -0.2
+    ],
+    "f": "lc",
+    "do": "hold",
+    "hold": "megaphone",
+    "ex": "soft"
+   }
+  ],
+  "sfx": [
+   [
+    "click-mouse-medium",
+    0.4,
+    0.55
+   ]
+  ]
+ },
+ {
+  "l": 339,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "face",
+   "a": -3,
+   "move": "creep"
+  },
+  "who": [
+   {
+    "c": "pike",
+    "at": [
+     0.6,
+     -0.2
+    ],
+    "f": "lc",
+    "do": "hold",
+    "hold": "megaphone",
+    "ex": "sad"
+   }
+  ],
+  "at": 0.333
+ },
+ {
+  "l": 339,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "face",
+   "a": -3,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "pike",
+    "at": [
+     0.6,
+     -0.2
+    ],
+    "f": "lc",
+    "do": "hold",
+    "hold": "megaphone",
+    "ex": "sad"
+   }
+  ],
+  "at": 0.667
+ },
+ {
+  "l": 340,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "face",
+   "a": -3,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "pike",
+    "at": [
+     0.6,
+     -0.2
+    ],
+    "f": "lc",
+    "hold": "megaphone",
+    "ex": "soft",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 341,
+  "insert": {
+   "k": "object",
+   "item": "origamifrog",
+   "s": 3.8,
+   "y": 540,
+   "bgc": [
+    "#fff4b8",
+    "#f2d35a"
+   ]
+  },
+  "sfx": [
+   [
+    "ting",
+    0.1,
+    0.5
+   ]
+  ]
+ },
+ {
+  "l": 342,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "wide",
+   "a": 5
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.2
+    ],
+    "f": "c",
+    "do": "cheer",
+    "ex": "laugh"
+   }
+  ],
+  "crowd": {
+   "n": 8,
+   "area": [
+    -2.2,
+    2.2,
+    -0.9,
+    0.2
+   ],
+   "f": "c",
+   "do": [
+    "cheer"
+   ],
+   "ex": [
+    "laugh",
+    "wow"
+   ],
+   "kind": "adults"
+  },
+  "over": [
+   {
+    "k": "confetti",
+    "at": 0.1
+   }
+  ],
+  "sfx": [
+   [
+    "applause-1",
+    0.1,
+    0.7
+   ]
+  ]
+ },
+ {
+  "l": 343,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "low",
+   "a": -8
+  },
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     -0.3,
+     -0.2
+    ],
+    "f": "c",
+    "do": "jump",
+    "ex": "laugh"
+   }
+  ],
+  "over": [
+   {
+    "k": "text",
+    "t": "1!",
+    "at": 0.2,
+    "x": 960,
+    "y": 170,
+    "s": 180,
+    "c": "#47d98c"
+   }
+  ]
+ },
+ {
+  "l": 344,
+  "set": "oaklanestorm",
+  "cam": {
+   "p": "wide",
+   "a": 0,
+   "move": "pull"
+  },
+  "shake": 0.2,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.4,
+     -0.2
+    ],
+    "f": "c",
+    "do": "cheer",
+    "ex": "wow"
+   }
+  ],
+  "sfx": [
+   [
+    "whoosh-medium-soft",
+    0.05,
+    0.9
+   ]
+  ]
+ },
+ {
+  "l": 345,
+  "insert": {
+   "k": "dial",
+   "from": 15,
+   "to": 2,
+   "max": 120,
+   "suf": " FL",
+   "t": "SAVED!",
+   "bgc": [
+    "#b8f2dc",
+    "#47b58a"
+   ]
+  }
+ },
+ {
+  "l": 346,
+  "set": "porch",
+  "cam": {
+   "p": "wide",
+   "a": -4,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.4,
+     -0.2
+    ],
+    "f": "c",
+    "do": "look",
+    "look": "up",
+    "ex": "wow"
+   }
+  ]
+ },
+ {
+  "l": 347,
+  "set": "porch",
+  "cam": {
+   "p": "medium",
+   "a": 0,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "pike",
+    "at": [
+     0.7,
+     -0.3
+    ],
+    "f": "l",
+    "do": "stand",
+    "ex": "soft",
+    "still": 1
+   }
+  ]
+ },
+ {
+  "l": 348,
+  "set": "porch",
+  "cam": {
+   "p": "close",
+   "a": -3,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "pike",
+    "at": [
+     0.7,
+     -0.3
+    ],
+    "f": "lc",
+    "do": "pockets",
+    "ex": "soft"
+   }
+  ]
+ },
+ {
+  "l": 348,
+  "set": "porch",
+  "cam": {
+   "p": "face",
+   "a": 3,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "pike",
+    "at": [
+     0.7,
+     -0.3
+    ],
+    "f": "lc",
+    "do": "pockets",
+    "ex": "sad"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 349,
+  "set": "porch",
+  "cam": {
+   "p": "two",
+   "a": 4
+  },
+  "who": [
+   {
+    "c": "pike",
+    "at": [
+     0.7,
+     -0.3
+    ],
+    "f": "l",
+    "do": "give",
+    "hold": {
+     "k": "origamifrog",
+     "s": 1.3
+    },
+    "ex": "grin",
+    "talk": true
+   },
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.3
+    ],
+    "f": "r",
+    "ex": "happy"
+   }
+  ]
+ },
+ {
+  "l": 349,
+  "set": "porch",
+  "cam": {
+   "p": "close",
+   "a": -4,
+   "move": "creep",
+   "on": 1
+  },
+  "who": [
+   {
+    "c": "pike",
+    "at": [
+     0.7,
+     -0.3
+    ],
+    "f": "l",
+    "do": "give",
+    "hold": {
+     "k": "origamifrog",
+     "s": 1.3
+    },
+    "ex": "happy",
+    "talk": true
+   },
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.3
+    ],
+    "f": "r",
+    "ex": "grin"
+   }
+  ],
+  "at": 0.333
+ },
+ {
+  "l": 349,
+  "set": "porch",
+  "cam": {
+   "p": "face",
+   "a": -4,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "pike",
+    "at": [
+     0.7,
+     -0.3
+    ],
+    "f": "l",
+    "do": "give",
+    "hold": {
+     "k": "origamifrog",
+     "s": 1.3
+    },
+    "ex": "happy",
+    "talk": true
+   },
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.3
+    ],
+    "f": "r",
+    "ex": "grin"
+   }
+  ],
+  "at": 0.667
+ },
+ {
+  "l": 350,
+  "set": "porch",
+  "cam": {
+   "p": "wide",
+   "a": 5,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.3
+    ],
+    "f": "c",
+    "do": "cheer",
+    "ex": "laugh"
+   }
+  ],
+  "crowd": {
+   "n": 6,
+   "area": [
+    -2.0,
+    2.0,
+    -0.9,
+    0.2
+   ],
+   "f": "c",
+   "do": [
+    "cheer"
+   ],
+   "ex": [
+    "happy",
+    "laugh"
+   ],
+   "kind": "adults"
+  }
+ },
+ {
+  "l": 351,
+  "set": "porch",
+  "cam": {
+   "p": "medium",
+   "a": -4
+  },
+  "who": [
+   {
+    "c": "reporter",
+    "at": [
+     0.5,
+     -0.3
+    ],
+    "f": "r",
+    "do": "walk",
+    "to": [
+     1.9,
+     -0.3
+    ],
+    "ex": "happy"
+   }
+  ]
+ },
+ {
+  "l": 352,
+  "set": "porch",
+  "cam": {
+   "p": "two",
+   "a": 4,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     0.6,
+     -0.3
+    ],
+    "f": "r",
+    "do": "wave",
+    "ex": "grin"
+   },
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.3
+    ],
+    "f": "r",
+    "do": "wave",
+    "ex": "happy"
+   }
+  ]
+ },
+ {
+  "l": 352,
+  "set": "porch",
+  "cam": {
+   "p": "close",
+   "a": -4,
+   "move": "pull",
+   "on": 1
+  },
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     0.6,
+     -0.3
+    ],
+    "f": "r",
+    "do": "wave",
+    "ex": "happy"
+   },
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.3
+    ],
+    "f": "r",
+    "do": "wave",
+    "ex": "grin"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 353,
+  "set": "porch",
+  "cam": {
+   "p": "wide",
+   "a": 0
+  },
+  "time": "sunset",
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.3,
+     -0.3
+    ],
+    "f": "c",
+    "do": "stand",
+    "ex": "soft"
+   }
+  ]
+ },
+ {
+  "l": 354,
+  "set": "porch",
+  "cam": {
+   "p": "two",
+   "a": -2,
+   "move": "pull"
+  },
+  "time": "sunset",
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.6,
+     -0.3
+    ],
+    "f": "r",
+    "do": "walk",
+    "ex": "soft"
+   },
+   {
+    "c": "you",
+    "at": [
+     0.5,
+     -0.3
+    ],
+    "f": "l",
+    "do": "stand",
+    "ex": "soft"
+   }
+  ]
+ },
+ {
+  "l": 354,
+  "set": "porch",
+  "cam": {
+   "p": "close",
+   "a": 2,
+   "move": "creep",
+   "on": 1
+  },
+  "time": "sunset",
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.6,
+     -0.3
+    ],
+    "f": "r",
+    "do": "walk",
+    "ex": "sad"
+   },
+   {
+    "c": "you",
+    "at": [
+     0.5,
+     -0.3
+    ],
+    "f": "l",
+    "do": "stand",
+    "ex": "sad"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 355,
+  "set": "mykitchen",
+  "cam": {
+   "p": "wide",
+   "a": 0,
+   "move": "push"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.2,
+     -0.3
+    ],
+    "f": "c",
+    "do": "look",
+    "look": "up",
+    "ex": "neutral"
+   },
+   {
+    "c": "dad",
+    "at": [
+     -0.7,
+     -0.5
+    ],
+    "f": "r",
+    "do": "stand",
+    "ex": "soft"
+   }
+  ]
+ },
+ {
+  "l": 355,
+  "set": "mykitchen",
+  "cam": {
+   "p": "medium",
+   "a": -4,
+   "move": "drift",
+   "on": 1
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.2,
+     -0.3
+    ],
+    "f": "c",
+    "do": "look",
+    "look": "up",
+    "ex": "suspicious"
+   },
+   {
+    "c": "dad",
+    "at": [
+     -0.7,
+     -0.5
+    ],
+    "f": "r",
+    "do": "stand",
+    "ex": "sad"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 356,
+  "set": "mykitchen",
+  "cam": {
+   "p": "face",
+   "a": 0
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.2,
+     -0.3
+    ],
+    "f": "c",
+    "ex": "shock",
+    "still": 1
+   }
+  ]
+ },
+ {
+  "l": 357,
+  "set": "mykitchen",
+  "cam": {
+   "p": "low",
+   "a": -6,
+   "move": "push"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.2,
+     -0.3
+    ],
+    "f": "c",
+    "do": "look",
+    "look": "up",
+    "ex": "wow"
+   }
+  ]
+ },
+ {
+  "l": 358,
+  "set": "hotelstair",
+  "cam": {
+   "p": "wide",
+   "a": 0,
+   "move": "creep"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.0,
+     -0.2
+    ],
+    "f": "c",
+    "do": "stand",
+    "ex": "neutral"
+   }
+  ]
+ },
+ {
+  "l": 358,
+  "set": "hotelstair",
+  "cam": {
+   "p": "medium",
+   "a": -4,
+   "move": "hold"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.0,
+     -0.2
+    ],
+    "f": "c",
+    "do": "stand",
+    "ex": "suspicious"
+   }
+  ],
+  "at": 0.333
+ },
+ {
+  "l": 358,
+  "set": "hotelstair",
+  "cam": {
+   "p": "face",
+   "a": -4,
+   "move": "push"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.0,
+     -0.2
+    ],
+    "f": "c",
+    "do": "stand",
+    "ex": "suspicious"
+   }
+  ],
+  "at": 0.667
+ },
+ {
+  "l": 359,
+  "insert": {
+   "k": "dial",
+   "from": 1,
+   "to": 1,
+   "max": 10,
+   "suf": " FL",
+   "t": "STILL HERE",
+   "bgc": [
+    "#ffe9bd",
+    "#d9a966"
+   ]
+  }
+ },
+ {
+  "l": 360,
+  "set": "mykitchen",
+  "cam": {
+   "p": "medium",
+   "a": 0
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.3,
+     -0.3
+    ],
+    "f": "c",
+    "ex": "sad",
+    "still": 1
+   }
+  ]
+ },
+ {
+  "l": 361,
+  "set": "mykitchen",
+  "cam": {
+   "p": "full",
+   "a": 5
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     1.5,
+     -0.3
+    ],
+    "f": "l",
+    "do": "walk",
+    "to": [
+     1.1,
+     -0.3
+    ],
+    "ex": "wow"
+   }
+  ]
+ },
+ {
+  "l": 361,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": -5,
+   "move": "push"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     1.5,
+     -0.3
+    ],
+    "f": "l",
+    "do": "walk",
+    "to": [
+     1.1,
+     -0.3
+    ],
+    "ex": "shock"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 362,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": -4
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     1.0,
+     -0.3
+    ],
+    "f": "l",
+    "do": "shrug",
+    "ex": "shock",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 362,
+  "set": "mykitchen",
+  "cam": {
+   "p": "face",
+   "a": 4,
+   "move": "pull"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     1.0,
+     -0.3
+    ],
+    "f": "l",
+    "do": "shrug",
+    "ex": "panic",
+    "talk": true
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 363,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": 0,
+   "move": "push"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.7,
+     -0.6
+    ],
+    "f": "c",
+    "ex": "soft",
+    "still": 1
+   }
+  ]
+ },
+ {
+  "l": 364,
+  "set": "mykitchen",
+  "cam": {
+   "p": "two",
+   "a": 3
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     0.8,
+     -0.3
+    ],
+    "f": "l",
+    "do": "point",
+    "ex": "suspicious"
+   },
+   {
+    "c": "you",
+    "at": [
+     -0.2,
+     -0.3
+    ],
+    "f": "r",
+    "ex": "neutral"
+   }
+  ]
+ },
+ {
+  "l": 364,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": -3,
+   "move": "creep",
+   "on": 1
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     0.8,
+     -0.3
+    ],
+    "f": "l",
+    "do": "point",
+    "ex": "bored"
+   },
+   {
+    "c": "you",
+    "at": [
+     -0.2,
+     -0.3
+    ],
+    "f": "r",
+    "ex": "suspicious"
+   }
+  ],
+  "at": 0.333
+ },
+ {
+  "l": 364,
+  "set": "mykitchen",
+  "cam": {
+   "p": "face",
+   "a": -3,
+   "move": "pull"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     0.8,
+     -0.3
+    ],
+    "f": "l",
+    "do": "point",
+    "ex": "bored"
+   },
+   {
+    "c": "you",
+    "at": [
+     -0.2,
+     -0.3
+    ],
+    "f": "r",
+    "ex": "suspicious"
+   }
+  ],
+  "at": 0.667
+ },
+ {
+  "l": 365,
+  "set": "mykitchen",
+  "cam": {
+   "p": "face",
+   "a": -2
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     0.8,
+     -0.3
+    ],
+    "f": "l",
+    "ex": "soft",
+    "talk": true,
+    "still": 1
+   }
+  ]
+ },
+ {
+  "l": 365,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": 2,
+   "move": "drift"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     0.8,
+     -0.3
+    ],
+    "f": "l",
+    "ex": "sad",
+    "talk": true,
+    "still": 1
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 366,
+  "insert": {
+   "k": "object",
+   "item": "sticky",
+   "s": 3.5,
+   "y": 540,
+   "bgc": [
+    "#ffe9a8",
+    "#d9ad52"
+   ]
+  }
+ },
+ {
+  "l": 367,
+  "insert": {
+   "k": "note",
+   "lines": [
+    "FLOOR 1",
+    "DO NOT LEAVE",
+    "BLANK."
+   ],
+   "bgc": [
+    "#fff0b8",
+    "#cfa84e"
+   ]
+  }
+ },
+ {
+  "l": 368,
+  "set": "mykitchen",
+  "cam": {
+   "p": "face",
+   "a": 0
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.0,
+     -0.3
+    ],
+    "f": "c",
+    "ex": "sad",
+    "still": 1
+   }
+  ]
+ },
+ {
+  "l": 369,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": -3
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.0,
+     -0.3
+    ],
+    "f": "c",
+    "do": "think",
+    "ex": "sad",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 369,
+  "set": "mykitchen",
+  "cam": {
+   "p": "face",
+   "a": 3,
+   "move": "creep"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.0,
+     -0.3
+    ],
+    "f": "c",
+    "do": "think",
+    "ex": "soft",
+    "talk": true
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 370,
+  "set": "mykitchen",
+  "cam": {
+   "p": "wide",
+   "a": 0,
+   "move": "pull"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.7,
+     -0.6
+    ],
+    "f": "r",
+    "ex": "soft",
+    "still": 1
+   },
+   {
+    "c": "you",
+    "at": [
+     0.4,
+     -0.3
+    ],
+    "f": "l",
+    "ex": "sad",
+    "still": 1
+   }
+  ]
+ },
+ {
+  "l": 371,
+  "set": "mykitchen",
+  "cam": {
+   "p": "medium",
+   "a": 4
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     1.4,
+     -0.3
+    ],
+    "f": "r",
+    "do": "walk",
+    "to": [
+     2.2,
+     -0.3
+    ],
+    "ex": "soft"
+   }
+  ]
+ },
+ {
+  "l": 371,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": -4,
+   "move": "push"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     1.4,
+     -0.3
+    ],
+    "f": "r",
+    "do": "walk",
+    "to": [
+     2.2,
+     -0.3
+    ],
+    "ex": "sad"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 372,
+  "set": "mykitchen",
+  "cam": {
+   "p": "medium",
+   "a": -3
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.7,
+     -0.6
+    ],
+    "f": "r",
+    "do": "knock",
+    "grip": {
+     "at": [
+      -0.15,
+      1.1,
+      -0.9
+     ],
+     "hands": 1,
+     "knock": 1
+    },
+    "ex": "soft"
+   }
+  ],
+  "sfx": [
+   [
+    "158-knock",
+    0.5,
+    0.5
+   ]
+  ]
+ },
+ {
+  "l": 372,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": 3,
+   "move": "pull"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.7,
+     -0.6
+    ],
+    "f": "r",
+    "do": "knock",
+    "grip": {
+     "at": [
+      -0.15,
+      1.1,
+      -0.9
+     ],
+     "hands": 1,
+     "knock": 1
+    },
+    "ex": "sad"
+   }
+  ],
+  "at": 0.333
+ },
+ {
+  "l": 372,
+  "set": "mykitchen",
+  "cam": {
+   "p": "face",
+   "a": 3,
+   "move": "drift"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.7,
+     -0.6
+    ],
+    "f": "r",
+    "do": "knock",
+    "grip": {
+     "at": [
+      -0.15,
+      1.1,
+      -0.9
+     ],
+     "hands": 1,
+     "knock": 1
+    },
+    "ex": "sad"
+   }
+  ],
+  "at": 0.667
+ },
+ {
+  "l": 373,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": 0
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.7,
+     -0.6
+    ],
+    "f": "r",
+    "do": "knock",
+    "ex": "soft",
+    "still": 1
+   }
+  ]
+ },
+ {
+  "l": 374,
+  "set": "mykitchen",
+  "cam": {
+   "p": "face",
+   "a": -2
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.3,
+     -0.3
+    ],
+    "f": "l",
+    "ex": "wow",
+    "still": 1
+   }
+  ]
+ },
+ {
+  "l": 374,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": 2,
+   "move": "creep"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.3,
+     -0.3
+    ],
+    "f": "l",
+    "ex": "shock",
+    "still": 1
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 375,
+  "set": "mykitchen",
+  "cam": {
+   "p": "two",
+   "a": 0,
+   "move": "push"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.7,
+     -0.5
+    ],
+    "f": "r",
+    "ex": "soft"
+   },
+   {
+    "c": "you",
+    "at": [
+     0.4,
+     -0.3
+    ],
+    "f": "l",
+    "ex": "soft"
+   }
+  ]
+ },
+ {
+  "l": 375,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": -4,
+   "move": "drift",
+   "on": 1
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.7,
+     -0.5
+    ],
+    "f": "r",
+    "ex": "sad"
+   },
+   {
+    "c": "you",
+    "at": [
+     0.4,
+     -0.3
+    ],
+    "f": "l",
+    "ex": "sad"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 376,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": 2
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.3,
+     -0.3
+    ],
+    "f": "l",
+    "ex": "soft"
+   }
+  ]
+ },
+ {
+  "l": 376,
+  "set": "mykitchen",
+  "cam": {
+   "p": "face",
+   "a": -2,
+   "move": "push"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.3,
+     -0.3
+    ],
+    "f": "l",
+    "ex": "sad"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 377,
+  "set": "mykitchen",
+  "cam": {
+   "p": "face",
+   "a": 0,
+   "move": "push"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.3,
+     -0.3
+    ],
+    "f": "l",
+    "ex": "soft",
+    "talk": true,
+    "still": 1
+   }
+  ]
+ },
+ {
+  "l": 378,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": -2
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.7,
+     -0.5
+    ],
+    "f": "c",
+    "ex": "soft",
+    "still": 1
+   }
+  ]
+ },
+ {
+  "l": 379,
+  "set": "mykitchen",
+  "cam": {
+   "p": "medium",
+   "a": 0,
+   "move": "push"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.7,
+     -0.5
+    ],
+    "f": "rc",
+    "do": "stand",
+    "ex": "soft"
+   }
+  ]
+ },
+ {
+  "l": 379,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": -4,
+   "move": "creep"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.7,
+     -0.5
+    ],
+    "f": "rc",
+    "do": "stand",
+    "ex": "sad"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 380,
+  "set": "mykitchen",
+  "cam": {
+   "p": "face",
+   "a": 0
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.7,
+     -0.5
+    ],
+    "f": "rc",
+    "ex": "soft",
+    "talk": true,
+    "still": 1
+   }
+  ]
+ },
+ {
+  "l": 381,
+  "set": "mykitchen",
+  "cam": {
+   "p": "face",
+   "a": 3
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.3,
+     -0.3
+    ],
+    "f": "l",
+    "ex": "shock",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 382,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": -3
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.7,
+     -0.5
+    ],
+    "f": "r",
+    "do": "point",
+    "ex": "happy",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 383,
+  "set": "mykitchen",
+  "cam": {
+   "p": "two",
+   "a": 0
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.7,
+     -0.5
+    ],
+    "f": "r",
+    "do": "stand",
+    "ex": "soft",
+    "talk": true
+   },
+   {
+    "c": "you",
+    "at": [
+     0.4,
+     -0.3
+    ],
+    "f": "l",
+    "ex": "wow"
+   }
+  ]
+ },
+ {
+  "l": 383,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": -4,
+   "move": "hold",
+   "on": 1
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.7,
+     -0.5
+    ],
+    "f": "r",
+    "do": "stand",
+    "ex": "sad",
+    "talk": true
+   },
+   {
+    "c": "you",
+    "at": [
+     0.4,
+     -0.3
+    ],
+    "f": "l",
+    "ex": "shock"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 384,
+  "set": "mykitchen",
+  "cam": {
+   "p": "face",
+   "a": 4
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.4,
+     -0.3
+    ],
+    "f": "l",
+    "ex": "wow",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 385,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": -2
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.7,
+     -0.5
+    ],
+    "f": "rc",
+    "do": "stand",
+    "ex": "grin",
+    "talk": true
+   }
+  ],
+  "over": [
+   {
+    "k": "label",
+    "t": "LOUD GRAVY",
+    "at": 0.25
+   }
+  ]
+ },
+ {
+  "l": 385,
+  "set": "mykitchen",
+  "cam": {
+   "p": "face",
+   "a": 2,
+   "move": "drift"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.7,
+     -0.5
+    ],
+    "f": "rc",
+    "do": "stand",
+    "ex": "happy",
+    "talk": true
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 386,
+  "set": "mykitchen",
+  "cam": {
+   "p": "medium",
+   "a": 0,
+   "move": "pull"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.7,
+     -0.5
+    ],
+    "f": "r",
+    "ex": "soft",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 386,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": -4,
+   "move": "push"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.7,
+     -0.5
+    ],
+    "f": "r",
+    "ex": "sad",
+    "talk": true
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 387,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": -2
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.7,
+     -0.5
+    ],
+    "f": "r",
+    "ex": "sad",
+    "talk": true,
+    "still": 1
+   }
+  ]
+ },
+ {
+  "l": 388,
+  "set": "mykitchen",
+  "cam": {
+   "p": "face",
+   "a": 0,
+   "move": "pull"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.4,
+     -0.3
+    ],
+    "f": "l",
+    "ex": "sad",
+    "still": 1
+   }
+  ]
+ },
+ {
+  "l": 389,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": 2,
+   "move": "push"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.4,
+     -0.3
+    ],
+    "f": "l",
+    "ex": "cry",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 389,
+  "set": "mykitchen",
+  "cam": {
+   "p": "face",
+   "a": -2,
+   "move": "creep"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.4,
+     -0.3
+    ],
+    "f": "l",
+    "ex": "sad",
+    "talk": true
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 390,
+  "set": "mykitchen",
+  "cam": {
+   "p": "two",
+   "a": -2,
+   "move": "pull"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.5,
+     -0.6
+    ],
+    "f": "r",
+    "do": "reach",
+    "ex": "soft"
+   },
+   {
+    "c": "you",
+    "at": [
+     0.5,
+     -0.3
+    ],
+    "f": "l",
+    "ex": "sad"
+   }
+  ]
+ },
+ {
+  "l": 390,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": 2,
+   "move": "drift",
+   "on": 1
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.5,
+     -0.6
+    ],
+    "f": "r",
+    "do": "reach",
+    "ex": "sad"
+   },
+   {
+    "c": "you",
+    "at": [
+     0.5,
+     -0.3
+    ],
+    "f": "l",
+    "ex": "soft"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 391,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": 0
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.6,
+     -0.5
+    ],
+    "f": "r",
+    "ex": "soft",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 391,
+  "set": "mykitchen",
+  "cam": {
+   "p": "face",
+   "a": -4,
+   "move": "push"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.6,
+     -0.5
+    ],
+    "f": "r",
+    "ex": "sad",
+    "talk": true
+   }
+  ],
+  "at": 0.333
+ },
+ {
+  "l": 391,
+  "set": "mykitchen",
+  "cam": {
+   "p": "face",
+   "a": -4,
+   "move": "creep"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.6,
+     -0.5
+    ],
+    "f": "r",
+    "ex": "sad",
+    "talk": true
+   }
+  ],
+  "at": 0.667
+ },
+ {
+  "l": 392,
+  "set": "mykitchen",
+  "cam": {
+   "p": "medium",
+   "a": 0,
+   "move": "pull"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.6,
+     -0.5
+    ],
+    "f": "r",
+    "ex": "sad",
+    "talk": true,
+    "still": 1
+   }
+  ]
+ },
+ {
+  "l": 392,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": -4,
+   "move": "pull"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.6,
+     -0.5
+    ],
+    "f": "r",
+    "ex": "soft",
+    "talk": true,
+    "still": 1
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 393,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": -2
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.6,
+     -0.5
+    ],
+    "f": "r",
+    "ex": "soft",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 393,
+  "set": "mykitchen",
+  "cam": {
+   "p": "face",
+   "a": 2,
+   "move": "hold"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.6,
+     -0.5
+    ],
+    "f": "r",
+    "ex": "sad",
+    "talk": true
+   }
+  ],
+  "at": 0.333
+ },
+ {
+  "l": 393,
+  "set": "mykitchen",
+  "cam": {
+   "p": "face",
+   "a": 2,
+   "move": "push"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.6,
+     -0.5
+    ],
+    "f": "r",
+    "ex": "sad",
+    "talk": true
+   }
+  ],
+  "at": 0.667
+ },
+ {
+  "l": 394,
+  "set": "mykitchen",
+  "cam": {
+   "p": "face",
+   "a": 2,
+   "move": "pull"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.6,
+     -0.5
+    ],
+    "f": "rc",
+    "ex": "happy",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 395,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": 0,
+   "move": "push"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.6,
+     -0.5
+    ],
+    "f": "c",
+    "ex": "soft",
+    "talk": true,
+    "still": 1
+   }
+  ]
+ },
+ {
+  "l": 396,
+  "set": "mykitchen",
+  "cam": {
+   "p": "medium",
+   "a": 0
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.4,
+     -0.3
+    ],
+    "f": "l",
+    "ex": "cry",
+    "still": 1
+   }
+  ]
+ },
+ {
+  "l": 397,
+  "set": "mykitchen",
+  "cam": {
+   "p": "two",
+   "a": -3,
+   "move": "push"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.2,
+     -0.4
+    ],
+    "f": "l",
+    "do": "hug",
+    "to": [
+     -0.3,
+     -0.4
+    ],
+    "ex": "love"
+   },
+   {
+    "c": "dad",
+    "at": [
+     -0.6,
+     -0.4
+    ],
+    "f": "r",
+    "do": "hug",
+    "ex": "love"
+   }
+  ],
+  "over": [
+   {
+    "k": "hearts",
+    "at": 0.4
+   }
+  ]
+ },
+ {
+  "l": 397,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": 3,
+   "move": "pull",
+   "on": 1
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.2,
+     -0.4
+    ],
+    "f": "l",
+    "do": "hug",
+    "to": [
+     -0.3,
+     -0.4
+    ],
+    "ex": "love"
+   },
+   {
+    "c": "dad",
+    "at": [
+     -0.6,
+     -0.4
+    ],
+    "f": "r",
+    "do": "hug",
+    "ex": "love"
+   }
+  ],
+  "at": 0.333
+ },
+ {
+  "l": 397,
+  "set": "mykitchen",
+  "cam": {
+   "p": "face",
+   "a": 3,
+   "move": "drift"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.2,
+     -0.4
+    ],
+    "f": "l",
+    "do": "hug",
+    "to": [
+     -0.3,
+     -0.4
+    ],
+    "ex": "love"
+   },
+   {
+    "c": "dad",
+    "at": [
+     -0.6,
+     -0.4
+    ],
+    "f": "r",
+    "do": "hug",
+    "ex": "love"
+   }
+  ],
+  "at": 0.667
+ },
+ {
+  "l": 398,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": 0,
+   "move": "pull"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.2,
+     -0.4
+    ],
+    "f": "l",
+    "do": "hug",
+    "ex": "love",
+    "talk": true
+   },
+   {
+    "c": "dad",
+    "at": [
+     -0.6,
+     -0.4
+    ],
+    "f": "r",
+    "do": "hug",
+    "ex": "love"
+   }
+  ]
+ },
+ {
+  "l": 398,
+  "set": "mykitchen",
+  "cam": {
+   "p": "face",
+   "a": -4,
+   "move": "pull",
+   "on": 1
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.2,
+     -0.4
+    ],
+    "f": "l",
+    "do": "hug",
+    "ex": "love",
+    "talk": true
+   },
+   {
+    "c": "dad",
+    "at": [
+     -0.6,
+     -0.4
+    ],
+    "f": "r",
+    "do": "hug",
+    "ex": "love"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 399,
+  "set": "mykitchen",
+  "cam": {
+   "p": "two",
+   "a": 2
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.2,
+     -0.4
+    ],
+    "f": "l",
+    "do": "hug",
+    "ex": "happy",
+    "talk": true
+   },
+   {
+    "c": "dad",
+    "at": [
+     -0.6,
+     -0.4
+    ],
+    "f": "r",
+    "do": "hug",
+    "ex": "happy"
+   }
+  ]
+ },
+ {
+  "l": 399,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": -2,
+   "move": "creep",
+   "on": 1
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.2,
+     -0.4
+    ],
+    "f": "l",
+    "do": "hug",
+    "ex": "grin",
+    "talk": true
+   },
+   {
+    "c": "dad",
+    "at": [
+     -0.6,
+     -0.4
+    ],
+    "f": "r",
+    "do": "hug",
+    "ex": "grin"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 400,
+  "set": "mykitchen",
+  "cam": {
+   "p": "wide",
+   "a": 0,
+   "move": "pull"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.0,
+     -0.4
+    ],
+    "f": "l",
+    "do": "stand",
+    "ex": "happy"
+   },
+   {
+    "c": "dad",
+    "at": [
+     -0.6,
+     -0.4
+    ],
+    "f": "r",
+    "do": "stand",
+    "ex": "happy"
+   }
+  ],
+  "over": [
+   {
+    "k": "sparkle",
+    "at": 0.25
+   }
+  ]
+ },
+ {
+  "l": 401,
+  "set": "mykitchen",
+  "cam": {
+   "p": "low",
+   "a": -6,
+   "move": "push"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.0,
+     -0.4
+    ],
+    "f": "c",
+    "do": "look",
+    "look": "up",
+    "ex": "wow"
+   }
+  ]
+ },
+ {
+  "l": 401,
+  "set": "mykitchen",
+  "cam": {
+   "p": "medium",
+   "a": 6,
+   "move": "push"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.0,
+     -0.4
+    ],
+    "f": "c",
+    "do": "look",
+    "look": "up",
+    "ex": "shock"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 402,
+  "set": "mykitchen",
+  "cam": {
+   "p": "wide",
+   "a": 0,
+   "move": "pull"
+  },
+  "shake": 0.14,
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.0,
+     -0.4
+    ],
+    "f": "c",
+    "do": "cheer",
+    "ex": "happy"
+   },
+   {
+    "c": "dad",
+    "at": [
+     -0.6,
+     -0.4
+    ],
+    "f": "c",
+    "do": "stand",
+    "ex": "happy"
+   }
+  ],
+  "sfx": [
+   [
+    "whoosh-medium-soft",
+    0.1,
+    0.7
+   ]
+  ]
+ },
+ {
+  "l": 403,
+  "insert": {
+   "k": "dial",
+   "from": 1,
+   "to": 0,
+   "max": 10,
+   "suf": " FL",
+   "t": "HOME!",
+   "bgc": [
+    "#c8f5df",
+    "#5ec298"
+   ]
+  }
+ },
+ {
+  "l": 404,
+  "set": "mykitchen",
+  "cam": {
+   "p": "wide",
+   "a": 4
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.2,
+     -0.3
+    ],
+    "f": "r",
+    "ex": "happy"
+   },
+   {
+    "c": "dad",
+    "at": [
+     -0.6,
+     -0.4
+    ],
+    "f": "r",
+    "ex": "happy"
+   }
+  ]
+ },
+ {
+  "l": 404,
+  "set": "mykitchen",
+  "cam": {
+   "p": "medium",
+   "a": -4,
+   "move": "creep",
+   "on": 1
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.2,
+     -0.3
+    ],
+    "f": "r",
+    "ex": "grin"
+   },
+   {
+    "c": "dad",
+    "at": [
+     -0.6,
+     -0.4
+    ],
+    "f": "r",
+    "ex": "grin"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 405,
+  "set": "mykitchen",
+  "cam": {
+   "p": "medium",
+   "a": -4,
+   "move": "push"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     1.4,
+     -0.5
+    ],
+    "f": "r",
+    "do": "stand",
+    "ex": "happy"
+   }
+  ]
+ },
+ {
+  "l": 406,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": 4
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.8,
+     -0.3
+    ],
+    "f": "l",
+    "do": "wave",
+    "ex": "happy",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 407,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": -3
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.5,
+     -0.4
+    ],
+    "f": "r",
+    "do": "stand",
+    "ex": "grin",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 407,
+  "set": "mykitchen",
+  "cam": {
+   "p": "face",
+   "a": 3,
+   "move": "pull"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.5,
+     -0.4
+    ],
+    "f": "r",
+    "do": "stand",
+    "ex": "happy",
+    "talk": true
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 408,
+  "set": "mykitchen",
+  "cam": {
+   "p": "wide",
+   "a": 0,
+   "move": "drift"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     0.55,
+     -0.35
+    ],
+    "f": "r",
+    "do": "sit",
+    "ex": "happy"
+   },
+   {
+    "c": "you",
+    "at": [
+     2.15,
+     -0.35
+    ],
+    "f": "l",
+    "do": "sit",
+    "ex": "happy"
+   }
+  ]
+ },
+ {
+  "l": 408,
+  "set": "mykitchen",
+  "cam": {
+   "p": "two",
+   "a": -4,
+   "move": "hold",
+   "on": 1
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     0.55,
+     -0.35
+    ],
+    "f": "r",
+    "do": "sit",
+    "ex": "grin"
+   },
+   {
+    "c": "you",
+    "at": [
+     2.15,
+     -0.35
+    ],
+    "f": "l",
+    "do": "sit",
+    "ex": "grin"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 409,
+  "insert": {
+   "k": "object",
+   "item": "soupbowl",
+   "s": 3.4,
+   "y": 540,
+   "bgc": [
+    "#ffe9bd",
+    "#f2b86d"
+   ]
+  },
+  "over": [
+   {
+    "k": "text",
+    "t": "HOT SOUP!",
+    "at": 0.25,
+    "x": 960,
+    "y": 930,
+    "s": 88,
+    "c": "#2b2442"
+   }
+  ]
+ },
+ {
+  "l": 410,
+  "set": "mykitchen",
+  "cam": {
+   "p": "medium",
+   "a": -4,
+   "move": "pull"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "biscuit",
+    "at": [
+     1.5,
+     0.2
+    ],
+    "f": "r",
+    "do": "sit",
+    "ex": "happy"
+   },
+   {
+    "c": "you",
+    "at": [
+     2.15,
+     -0.35
+    ],
+    "f": "l",
+    "do": "sit",
+    "ex": "love"
+   }
+  ],
+  "sfx": [
+   [
+    "dog-1",
+    0.2,
+    0.45
+   ]
+  ]
+ },
+ {
+  "l": 410,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": 4,
+   "move": "drift",
+   "on": 1
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "biscuit",
+    "at": [
+     1.5,
+     0.2
+    ],
+    "f": "r",
+    "do": "sit",
+    "ex": "grin"
+   },
+   {
+    "c": "you",
+    "at": [
+     2.15,
+     -0.35
+    ],
+    "f": "l",
+    "do": "sit",
+    "ex": "love"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 411,
+  "set": "porch",
+  "cam": {
+   "p": "medium",
+   "a": 5
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     0.0,
+     -0.3
+    ],
+    "f": "c",
+    "do": "hold",
+    "hold": {
+     "k": "cardboard_closed",
+     "s": 1.35
+    },
+    "ex": "grin"
+   }
+  ]
+ },
+ {
+  "l": 411,
+  "set": "porch",
+  "cam": {
+   "p": "close",
+   "a": -5,
+   "move": "push"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     0.0,
+     -0.3
+    ],
+    "f": "c",
+    "do": "hold",
+    "hold": {
+     "k": "cardboard_closed",
+     "s": 1.35
+    },
+    "ex": "happy"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 412,
+  "insert": {
+   "k": "object",
+   "item": "cardboard_closed",
+   "s": 2.9,
+   "y": 540,
+   "bgc": [
+    "#d4f0d8",
+    "#7cc490"
+   ]
+  }
+ },
+ {
+  "l": 413,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": -4,
+   "move": "push"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     1.4,
+     -0.3
+    ],
+    "f": "c",
+    "do": "laugh",
+    "ex": "laugh"
+   }
+  ]
+ },
+ {
+  "l": 414,
+  "set": "mykitchen",
+  "cam": {
+   "p": "two",
+   "a": 4,
+   "move": "pull"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.5,
+     -0.5
+    ],
+    "f": "r",
+    "do": "knock",
+    "grip": {
+     "at": [
+      -0.15,
+      1.1,
+      -0.9
+     ],
+     "hands": 1,
+     "knock": 1
+    },
+    "ex": "laugh"
+   },
+   {
+    "c": "you",
+    "at": [
+     0.8,
+     -0.3
+    ],
+    "f": "l",
+    "ex": "happy"
+   }
+  ]
+ },
+ {
+  "l": 414,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": -4,
+   "move": "creep",
+   "on": 1
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.5,
+     -0.5
+    ],
+    "f": "r",
+    "do": "knock",
+    "grip": {
+     "at": [
+      -0.15,
+      1.1,
+      -0.9
+     ],
+     "hands": 1,
+     "knock": 1
+    },
+    "ex": "grin"
+   },
+   {
+    "c": "you",
+    "at": [
+     0.8,
+     -0.3
+    ],
+    "f": "l",
+    "ex": "grin"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 415,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": 0
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.5,
+     -0.5
+    ],
+    "f": "rc",
+    "do": "knock",
+    "ex": "happy"
+   }
+  ],
+  "sfx": [
+   [
+    "158-knock",
+    0.35,
+    0.55
+   ]
+  ]
+ },
+ {
+  "l": 416,
+  "set": "mykitchen",
+  "cam": {
+   "p": "medium",
+   "a": -5
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.5,
+     -0.5
+    ],
+    "f": "l",
+    "do": "think",
+    "ex": "suspicious"
+   }
+  ]
+ },
+ {
+  "l": 416,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": 5,
+   "move": "push"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.5,
+     -0.5
+    ],
+    "f": "l",
+    "do": "think",
+    "ex": "bored"
+   }
+  ],
+  "at": 0.333
+ },
+ {
+  "l": 416,
+  "set": "mykitchen",
+  "cam": {
+   "p": "face",
+   "a": 5,
+   "move": "creep"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.5,
+     -0.5
+    ],
+    "f": "l",
+    "do": "think",
+    "ex": "bored"
+   }
+  ],
+  "at": 0.667
+ },
+ {
+  "l": 417,
+  "set": "mykitchen",
+  "cam": {
+   "p": "face",
+   "a": 3
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.5,
+     -0.5
+    ],
+    "f": "lc",
+    "ex": "suspicious",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 417,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": -3,
+   "move": "pull"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.5,
+     -0.5
+    ],
+    "f": "lc",
+    "ex": "bored",
+    "talk": true
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 418,
+  "set": "mykitchen",
+  "cam": {
+   "p": "two",
+   "a": 0
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.5,
+     -0.5
+    ],
+    "f": "r",
+    "ex": "neutral",
+    "still": 1
+   },
+   {
+    "c": "you",
+    "at": [
+     0.8,
+     -0.3
+    ],
+    "f": "l",
+    "ex": "shock",
+    "still": 1
+   }
+  ]
+ },
+ {
+  "l": 419,
+  "set": "mykitchen",
+  "cam": {
+   "p": "face",
+   "a": -5
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.8,
+     -0.3
+    ],
+    "f": "l",
+    "ex": "panic",
+    "still": 1
+   }
+  ]
+ },
+ {
+  "l": 420,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": 5
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.8,
+     -0.3
+    ],
+    "f": "l",
+    "do": "point",
+    "ex": "angry",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 421,
+  "set": "mykitchen",
+  "cam": {
+   "p": "face",
+   "a": -4,
+   "move": "push"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.5,
+     -0.5
+    ],
+    "f": "c",
+    "ex": "strain",
+    "talk": true,
+    "still": 1
+   }
+  ]
+ },
+ {
+  "l": 422,
+  "set": "mykitchen",
+  "cam": {
+   "p": "two",
+   "a": 12,
+   "move": "punch",
+   "when": 0.1
+  },
+  "shake": 0.24,
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.8,
+     -0.3
+    ],
+    "f": "c",
+    "do": "fallback",
+    "ex": "shock"
+   },
+   {
+    "c": "dad",
+    "at": [
+     -0.5,
+     -0.5
+    ],
+    "f": "c",
+    "do": "shock",
+    "ex": "shock"
+   }
+  ],
+  "over": [
+   {
+    "k": "hit",
+    "at": 0.1,
+    "on": 0
+   },
+   {
+    "k": "label",
+    "t": "FLOOR 2!",
+    "at": 0.2
+   }
+  ],
+  "sfx": [
+   [
+    "boom-hit-strong",
+    0.05,
+    0.9
+   ]
+  ]
+ },
+ {
+  "l": 423,
+  "set": "hotelstair",
+  "cam": {
+   "p": "wide",
+   "a": -10,
+   "move": "tilt"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.4,
+     -0.2
+    ],
+    "f": "c",
+    "do": "look",
+    "look": "up",
+    "ex": "shock"
+   }
+  ]
+ },
+ {
+  "l": 424,
+  "set": "mykitchen",
+  "cam": {
+   "p": "high",
+   "a": 6
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.5,
+     -0.5
+    ],
+    "f": "c",
+    "do": "look",
+    "look": "up",
+    "ex": "wow"
+   }
+  ]
+ },
+ {
+  "l": 424,
+  "set": "mykitchen",
+  "cam": {
+   "p": "medium",
+   "a": -6,
+   "move": "creep"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.5,
+     -0.5
+    ],
+    "f": "c",
+    "do": "look",
+    "look": "up",
+    "ex": "shock"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 425,
+  "set": "mykitchen",
+  "cam": {
+   "p": "face",
+   "a": 7
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.8,
+     -0.3
+    ],
+    "f": "l",
+    "do": "facepalm",
+    "ex": "angry",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 426,
+  "set": "mykitchen",
+  "cam": {
+   "p": "medium",
+   "a": -4
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.5,
+     -0.5
+    ],
+    "f": "rc",
+    "do": "shrug",
+    "ex": "smug"
+   }
+  ]
+ },
+ {
+  "l": 426,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": 4,
+   "move": "push"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.5,
+     -0.5
+    ],
+    "f": "rc",
+    "do": "shrug",
+    "ex": "grin"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 427,
+  "set": "mykitchen",
+  "cam": {
+   "p": "two",
+   "a": 0,
+   "move": "push"
+  },
+  "extras": 0,
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.5,
+     -0.5
+    ],
+    "f": "r",
+    "do": "hold",
+    "hold": {
+     "k": "bucket",
+     "s": 1.25
+    },
+    "ex": "grin",
+    "talk": true
+   },
+   {
+    "c": "you",
+    "at": [
+     0.8,
+     -0.3
+    ],
+    "f": "l",
+    "do": "facepalm",
+    "ex": "tired"
+   }
+  ]
+ }
+]

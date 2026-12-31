@@ -1,0 +1,1357 @@
+[
+ {
+  "l": 99,
+  "set": "hotelstair",
+  "cam": {
+   "p": "wide",
+   "a": -5,
+   "move": "pan"
+  },
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     -0.6,
+     -0.2
+    ],
+    "f": "r",
+    "do": "hammer",
+    "ex": "proud"
+   },
+   {
+    "c": "you",
+    "at": [
+     0.7,
+     -0.2
+    ],
+    "f": "l",
+    "do": "hips",
+    "ex": "bored"
+   }
+  ]
+ },
+ {
+  "l": 99,
+  "set": "hotelstair",
+  "cam": {
+   "p": "two",
+   "a": 5,
+   "move": "push",
+   "on": 1
+  },
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     -0.6,
+     -0.2
+    ],
+    "f": "r",
+    "do": "hammer",
+    "ex": "proud"
+   },
+   {
+    "c": "you",
+    "at": [
+     0.7,
+     -0.2
+    ],
+    "f": "l",
+    "do": "hips",
+    "ex": "suspicious"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 100,
+  "insert": {
+   "k": "list",
+   "t": "RICO'S HOTEL",
+   "items": [
+    "FL 2: LOBBY",
+    "FL 3: SCOOTERS",
+    "FL 4: OLD SHOES",
+    "FL 8: SKY LOUNGE"
+   ],
+   "bgc": [
+    "#ffebb8",
+    "#e8b86a"
+   ]
+  }
+ },
+ {
+  "l": 101,
+  "set": "hotelstair",
+  "cam": {
+   "p": "high",
+   "a": 8,
+   "move": "drift"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.2,
+     -0.2
+    ],
+    "f": "c",
+    "do": "tired",
+    "ex": "tired",
+    "look": "down"
+   }
+  ]
+ },
+ {
+  "l": 101,
+  "set": "hotelstair",
+  "cam": {
+   "p": "medium",
+   "a": -8,
+   "move": "drift"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.2,
+     -0.2
+    ],
+    "f": "c",
+    "do": "tired",
+    "ex": "sad",
+    "look": "down"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 102,
+  "set": "mykitchen",
+  "cam": {
+   "p": "medium",
+   "a": -5
+  },
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.5,
+     -0.6
+    ],
+    "f": "c",
+    "do": "hold",
+    "hold": {
+     "k": "soupbowl",
+     "s": 1.15
+    },
+    "ex": "happy",
+    "look": "up"
+   }
+  ]
+ },
+ {
+  "l": 102,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": 5,
+   "move": "creep"
+  },
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.5,
+     -0.6
+    ],
+    "f": "c",
+    "do": "hold",
+    "hold": {
+     "k": "soupbowl",
+     "s": 1.15
+    },
+    "ex": "grin",
+    "look": "up"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 103,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": 4,
+   "move": "drift"
+  },
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.5,
+     -0.6
+    ],
+    "f": "rc",
+    "do": "call",
+    "hold": "soupbowl",
+    "ex": "grin",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 104,
+  "set": "hotelstair",
+  "cam": {
+   "p": "close",
+   "a": -6,
+   "move": "creep"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.2,
+     -0.2
+    ],
+    "f": "c",
+    "do": "sitfloor",
+    "ex": "tired"
+   }
+  ]
+ },
+ {
+  "l": 105,
+  "set": "hotelstair",
+  "cam": {
+   "p": "face",
+   "a": 4,
+   "move": "drift"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.2,
+     -0.2
+    ],
+    "f": "c",
+    "ex": "bored",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 106,
+  "set": "mykitchen",
+  "cam": {
+   "p": "wide",
+   "a": 0
+  },
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.5,
+     -0.6
+    ],
+    "f": "c",
+    "do": "stand",
+    "hold": "soupbowl",
+    "ex": "neutral",
+    "still": 1
+   }
+  ]
+ },
+ {
+  "l": 107,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": -3
+  },
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.5,
+     -0.6
+    ],
+    "f": "c",
+    "do": "look",
+    "look": "down",
+    "ex": "sad",
+    "still": 1
+   }
+  ]
+ },
+ {
+  "l": 108,
+  "set": "mykitchen",
+  "cam": {
+   "p": "face",
+   "a": 2,
+   "move": "creep"
+  },
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.5,
+     -0.6
+    ],
+    "f": "c",
+    "ex": "soft",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 109,
+  "set": "hotelstair",
+  "cam": {
+   "p": "medium",
+   "a": 0
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.2,
+     -0.2
+    ],
+    "f": "c",
+    "do": "sitfloor",
+    "ex": "neutral",
+    "still": 1
+   }
+  ]
+ },
+ {
+  "l": 110,
+  "set": "hotelstair",
+  "cam": {
+   "p": "two",
+   "a": 6,
+   "move": "creep"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.2
+    ],
+    "f": "r",
+    "do": "stand",
+    "ex": "bored"
+   },
+   {
+    "c": "rico",
+    "at": [
+     0.7,
+     -0.2
+    ],
+    "f": "l",
+    "do": "pull",
+    "ex": "happy",
+    "grip": [
+     -0.15,
+     0.95,
+     -0.35
+    ]
+   }
+  ]
+ },
+ {
+  "l": 110,
+  "set": "hotelstair",
+  "cam": {
+   "p": "close",
+   "a": -6,
+   "move": "pull",
+   "on": 1
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.2
+    ],
+    "f": "r",
+    "do": "stand",
+    "ex": "suspicious"
+   },
+   {
+    "c": "rico",
+    "at": [
+     0.7,
+     -0.2
+    ],
+    "f": "l",
+    "do": "pull",
+    "ex": "grin",
+    "grip": [
+     -0.15,
+     0.95,
+     -0.35
+    ]
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 111,
+  "set": "hotelstair",
+  "cam": {
+   "p": "wide",
+   "a": -4
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.2
+    ],
+    "f": "r",
+    "ex": "neutral"
+   },
+   {
+    "c": "rico",
+    "at": [
+     0.6,
+     -0.2
+    ],
+    "f": "l",
+    "ex": "neutral"
+   }
+  ]
+ },
+ {
+  "l": 111,
+  "set": "hotelstair",
+  "cam": {
+   "p": "two",
+   "a": 4,
+   "move": "hold",
+   "on": 1
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.2
+    ],
+    "f": "r",
+    "ex": "suspicious"
+   },
+   {
+    "c": "rico",
+    "at": [
+     0.6,
+     -0.2
+    ],
+    "f": "l",
+    "ex": "suspicious"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 112,
+  "set": "hotelstair",
+  "cam": {
+   "p": "full",
+   "a": -6
+  },
+  "who": [
+   {
+    "c": "alvarez",
+    "at": [
+     -1.2,
+     -0.2
+    ],
+    "f": "r",
+    "do": "walk",
+    "to": [
+     0.0,
+     -0.2
+    ],
+    "hold": {
+     "k": "wateringcan",
+     "s": 1.1
+    },
+    "ex": "tired"
+   }
+  ]
+ },
+ {
+  "l": 113,
+  "set": "hotelstair",
+  "cam": {
+   "p": "medium",
+   "a": 4,
+   "move": "drift"
+  },
+  "who": [
+   {
+    "c": "alvarez",
+    "at": [
+     0.0,
+     -0.2
+    ],
+    "f": "rc",
+    "do": "hold",
+    "hold": "wateringcan",
+    "ex": "tired"
+   }
+  ]
+ },
+ {
+  "l": 113,
+  "set": "hotelstair",
+  "cam": {
+   "p": "close",
+   "a": -4,
+   "move": "drift"
+  },
+  "who": [
+   {
+    "c": "alvarez",
+    "at": [
+     0.0,
+     -0.2
+    ],
+    "f": "rc",
+    "do": "hold",
+    "hold": "wateringcan",
+    "ex": "sad"
+   }
+  ],
+  "at": 0.333
+ },
+ {
+  "l": 113,
+  "set": "hotelstair",
+  "cam": {
+   "p": "face",
+   "a": -4,
+   "move": "drift"
+  },
+  "who": [
+   {
+    "c": "alvarez",
+    "at": [
+     0.0,
+     -0.2
+    ],
+    "f": "rc",
+    "do": "hold",
+    "hold": "wateringcan",
+    "ex": "sad"
+   }
+  ],
+  "at": 0.667
+ },
+ {
+  "l": 114,
+  "set": "hotelstair",
+  "cam": {
+   "p": "two",
+   "a": -4,
+   "move": "creep"
+  },
+  "who": [
+   {
+    "c": "alvarez",
+    "at": [
+     -0.6,
+     -0.2
+    ],
+    "f": "r",
+    "do": "stand",
+    "hold": "wateringcan",
+    "ex": "smug"
+   },
+   {
+    "c": "you",
+    "at": [
+     0.7,
+     -0.2
+    ],
+    "f": "l",
+    "do": "stand",
+    "ex": "happy"
+   }
+  ]
+ },
+ {
+  "l": 114,
+  "set": "hotelstair",
+  "cam": {
+   "p": "close",
+   "a": 4,
+   "move": "push",
+   "on": 1
+  },
+  "who": [
+   {
+    "c": "alvarez",
+    "at": [
+     -0.6,
+     -0.2
+    ],
+    "f": "r",
+    "do": "stand",
+    "hold": "wateringcan",
+    "ex": "grin"
+   },
+   {
+    "c": "you",
+    "at": [
+     0.7,
+     -0.2
+    ],
+    "f": "l",
+    "do": "stand",
+    "ex": "grin"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 115,
+  "set": "hotelstair",
+  "cam": {
+   "p": "close",
+   "on": 0,
+   "a": 5
+  },
+  "who": [
+   {
+    "c": "alvarez",
+    "at": [
+     -0.6,
+     -0.2
+    ],
+    "f": "r",
+    "hold": "wateringcan",
+    "ex": "happy",
+    "talk": true
+   },
+   {
+    "c": "you",
+    "at": [
+     0.7,
+     -0.2
+    ],
+    "f": "l",
+    "ex": "grin"
+   }
+  ]
+ },
+ {
+  "l": 115,
+  "set": "hotelstair",
+  "cam": {
+   "p": "face",
+   "on": 1,
+   "a": -5,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "alvarez",
+    "at": [
+     -0.6,
+     -0.2
+    ],
+    "f": "r",
+    "hold": "wateringcan",
+    "ex": "grin",
+    "talk": true
+   },
+   {
+    "c": "you",
+    "at": [
+     0.7,
+     -0.2
+    ],
+    "f": "l",
+    "ex": "happy"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 116,
+  "set": "hotelstair",
+  "cam": {
+   "p": "close",
+   "on": 1,
+   "a": -4,
+   "move": "creep"
+  },
+  "who": [
+   {
+    "c": "alvarez",
+    "at": [
+     -0.6,
+     -0.2
+    ],
+    "f": "r",
+    "ex": "happy"
+   },
+   {
+    "c": "you",
+    "at": [
+     0.7,
+     -0.2
+    ],
+    "f": "l",
+    "do": "cheer",
+    "ex": "proud",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 117,
+  "set": "hotelstair",
+  "cam": {
+   "p": "two",
+   "a": 4
+  },
+  "who": [
+   {
+    "c": "alvarez",
+    "at": [
+     -0.6,
+     -0.2
+    ],
+    "f": "r",
+    "do": "point",
+    "ex": "smug",
+    "talk": true
+   },
+   {
+    "c": "you",
+    "at": [
+     0.7,
+     -0.2
+    ],
+    "f": "l",
+    "ex": "happy"
+   }
+  ]
+ },
+ {
+  "l": 118,
+  "set": "hotelstair",
+  "cam": {
+   "p": "close",
+   "on": 0,
+   "a": -6
+  },
+  "who": [
+   {
+    "c": "alvarez",
+    "at": [
+     -0.6,
+     -0.2
+    ],
+    "f": "r",
+    "ex": "grin",
+    "talk": true
+   },
+   {
+    "c": "you",
+    "at": [
+     0.7,
+     -0.2
+    ],
+    "f": "l",
+    "ex": "shock"
+   }
+  ]
+ },
+ {
+  "l": 118,
+  "set": "hotelstair",
+  "cam": {
+   "p": "face",
+   "on": 1,
+   "a": 6,
+   "move": "drift"
+  },
+  "who": [
+   {
+    "c": "alvarez",
+    "at": [
+     -0.6,
+     -0.2
+    ],
+    "f": "r",
+    "ex": "happy",
+    "talk": true
+   },
+   {
+    "c": "you",
+    "at": [
+     0.7,
+     -0.2
+    ],
+    "f": "l",
+    "ex": "panic"
+   }
+  ],
+  "at": 0.333
+ },
+ {
+  "l": 118,
+  "set": "hotelstair",
+  "cam": {
+   "p": "face",
+   "on": 0,
+   "a": 6,
+   "move": "hold"
+  },
+  "who": [
+   {
+    "c": "alvarez",
+    "at": [
+     -0.6,
+     -0.2
+    ],
+    "f": "r",
+    "ex": "happy",
+    "talk": true
+   },
+   {
+    "c": "you",
+    "at": [
+     0.7,
+     -0.2
+    ],
+    "f": "l",
+    "ex": "panic"
+   }
+  ],
+  "at": 0.667
+ },
+ {
+  "l": 119,
+  "set": "hotelstair",
+  "cam": {
+   "p": "face",
+   "a": 5,
+   "move": "drift"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.5,
+     -0.2
+    ],
+    "f": "lc",
+    "ex": "wow",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 120,
+  "set": "hotelstair",
+  "cam": {
+   "p": "close",
+   "a": -4,
+   "move": "creep"
+  },
+  "who": [
+   {
+    "c": "alvarez",
+    "at": [
+     -0.5,
+     -0.2
+    ],
+    "f": "r",
+    "do": "wave",
+    "ex": "happy",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 121,
+  "set": "hotelstair",
+  "cam": {
+   "p": "wide",
+   "a": 0,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.2,
+     -0.2
+    ],
+    "f": "c",
+    "do": "shock",
+    "ex": "wow"
+   }
+  ],
+  "over": [
+   {
+    "k": "sparkle",
+    "at": 0.2
+   }
+  ]
+ },
+ {
+  "l": 121,
+  "set": "hotelstair",
+  "cam": {
+   "p": "medium",
+   "a": -4,
+   "move": "hold"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.2,
+     -0.2
+    ],
+    "f": "c",
+    "do": "shock",
+    "ex": "shock"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 122,
+  "set": "hotelstair",
+  "cam": {
+   "p": "low",
+   "a": -8,
+   "move": "pull"
+  },
+  "shake": 0.14,
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.0,
+     -0.2
+    ],
+    "f": "c",
+    "do": "cheer",
+    "ex": "wow"
+   }
+  ],
+  "over": [
+   {
+    "k": "label",
+    "t": "FLOOR 7!",
+    "at": 0.2
+   }
+  ],
+  "sfx": [
+   [
+    "whoosh-medium-soft",
+    0.1,
+    0.75
+   ]
+  ]
+ },
+ {
+  "l": 123,
+  "insert": {
+   "k": "dial",
+   "from": 8,
+   "to": 7,
+   "max": 10,
+   "suf": " FL",
+   "t": "ONE REAL FACT!",
+   "bgc": [
+    "#c8f5df",
+    "#68c79c"
+   ]
+  }
+ },
+ {
+  "l": 124,
+  "set": "hotelstair",
+  "cam": {
+   "p": "medium",
+   "a": 6
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     0.0,
+     -0.2
+    ],
+    "f": "c",
+    "do": "look",
+    "look": "up",
+    "ex": "happy"
+   }
+  ]
+ },
+ {
+  "l": 125,
+  "set": "hotelstair",
+  "cam": {
+   "p": "close",
+   "a": -5
+  },
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     0.4,
+     -0.2
+    ],
+    "f": "lc",
+    "do": "jump",
+    "ex": "wow",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 125,
+  "set": "hotelstair",
+  "cam": {
+   "p": "face",
+   "a": 5,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "rico",
+    "at": [
+     0.4,
+     -0.2
+    ],
+    "f": "lc",
+    "do": "jump",
+    "ex": "shock",
+    "talk": true
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 126,
+  "set": "hotelstair",
+  "cam": {
+   "p": "two",
+   "a": 4
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.2
+    ],
+    "f": "r",
+    "do": "pointup",
+    "ex": "proud",
+    "talk": true
+   },
+   {
+    "c": "rico",
+    "at": [
+     0.6,
+     -0.2
+    ],
+    "f": "l",
+    "ex": "wow"
+   }
+  ]
+ },
+ {
+  "l": 126,
+  "set": "hotelstair",
+  "cam": {
+   "p": "close",
+   "a": -4,
+   "move": "hold",
+   "on": 1
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.2
+    ],
+    "f": "r",
+    "do": "pointup",
+    "ex": "proud",
+    "talk": true
+   },
+   {
+    "c": "rico",
+    "at": [
+     0.6,
+     -0.2
+    ],
+    "f": "l",
+    "ex": "shock"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 127,
+  "set": "mykitchen",
+  "cam": {
+   "p": "medium",
+   "a": -4,
+   "move": "drift"
+  },
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.6,
+     -0.6
+    ],
+    "f": "r",
+    "do": "knock",
+    "grip": {
+     "at": [
+      -0.15,
+      1.1,
+      -0.9
+     ],
+     "hands": 1,
+     "knock": 1
+    },
+    "ex": "soft"
+   }
+  ],
+  "sfx": [
+   [
+    "158-knock",
+    0.45,
+    0.5
+   ]
+  ]
+ },
+ {
+  "l": 127,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": 4,
+   "move": "creep"
+  },
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.6,
+     -0.6
+    ],
+    "f": "r",
+    "do": "knock",
+    "grip": {
+     "at": [
+      -0.15,
+      1.1,
+      -0.9
+     ],
+     "hands": 1,
+     "knock": 1
+    },
+    "ex": "sad"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 128,
+  "set": "mykitchen",
+  "cam": {
+   "p": "close",
+   "a": 4
+  },
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.6,
+     -0.6
+    ],
+    "f": "rc",
+    "do": "call",
+    "ex": "grin",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 128,
+  "set": "mykitchen",
+  "cam": {
+   "p": "face",
+   "a": -4,
+   "move": "drift"
+  },
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.6,
+     -0.6
+    ],
+    "f": "rc",
+    "do": "call",
+    "ex": "happy",
+    "talk": true
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 129,
+  "set": "mykitchen",
+  "cam": {
+   "p": "face",
+   "a": -4
+  },
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.6,
+     -0.6
+    ],
+    "f": "c",
+    "ex": "smug",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 130,
+  "set": "hotelstair",
+  "cam": {
+   "p": "close",
+   "a": 6
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.3,
+     -0.2
+    ],
+    "f": "c",
+    "do": "facepalm",
+    "ex": "bored",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 130,
+  "set": "hotelstair",
+  "cam": {
+   "p": "face",
+   "a": -6,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.3,
+     -0.2
+    ],
+    "f": "c",
+    "do": "facepalm",
+    "ex": "suspicious",
+    "talk": true
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 131,
+  "set": "mykitchen",
+  "cam": {
+   "p": "face",
+   "a": -3
+  },
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     -0.6,
+     -0.6
+    ],
+    "f": "r",
+    "ex": "neutral",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 132,
+  "set": "hotelstair",
+  "cam": {
+   "p": "medium",
+   "a": 5
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.3,
+     -0.2
+    ],
+    "f": "r",
+    "do": "fists",
+    "ex": "proud",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 132,
+  "set": "hotelstair",
+  "cam": {
+   "p": "close",
+   "a": -5,
+   "move": "creep"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.3,
+     -0.2
+    ],
+    "f": "r",
+    "do": "fists",
+    "ex": "proud",
+    "talk": true
+   }
+  ],
+  "at": 0.5
+ }
+]

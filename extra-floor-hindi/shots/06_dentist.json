@@ -1,0 +1,1279 @@
+[
+ {
+  "l": 158,
+  "set": "dentistroom",
+  "cam": {
+   "p": "wide",
+   "a": -4,
+   "move": "drift"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.4,
+     -1.12
+    ],
+    "f": "r",
+    "do": "sit",
+    "ex": "panic"
+   },
+   {
+    "c": "dad",
+    "at": [
+     0.6,
+     -1.12
+    ],
+    "f": "l",
+    "do": "sit",
+    "ex": "tired"
+   }
+  ]
+ },
+ {
+  "l": 158,
+  "set": "dentistroom",
+  "cam": {
+   "p": "medium",
+   "a": 4,
+   "move": "hold",
+   "on": 1
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.4,
+     -1.12
+    ],
+    "f": "r",
+    "do": "sit",
+    "ex": "shock"
+   },
+   {
+    "c": "dad",
+    "at": [
+     0.6,
+     -1.12
+    ],
+    "f": "l",
+    "do": "sit",
+    "ex": "sad"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 159,
+  "insert": {
+   "k": "choice",
+   "t": "MASK RULE",
+   "options": [
+    "Still counts?",
+    "Safe from masks?"
+   ],
+   "pick": 0,
+   "bgc": [
+    "#d0f2ee",
+    "#6ebdb5"
+   ]
+  }
+ },
+ {
+  "l": 160,
+  "set": "dentistroom",
+  "cam": {
+   "p": "two",
+   "a": 4
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.4,
+     -1.12
+    ],
+    "f": "r",
+    "do": "sit",
+    "ex": "panic",
+    "loop": "bounce"
+   },
+   {
+    "c": "dad",
+    "at": [
+     0.6,
+     -1.12
+    ],
+    "f": "l",
+    "do": "sit",
+    "ex": "soft"
+   }
+  ]
+ },
+ {
+  "l": 160,
+  "set": "dentistroom",
+  "cam": {
+   "p": "close",
+   "a": -4,
+   "move": "drift",
+   "on": 1
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.4,
+     -1.12
+    ],
+    "f": "r",
+    "do": "sit",
+    "ex": "shock",
+    "loop": "bounce"
+   },
+   {
+    "c": "dad",
+    "at": [
+     0.6,
+     -1.12
+    ],
+    "f": "l",
+    "do": "sit",
+    "ex": "sad"
+   }
+  ],
+  "at": 0.333
+ },
+ {
+  "l": 160,
+  "set": "dentistroom",
+  "cam": {
+   "p": "face",
+   "a": -4,
+   "move": "hold"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.4,
+     -1.12
+    ],
+    "f": "r",
+    "do": "sit",
+    "ex": "shock",
+    "loop": "bounce"
+   },
+   {
+    "c": "dad",
+    "at": [
+     0.6,
+     -1.12
+    ],
+    "f": "l",
+    "do": "sit",
+    "ex": "sad"
+   }
+  ],
+  "at": 0.667
+ },
+ {
+  "l": 161,
+  "set": "dentistroom",
+  "cam": {
+   "p": "close",
+   "on": 1,
+   "a": -5,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.4,
+     -1.12
+    ],
+    "f": "r",
+    "do": "sit",
+    "ex": "bored"
+   },
+   {
+    "c": "dad",
+    "at": [
+     0.5,
+     -0.4
+    ],
+    "f": "lc",
+    "do": "whisper",
+    "ex": "smug"
+   }
+  ],
+  "sfx": [
+   [
+    "158-knock",
+    0.3,
+    0.4
+   ]
+  ]
+ },
+ {
+  "l": 161,
+  "set": "dentistroom",
+  "cam": {
+   "p": "face",
+   "on": 0,
+   "a": 5,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.4,
+     -1.12
+    ],
+    "f": "r",
+    "do": "sit",
+    "ex": "suspicious"
+   },
+   {
+    "c": "dad",
+    "at": [
+     0.5,
+     -0.4
+    ],
+    "f": "lc",
+    "do": "whisper",
+    "ex": "grin"
+   }
+  ],
+  "at": 0.333
+ },
+ {
+  "l": 161,
+  "set": "dentistroom",
+  "cam": {
+   "p": "face",
+   "on": 1,
+   "a": 5,
+   "move": "creep"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.4,
+     -1.12
+    ],
+    "f": "r",
+    "do": "sit",
+    "ex": "suspicious"
+   },
+   {
+    "c": "dad",
+    "at": [
+     0.5,
+     -0.4
+    ],
+    "f": "lc",
+    "do": "whisper",
+    "ex": "grin"
+   }
+  ],
+  "at": 0.667
+ },
+ {
+  "l": 162,
+  "set": "dentistroom",
+  "cam": {
+   "p": "face",
+   "on": 0,
+   "a": 3,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     0.5,
+     -0.4
+    ],
+    "f": "lc",
+    "ex": "smug",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 163,
+  "set": "dentistroom",
+  "cam": {
+   "p": "close",
+   "a": -5
+  },
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     0.5,
+     -0.4
+    ],
+    "f": "lc",
+    "do": "look",
+    "ex": "grin",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 163,
+  "set": "dentistroom",
+  "cam": {
+   "p": "face",
+   "a": 5,
+   "move": "hold"
+  },
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     0.5,
+     -0.4
+    ],
+    "f": "lc",
+    "do": "look",
+    "ex": "happy",
+    "talk": true
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 164,
+  "set": "dentistroom",
+  "cam": {
+   "p": "face",
+   "a": 5,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.4
+    ],
+    "f": "rc",
+    "ex": "bored"
+   }
+  ]
+ },
+ {
+  "l": 165,
+  "set": "dentistroom",
+  "cam": {
+   "p": "close",
+   "a": -4
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.4
+    ],
+    "f": "r",
+    "do": "shrug",
+    "ex": "bored",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 165,
+  "set": "dentistroom",
+  "cam": {
+   "p": "face",
+   "a": 4,
+   "move": "drift"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.4
+    ],
+    "f": "r",
+    "do": "shrug",
+    "ex": "suspicious",
+    "talk": true
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 166,
+  "set": "dentistroom",
+  "cam": {
+   "p": "two",
+   "a": 4,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     0.5,
+     -0.4
+    ],
+    "f": "l",
+    "do": "shrug",
+    "hold": {
+     "k": "paper",
+     "s": 1.1
+    },
+    "ex": "smug",
+    "talk": true
+   },
+   {
+    "c": "you",
+    "at": [
+     -0.6,
+     -0.4
+    ],
+    "f": "r",
+    "ex": "tired"
+   }
+  ]
+ },
+ {
+  "l": 166,
+  "set": "dentistroom",
+  "cam": {
+   "p": "close",
+   "a": -4,
+   "move": "push",
+   "on": 1
+  },
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     0.5,
+     -0.4
+    ],
+    "f": "l",
+    "do": "shrug",
+    "hold": {
+     "k": "paper",
+     "s": 1.1
+    },
+    "ex": "grin",
+    "talk": true
+   },
+   {
+    "c": "you",
+    "at": [
+     -0.6,
+     -0.4
+    ],
+    "f": "r",
+    "ex": "sad"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 167,
+  "set": "dentistroom",
+  "cam": {
+   "p": "full",
+   "on": 0,
+   "a": -6,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "hygienist",
+    "at": [
+     1.5,
+     -0.8
+    ],
+    "f": "l",
+    "do": "wave",
+    "hold": {
+     "k": "clipboard",
+     "s": 1.0
+    },
+    "ex": "happy"
+   }
+  ]
+ },
+ {
+  "l": 167,
+  "set": "dentistroom",
+  "cam": {
+   "p": "close",
+   "on": 0,
+   "a": 6,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "hygienist",
+    "at": [
+     1.5,
+     -0.8
+    ],
+    "f": "l",
+    "do": "wave",
+    "hold": {
+     "k": "clipboard",
+     "s": 1.0
+    },
+    "ex": "grin"
+   }
+  ],
+  "at": 0.333
+ },
+ {
+  "l": 167,
+  "set": "dentistroom",
+  "cam": {
+   "p": "face",
+   "on": 0,
+   "a": 6,
+   "move": "drift"
+  },
+  "who": [
+   {
+    "c": "hygienist",
+    "at": [
+     1.5,
+     -0.8
+    ],
+    "f": "l",
+    "do": "wave",
+    "hold": {
+     "k": "clipboard",
+     "s": 1.0
+    },
+    "ex": "grin"
+   }
+  ],
+  "at": 0.667
+ },
+ {
+  "l": 168,
+  "set": "dentistroom",
+  "cam": {
+   "p": "close",
+   "a": 5
+  },
+  "who": [
+   {
+    "c": "hygienist",
+    "at": [
+     1.2,
+     -0.8
+    ],
+    "f": "lc",
+    "hold": "clipboard",
+    "ex": "grin",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 169,
+  "set": "dentistroom",
+  "cam": {
+   "p": "face",
+   "a": -6
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.4
+    ],
+    "f": "rc",
+    "ex": "strain"
+   }
+  ]
+ },
+ {
+  "l": 170,
+  "set": "dentistroom",
+  "cam": {
+   "p": "close",
+   "a": 4
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.4
+    ],
+    "f": "c",
+    "do": "think",
+    "ex": "panic"
+   }
+  ],
+  "over": [
+   {
+    "k": "mark",
+    "t": "?",
+    "at": 0.25
+   }
+  ]
+ },
+ {
+  "l": 170,
+  "set": "dentistroom",
+  "cam": {
+   "p": "face",
+   "a": -4,
+   "move": "drift"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.4
+    ],
+    "f": "c",
+    "do": "think",
+    "ex": "shock"
+   }
+  ],
+  "at": 0.333
+ },
+ {
+  "l": 170,
+  "set": "dentistroom",
+  "cam": {
+   "p": "face",
+   "a": -4,
+   "move": "hold"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.4
+    ],
+    "f": "c",
+    "do": "think",
+    "ex": "shock"
+   }
+  ],
+  "at": 0.667
+ },
+ {
+  "l": 171,
+  "set": "dentistroom",
+  "cam": {
+   "p": "two",
+   "a": -3
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.4
+    ],
+    "f": "r",
+    "do": "wave",
+    "ex": "grin",
+    "talk": true
+   },
+   {
+    "c": "hygienist",
+    "at": [
+     0.9,
+     -0.4
+    ],
+    "f": "l",
+    "ex": "suspicious"
+   }
+  ]
+ },
+ {
+  "l": 172,
+  "set": "porch",
+  "cam": {
+   "p": "low",
+   "a": -10,
+   "move": "pull"
+  },
+  "shake": 0.16,
+  "who": [
+   {
+    "c": "biscuit",
+    "at": [
+     0.2,
+     -0.3
+    ],
+    "f": "c",
+    "do": "sit",
+    "ex": "shock"
+   }
+  ],
+  "over": [
+   {
+    "k": "label",
+    "t": "FLOOR 24!",
+    "at": 0.2
+   }
+  ],
+  "sfx": [
+   [
+    "boom-hit-medium",
+    0.15,
+    0.7
+   ]
+  ]
+ },
+ {
+  "l": 172,
+  "set": "porch",
+  "cam": {
+   "p": "medium",
+   "a": 10,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "biscuit",
+    "at": [
+     0.2,
+     -0.3
+    ],
+    "f": "c",
+    "do": "sit",
+    "ex": "panic"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 173,
+  "set": "dentistroom",
+  "cam": {
+   "p": "medium",
+   "a": 6,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "kyle",
+    "at": [
+     0.4,
+     -0.4
+    ],
+    "f": "lc",
+    "do": "laugh",
+    "hold": "book",
+    "ex": "grin"
+   }
+  ]
+ },
+ {
+  "l": 173,
+  "set": "dentistroom",
+  "cam": {
+   "p": "close",
+   "a": -6,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "kyle",
+    "at": [
+     0.4,
+     -0.4
+    ],
+    "f": "lc",
+    "do": "laugh",
+    "hold": "book",
+    "ex": "happy"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 174,
+  "set": "dentistroom",
+  "cam": {
+   "p": "close",
+   "a": -4,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "kyle",
+    "at": [
+     0.4,
+     -0.4
+    ],
+    "f": "l",
+    "hold": "book",
+    "ex": "happy",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 175,
+  "set": "dentistroom",
+  "cam": {
+   "p": "face",
+   "a": 5
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.4,
+     -0.4
+    ],
+    "f": "rc",
+    "ex": "panic",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 175,
+  "set": "dentistroom",
+  "cam": {
+   "p": "close",
+   "a": -5,
+   "move": "drift"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.4,
+     -0.4
+    ],
+    "f": "rc",
+    "ex": "shock",
+    "talk": true
+   }
+  ],
+  "at": 0.333
+ },
+ {
+  "l": 175,
+  "set": "dentistroom",
+  "cam": {
+   "p": "medium",
+   "a": -5,
+   "move": "hold"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.4,
+     -0.4
+    ],
+    "f": "rc",
+    "ex": "shock",
+    "talk": true
+   }
+  ],
+  "at": 0.667
+ },
+ {
+  "l": 176,
+  "set": "dentistroom",
+  "cam": {
+   "p": "close",
+   "a": -4
+  },
+  "who": [
+   {
+    "c": "hygienist",
+    "at": [
+     0.8,
+     -0.4
+    ],
+    "f": "l",
+    "do": "laugh",
+    "ex": "happy",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 176,
+  "set": "dentistroom",
+  "cam": {
+   "p": "face",
+   "a": 4,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "hygienist",
+    "at": [
+     0.8,
+     -0.4
+    ],
+    "f": "l",
+    "do": "laugh",
+    "ex": "grin",
+    "talk": true
+   }
+  ],
+  "at": 0.333
+ },
+ {
+  "l": 176,
+  "set": "dentistroom",
+  "cam": {
+   "p": "face",
+   "a": 4,
+   "move": "creep"
+  },
+  "who": [
+   {
+    "c": "hygienist",
+    "at": [
+     0.8,
+     -0.4
+    ],
+    "f": "l",
+    "do": "laugh",
+    "ex": "grin",
+    "talk": true
+   }
+  ],
+  "at": 0.667
+ },
+ {
+  "l": 177,
+  "set": "dentistroom",
+  "cam": {
+   "p": "two",
+   "a": 4
+  },
+  "who": [
+   {
+    "c": "hygienist",
+    "at": [
+     0.8,
+     -0.4
+    ],
+    "f": "l",
+    "ex": "grin",
+    "talk": true
+   },
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.4
+    ],
+    "f": "r",
+    "ex": "tired"
+   }
+  ]
+ },
+ {
+  "l": 177,
+  "set": "dentistroom",
+  "cam": {
+   "p": "close",
+   "a": -4,
+   "move": "pull",
+   "on": 1
+  },
+  "who": [
+   {
+    "c": "hygienist",
+    "at": [
+     0.8,
+     -0.4
+    ],
+    "f": "l",
+    "ex": "happy",
+    "talk": true
+   },
+   {
+    "c": "you",
+    "at": [
+     -0.5,
+     -0.4
+    ],
+    "f": "r",
+    "ex": "sad"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 178,
+  "set": "dentistroom",
+  "cam": {
+   "p": "two",
+   "a": -3,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     0.5,
+     -0.4
+    ],
+    "f": "l",
+    "do": "offer",
+    "ex": "soft"
+   },
+   {
+    "c": "you",
+    "at": [
+     -0.6,
+     -0.4
+    ],
+    "f": "r",
+    "do": "phone",
+    "hold": "phone",
+    "ex": "panic"
+   }
+  ]
+ },
+ {
+  "l": 178,
+  "set": "dentistroom",
+  "cam": {
+   "p": "close",
+   "a": 3,
+   "move": "pull",
+   "on": 1
+  },
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     0.5,
+     -0.4
+    ],
+    "f": "l",
+    "do": "offer",
+    "ex": "sad"
+   },
+   {
+    "c": "you",
+    "at": [
+     -0.6,
+     -0.4
+    ],
+    "f": "r",
+    "do": "phone",
+    "hold": "phone",
+    "ex": "shock"
+   }
+  ],
+  "at": 0.333
+ },
+ {
+  "l": 178,
+  "set": "dentistroom",
+  "cam": {
+   "p": "face",
+   "a": 3,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     0.5,
+     -0.4
+    ],
+    "f": "l",
+    "do": "offer",
+    "ex": "sad"
+   },
+   {
+    "c": "you",
+    "at": [
+     -0.6,
+     -0.4
+    ],
+    "f": "r",
+    "do": "phone",
+    "hold": "phone",
+    "ex": "shock"
+   }
+  ],
+  "at": 0.667
+ },
+ {
+  "l": 179,
+  "set": "dentistroom",
+  "cam": {
+   "p": "close",
+   "a": 5,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.6,
+     -0.4
+    ],
+    "f": "rc",
+    "do": "type",
+    "hold": "phone",
+    "ex": "strain"
+   }
+  ]
+ },
+ {
+  "l": 179,
+  "set": "dentistroom",
+  "cam": {
+   "p": "face",
+   "a": -5,
+   "move": "creep"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.6,
+     -0.4
+    ],
+    "f": "rc",
+    "do": "type",
+    "hold": "phone",
+    "ex": "strain"
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 180,
+  "set": "dentistroom",
+  "cam": {
+   "p": "close",
+   "a": -4,
+   "move": "pull"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.6,
+     -0.4
+    ],
+    "f": "r",
+    "hold": "phone",
+    "ex": "bored",
+    "talk": true
+   }
+  ]
+ },
+ {
+  "l": 180,
+  "set": "dentistroom",
+  "cam": {
+   "p": "face",
+   "a": 4,
+   "move": "drift"
+  },
+  "who": [
+   {
+    "c": "you",
+    "at": [
+     -0.6,
+     -0.4
+    ],
+    "f": "r",
+    "hold": "phone",
+    "ex": "suspicious",
+    "talk": true
+   }
+  ],
+  "at": 0.5
+ },
+ {
+  "l": 181,
+  "set": "dentistroom",
+  "cam": {
+   "p": "face",
+   "a": 0,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     0.5,
+     -0.4
+    ],
+    "f": "c",
+    "ex": "sad",
+    "still": 1
+   }
+  ]
+ },
+ {
+  "l": 181,
+  "set": "dentistroom",
+  "cam": {
+   "p": "close",
+   "a": -4,
+   "move": "push"
+  },
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     0.5,
+     -0.4
+    ],
+    "f": "c",
+    "ex": "soft",
+    "still": 1
+   }
+  ],
+  "at": 0.333
+ },
+ {
+  "l": 181,
+  "set": "dentistroom",
+  "cam": {
+   "p": "medium",
+   "a": -4,
+   "move": "creep"
+  },
+  "who": [
+   {
+    "c": "dad",
+    "at": [
+     0.5,
+     -0.4
+    ],
+    "f": "c",
+    "ex": "soft",
+    "still": 1
+   }
+  ],
+  "at": 0.667
+ }
+]

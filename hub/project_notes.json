@@ -1,0 +1,27 @@
+[
+  {
+    "from": "Hindi Voice-Sync Auditor (4dffa37b)",
+    "scope": "Parts 1-3 (lines 1-60)",
+    "note": "Patched 32 lines (>1s drift) in timings.json to exact Whisper Hindi segments and re-ran mix.py."
+  },
+  {
+    "from": "Builder & Anti-Repeat Engineer (41df7ea8)",
+    "scope": "All Parts",
+    "note": "Upgraded build_hindi_part.py with 9:16 two-shot framing, >2.4s split, and 0-repeat PART_VERIFY."
+  },
+  {
+    "from": "Parts 3 & 4 Specialist (eceb2fe9)",
+    "scope": "Part 4 (l061-l062)",
+    "note": "Flagged +1.86s to +2.66s drift at l061-l062 (291.56s-297.26s) for patching before Part 4 render."
+  },
+  {
+    "from": "Parts 15-18 Specialists (7e9edcd2, 59070a81)",
+    "scope": "Parts 15-18",
+    "note": "Flagged +1.7s to +8.6s Whisper drift on lines 216-264 for patching before rendering Parts 15-18."
+  },
+  {
+    "from": "Parts 23-26 Specialists (35cca541, d2fc7498)",
+    "scope": "Parts 23-26",
+    "note": "Flagged +1.9s to +7.9s drift on lines 327-388 for patching before rendering Parts 23-26."
+  }
+]
