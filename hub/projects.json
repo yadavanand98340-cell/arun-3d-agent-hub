@@ -1,0 +1,14 @@
+{
+  "admin": "ARUN YADAV",
+  "active_project": "3d-cartoonstory-hindi",
+  "projects": [
+    {
+      "slug": "3d-cartoonstory-hindi",
+      "title": "3D CartoonStory Hindi Shorts (The Extra Floor)",
+      "type": "video-animation",
+      "status": "ACTIVE",
+      "total_parts": 29,
+      "drive_output_folder": "1tCQnkeLd5zcf72-gDoSrXVgZcuTRizjb"
+    }
+  ]
+}
