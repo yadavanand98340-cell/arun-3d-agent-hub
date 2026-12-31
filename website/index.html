@@ -178,7 +178,7 @@ function sha256(ascii) {
   }
   return result;
 }
-const DEFAULT_HASH = "e64516397592c3e9a37054fc4bb4fa7e72ef4f7c14802a90606b893d7209f654";
+const DEFAULT_HASH = "7eebee3cf1824cae81ce0ec26827aeaa1d552dfe4a5e561dddd3118dda5aacbf";
 function getTargetHash() { try { return localStorage.getItem("arun_hub_hash") || DEFAULT_HASH; } catch(e) { return DEFAULT_HASH; } }
 function toggleEye() { const i = document.getElementById("pwInput"); i.type = i.type === "password" ? "text" : "password"; }
 function showReset() { document.getElementById("loginView").classList.add("hidden"); document.getElementById("resetView").classList.remove("hidden"); }
