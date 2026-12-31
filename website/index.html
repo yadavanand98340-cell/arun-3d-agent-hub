@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow, noarchive">
-<title>ARUN-3D-ADMIN — Private Multi-Agent Hub</title>
+<title>ARUN-3D-ADMIN — Gemini &amp; Agent Hub</title>
 <style>
   :root {
     --bg: #0b0f19;
@@ -17,28 +17,35 @@
     --blue: #4ea8de;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
-  body { background: var(--bg); color: var(--text); padding: 18px; line-height: 1.5; }
-  .wrap { max-width: 1120px; margin: 0 auto; }
-  .lock-box { max-width: 440px; margin: 40px auto; background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 22px; text-align: center; }
-  .lock-box input, select { width: 100%; padding: 11px 14px; margin: 10px 0; border-radius: 8px; border: 1px solid var(--border); background: #070a12; color: var(--text); font-size: 15px; }
+  body { background: var(--bg); color: var(--text); padding: 14px; line-height: 1.5; }
+  .wrap { max-width: 980px; margin: 0 auto; }
+  .lock-box { max-width: 420px; margin: 40px auto; background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 22px; text-align: center; }
+  input, select, textarea { width: 100%; padding: 11px 14px; margin: 8px 0; border-radius: 10px; border: 1px solid var(--border); background: #070a12; color: var(--text); font-size: 14px; }
   .row-pw { display: flex; gap: 8px; align-items: center; }
   .row-pw input { flex: 1; }
-  .btn-sec { background: #1e2942; color: var(--text); border: 1px solid var(--border); padding: 10px 12px; border-radius: 8px; cursor: pointer; font-size: 13px; margin-top: 0; }
-  .header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; padding-bottom: 16px; border-bottom: 1px solid var(--border); margin-bottom: 20px; }
-  .badge { background: rgba(255,211,77,0.15); color: var(--accent); border: 1px solid rgba(255,211,77,0.4); padding: 4px 12px; border-radius: 999px; font-size: 13px; font-weight: 700; }
-  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; margin-bottom: 18px; }
-  .card h3 { font-size: 15px; margin-bottom: 8px; }
-  .tag { font-size: 11px; padding: 2px 8px; border-radius: 6px; font-weight: 600; display: inline-block; }
+  .btn-sec { background: #1e2942; color: var(--text); border: 1px solid var(--border); padding: 10px 14px; border-radius: 10px; cursor: pointer; font-size: 13px; white-space: nowrap; }
+  .header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; padding-bottom: 12px; border-bottom: 1px solid var(--border); margin-bottom: 14px; }
+  .badge { background: rgba(255,211,77,0.15); color: var(--accent); border: 1px solid rgba(255,211,77,0.4); padding: 4px 12px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .tabs { display: flex; gap: 8px; margin-bottom: 14px; }
+  .tab { flex: 1; padding: 10px; border-radius: 10px; border: 1px solid var(--border); background: var(--card); color: var(--muted); font-weight: 700; cursor: pointer; text-align: center; font-size: 13px; }
+  .tab.active { background: var(--accent); color: #111; border-color: var(--accent); }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px; margin-bottom: 14px; }
+  .muted { color: var(--muted); font-size: 12.5px; }
+  button.primary { background: var(--accent); color: #111; border: none; padding: 10px 16px; border-radius: 10px; font-weight: 700; cursor: pointer; font-size: 14px; }
+  .link-btn { background: none; border: none; color: var(--blue); cursor: pointer; font-size: 13px; margin-top: 10px; text-decoration: underline; }
+  .chat-log { height: 320px; overflow-y: auto; background: #070a12; border: 1px solid var(--border); border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 10px; margin: 10px 0; }
+  .msg { max-width: 86%; padding: 10px 13px; border-radius: 12px; font-size: 13.5px; white-space: pre-wrap; word-break: break-word; }
+  .msg.user { align-self: flex-end; background: #1f3358; color: #fff; border-bottom-right-radius: 4px; }
+  .msg.bot { align-self: flex-start; background: #172033; color: #e6edf7; border: 1px solid var(--border); border-bottom-left-radius: 4px; }
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0; }
+  .chip { background: #1b253b; color: #c7d5eb; border: 1px solid var(--border); padding: 5px 10px; border-radius: 999px; font-size: 12px; cursor: pointer; }
+  .cmd-box { background: #070a12; border: 1px solid var(--border); border-radius: 10px; padding: 12px; font-family: ui-monospace, monospace; font-size: 12px; color: #c7d5eb; white-space: pre-wrap; margin-top: 8px; }
+  table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 12.5px; }
+  th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--border); }
+  th { color: var(--muted); }
+  .tag { font-size: 11px; padding: 2px 7px; border-radius: 6px; font-weight: 600; }
   .tag.run { background: rgba(78,168,222,0.18); color: var(--blue); }
   .tag.done { background: rgba(61,220,151,0.18); color: var(--green); }
-  .muted { color: var(--muted); font-size: 13px; }
-  .cmd-box { background: #070a12; border: 1px solid var(--border); border-radius: 10px; padding: 14px; font-family: ui-monospace, monospace; font-size: 12.5px; color: #c7d5eb; white-space: pre-wrap; margin-top: 10px; }
-  button.primary { background: var(--accent); color: #111; border: none; padding: 10px 18px; border-radius: 8px; font-weight: 700; cursor: pointer; margin-top: 8px; width: 100%; font-size: 15px; }
-  .link-btn { background: none; border: none; color: var(--blue); cursor: pointer; font-size: 13px; margin-top: 12px; text-decoration: underline; }
-  table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 13px; }
-  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); }
-  th { color: var(--muted); font-weight: 600; }
-  code { font-family: ui-monospace, monospace; font-size: 12px; color: #9ecbff; }
   .hidden { display: none; }
 </style>
 </head>
@@ -46,20 +53,20 @@
 
 <div id="lockScreen" class="lock-box">
   <h2 style="font-size:20px; margin-bottom:6px;">ARUN-3D-ADMIN Hub</h2>
-  <p class="muted">Private Multi-Agent Workspace &bull; Search-Blocked (noindex)</p>
+  <p class="muted">Private Gemini &amp; Multi-Agent Workspace</p>
   <div id="loginView">
     <div class="row-pw">
       <input id="pwInput" type="password" placeholder="Enter Admin Password" onkeydown="if(event.key==='Enter') unlock();" />
       <button class="btn-sec" type="button" onclick="toggleEye()">Show</button>
     </div>
-    <button class="primary" onclick="unlock()">Unlock Hub</button>
+    <button class="primary" style="width:100%;" onclick="unlock()">Unlock Hub</button>
     <button class="link-btn" type="button" onclick="showReset()">Forgot / Reset Password?</button>
   </div>
   <div id="resetView" class="hidden">
-    <p class="muted" style="margin-top:8px;">Enter Recovery Code (<code>ARUN-3D-ADMIN</code>) and set a new password:</p>
+    <p class="muted" style="margin-top:8px;">Recovery Code: <code>ARUN-3D-ADMIN</code></p>
     <input id="recInput" type="text" placeholder="Recovery Code (ARUN-3D-ADMIN)" />
     <input id="newPwInput" type="password" placeholder="New Password" />
-    <button class="primary" onclick="doReset()">Save New Password</button>
+    <button class="primary" style="width:100%;" onclick="doReset()">Save New Password</button>
     <button class="link-btn" type="button" onclick="hideReset()">Back to Login</button>
   </div>
   <p id="err" class="muted" style="color:#ff6b6b; margin-top:10px;"></p>
@@ -68,67 +75,64 @@
 <div id="mainApp" class="wrap hidden">
   <div class="header">
     <div>
-      <h1 style="font-size:22px;">ARUN-3D-ADMIN — Private GitHub Multi-Agent Hub</h1>
-      <p class="muted">Repo: <code>yadavanand98340-cell/arun-3d-agent-hub</code> (Private) &bull; Zero Drive Access for Subagents</p>
+      <h1 style="font-size:19px;">Gemini &amp; Multi-Agent Studio</h1>
+      <p class="muted">Repo: <code>yadavanand98340-cell/arun-3d-agent-hub</code></p>
     </div>
     <span class="badge">ADMIN: ARUN YADAV</span>
   </div>
 
-  <div class="card">
-    <h3>Join Any Agent (From Any Account — Zero Drive Access Needed)</h3>
-    <p class="muted">Share repo <code>yadavanand98340-cell/arun-3d-agent-hub</code> with another account or paste this command in any Antigravity chat:</p>
-    <div class="cmd-box" id="joinCmd">ARUN-3D-ADMIN: GitHub repo yadavanand98340-cell/arun-3d-agent-hub clone karo aur hub/AGENT_HUB_LIVE.md read karo. Main Admin hoon. Apna Agent Name hub/project_notes.json mein register karo, agle 2 unclaimed parts claim karke build, Whisper sync-verify aur render karo, aur reports GitHub par push karo.</div>
-    <button class="primary" style="width:auto;" onclick="navigator.clipboard.writeText(document.getElementById('joinCmd').innerText); this.innerText='Copied!'; setTimeout(()=>this.innerText='Copy Join Command', 1500);">Copy Join Command</button>
+  <div class="tabs">
+    <div id="tabGem" class="tab active" onclick="switchTab('gem')">Gemini Chat (Mobile Style)</div>
+    <div id="tabAgents" class="tab" onclick="switchTab('agents')">Agents &amp; YouTube Studio</div>
   </div>
 
-  <div class="card">
-    <h3>YouTube Content Studio (Auto-Generate Title, Description &amp; Thumbnail Prompt)</h3>
-    <p class="muted">Select any Part (1–29) of 3D CartoonStory Hindi ("The Extra Floor"):</p>
-    <select id="partSel" onchange="genYT()"></select>
-    <div class="cmd-box" id="ytOut"></div>
-    <button class="primary" style="width:auto;" onclick="navigator.clipboard.writeText(document.getElementById('ytOut').innerText); this.innerText='Copied!'; setTimeout(()=>this.innerText='Copy YouTube Metadata', 1500);">Copy YouTube Metadata</button>
-  </div>
-
-  <div class="card">
-    <h3>Gemini AI Assistant (Your Private API Key — Saved Only in Your Browser)</h3>
-    <p class="muted">Never paste your API key in chat. Enter your Gemini API key here (stored only in your browser <code>localStorage</code>) to chat with Gemini anytime, even if Antigravity credits run out:</p>
-    <div class="row-pw" style="margin-top:8px;">
-      <input id="gemKey" type="password" placeholder="Paste Gemini API Key (saved locally in browser)" />
-      <button class="btn-sec" type="button" onclick="saveGemKey()">Save Key</button>
+  <div id="paneGem">
+    <div class="card">
+      <div class="row-pw">
+        <input id="gemKey" type="password" placeholder="Paste Gemini API Key (saved only in browser)" />
+        <select id="gemModel" style="width:auto; min-width:140px;">
+          <option value="gemini-2.5-flash">gemini-2.5-flash</option>
+          <option value="gemini-2.5-pro">gemini-2.5-pro</option>
+        </select>
+        <button class="btn-sec" type="button" onclick="saveGemKey()">Save</button>
+      </div>
+      <div class="chips">
+        <span class="chip" onclick="quickAsk('Improve this HTML dashboard with dark neon cards and a live progress bar')">Upgrade Website UI</span>
+        <span class="chip" onclick="quickAsk('Write a viral 60s Hindi YouTube Short script about a secret 13th floor in an apartment')">Hindi Short Script</span>
+        <span class="chip" onclick="quickAsk('Give 10 viral YouTube Shorts titles and hashtags for 3D Hindi cartoon story')">YouTube SEO Tags</span>
+      </div>
+      <div id="chatLog" class="chat-log">
+        <div class="msg bot">Hi Arun! Apni Gemini API Key upar Save karein, phir bilkul mobile Gemini ki tarah mujhse website upgrade, code, ya Hindi scripts banwayein.</div>
+      </div>
+      <div class="row-pw">
+        <input id="gemPrompt" type="text" placeholder="Ask Gemini anything..." onkeydown="if(event.key==='Enter') askGemini();" />
+        <button class="primary" type="button" onclick="askGemini()">Send</button>
+      </div>
     </div>
-    <input id="gemPrompt" type="text" placeholder="Ask Gemini to improve website, write Hindi script, or generate YouTube tags..." onkeydown="if(event.key==='Enter') askGemini();" />
-    <button class="primary" style="width:auto;" onclick="askGemini()">Ask Gemini</button>
-    <div id="gemOut" class="cmd-box hidden"></div>
   </div>
 
-  <div class="card">
-    <h3>Active Real Antigravity Agents (14 Total: 13 Local + 1 Partner)</h3>
-    <table>
-      <thead><tr><th>Agent Name / Role</th><th>Real Agent ID</th><th>Assigned Parts</th><th>Status</th></tr></thead>
-      <tbody>
-        <tr><td><strong>Agent A (Lead Coordinator)</strong></td><td><code>1ef4f916-7642-4e61-af3e-10b97ba0ee84</code></td><td>Part 1 (Uploaded) &amp; Part 2</td><td><span class="tag run">RENDERING PART 2</span></td></tr>
-        <tr><td><strong>Partner Agent (Other Account)</strong></td><td><code>Drive Sync</code></td><td>Part 5 (Uploaded) &amp; Part 6</td><td><span class="tag done">PART 5 UPLOADED</span></td></tr>
-        <tr><td><strong>Builder &amp; Anti-Repeat Engineer</strong></td><td><code>41df7ea86904af6390340193ec053b83</code></td><td>Builder Upgrade</td><td><span class="tag done">COMPLETED</span></td></tr>
-        <tr><td><strong>Hindi Voice-Sync Auditor</strong></td><td><code>4dffa37b58ea67d3bc1fa206b6539031</code></td><td>Lines 1–60 Whisper Patch</td><td><span class="tag done">COMPLETED</span></td></tr>
-        <tr><td><strong>Parts 3 &amp; 4 Specialist</strong></td><td><code>eceb2fe92280103c0894203e509030e9</code></td><td>Part 3 &amp; Part 4</td><td><span class="tag done">BUILT &amp; VERIFIED</span></td></tr>
-        <tr><td><strong>Parts 7 &amp; 8 Specialist</strong></td><td><code>01dcc460dbf696164050854041dad9bf</code></td><td>Part 7 &amp; Part 8</td><td><span class="tag done">BUILT &amp; VERIFIED</span></td></tr>
-        <tr><td><strong>Parts 9 &amp; 10 Specialist</strong></td><td><code>bcb71de54c9f8146545a15525c6352c4</code></td><td>Part 9 &amp; Part 10</td><td><span class="tag done">BUILT &amp; VERIFIED</span></td></tr>
-        <tr><td><strong>Parts 11 &amp; 12 Specialist</strong></td><td><code>b4f0fcf8de9f1c1c5f3d7ee6b4251691</code></td><td>Part 11 &amp; Part 12</td><td><span class="tag done">BUILT &amp; VERIFIED</span></td></tr>
-        <tr><td><strong>Parts 13 &amp; 14 Specialist</strong></td><td><code>fa9b96dbaff7a64838ffebb585c9913d</code></td><td>Part 13 &amp; Part 14</td><td><span class="tag done">BUILT &amp; VERIFIED</span></td></tr>
-        <tr><td><strong>Parts 15 &amp; 16 Specialist</strong></td><td><code>7e9edcd25bd1c993ad3154c5f2c7e552</code></td><td>Part 15 &amp; Part 16</td><td><span class="tag done">BUILT &amp; VERIFIED</span></td></tr>
-        <tr><td><strong>Parts 17 &amp; 18 Specialist</strong></td><td><code>59070a81873bc059c036ac4a0559d109</code></td><td>Part 17 &amp; Part 18</td><td><span class="tag done">BUILT &amp; VERIFIED</span></td></tr>
-        <tr><td><strong>Parts 19 &amp; 20 Specialist</strong></td><td><code>de07c62e403d2d38e270bfd887f73296</code></td><td>Part 19 &amp; Part 20</td><td><span class="tag done">BUILT &amp; VERIFIED</span></td></tr>
-        <tr><td><strong>Parts 21 &amp; 22 Specialist</strong></td><td><code>f0568b278f7e6bb8043c5bc6df004276</code></td><td>Part 21 &amp; Part 22</td><td><span class="tag done">BUILT &amp; VERIFIED</span></td></tr>
-        <tr><td><strong>Parts 23 &amp; 24 Specialist</strong></td><td><code>35cca5414c27222643737aedb9ae0ed2</code></td><td>Part 23 &amp; Part 24</td><td><span class="tag done">BUILT &amp; VERIFIED</span></td></tr>
-        <tr><td><strong>Parts 25 &amp; 26 Specialist</strong></td><td><code>d2fc7498cff9ea7ebee18502cb196f2a</code></td><td>Part 25 &amp; Part 26</td><td><span class="tag done">BUILT &amp; VERIFIED</span></td></tr>
-        <tr><td><strong>Parts 27–29 Finale Specialist</strong></td><td><code>521b3f5121eabae97974548d217b2df1</code></td><td>Part 27, Part 28 &amp; Part 29</td><td><span class="tag done">BUILT &amp; VERIFIED</span></td></tr>
-      </tbody>
-    </table>
+  <div id="paneAgents" class="hidden">
+    <div class="card">
+      <h3>YouTube Content Studio (Parts 1–29)</h3>
+      <select id="partSel" onchange="genYT()"></select>
+      <div class="cmd-box" id="ytOut"></div>
+      <button class="primary" style="margin-top:8px;" onclick="navigator.clipboard.writeText(document.getElementById('ytOut').innerText); this.innerText='Copied!'; setTimeout(()=>this.innerText='Copy Metadata', 1500);">Copy Metadata</button>
+    </div>
+    <div class="card">
+      <h3>Active Antigravity Agents (14 Total)</h3>
+      <table>
+        <thead><tr><th>Agent</th><th>Parts</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Agent A (Lead)</strong></td><td>Part 1–2 (Uploaded), Part 3</td><td><span class="tag run">RENDERING PART 3</span></td></tr>
+          <tr><td><strong>Partner Agent</strong></td><td>Part 5 (Uploaded), Part 6</td><td><span class="tag done">PART 5 UPLOADED</span></td></tr>
+          <tr><td><strong>12 Local Subagents</strong></td><td>Parts 3–4, 7–29</td><td><span class="tag done">BUILT &amp; VERIFIED</span></td></tr>
+        </tbody>
+      </table>
+    </div>
   </div>
 </div>
 
 <script>
-// Pure-JS SHA-256 (works offline, in file://, and in sandboxed iframes without crypto.subtle)
 function sha256(ascii) {
   function rightRotate(value, amount) { return (value >>> amount) | (value << (32 - amount)); }
   var mathPow = Math.pow, maxWord = mathPow(2, 32), lengthProperty = 'length';
@@ -174,45 +178,73 @@ function sha256(ascii) {
   }
   return result;
 }
-
-const DEFAULT_HASH = "7eebee3cf1824cae81ce0ec26827aeaa1d552dfe4a5e561dddd3118dda5aacbf";
-const RECOVERY_HASH = "95a29c140e6a3228ef1f4a562c0b7a78e67e3801b1cbcb77f70b8e578be3e906";
-function getTargetHash() {
-  try { return localStorage.getItem("arun_hub_hash") || DEFAULT_HASH; } catch(e) { return DEFAULT_HASH; }
-}
-function toggleEye() {
-  const inp = document.getElementById("pwInput");
-  inp.type = inp.type === "password" ? "text" : "password";
-}
-function showReset() {
-  document.getElementById("loginView").classList.add("hidden");
-  document.getElementById("resetView").classList.remove("hidden");
-  document.getElementById("err").innerText = "";
-}
-function hideReset() {
-  document.getElementById("resetView").classList.add("hidden");
-  document.getElementById("loginView").classList.remove("hidden");
-  document.getElementById("err").innerText = "";
-}
+const DEFAULT_HASH = "e64516397592c3e9a37054fc4bb4fa7e72ef4f7c14802a90606b893d7209f654";
+function getTargetHash() { try { return localStorage.getItem("arun_hub_hash") || DEFAULT_HASH; } catch(e) { return DEFAULT_HASH; } }
+function toggleEye() { const i = document.getElementById("pwInput"); i.type = i.type === "password" ? "text" : "password"; }
+function showReset() { document.getElementById("loginView").classList.add("hidden"); document.getElementById("resetView").classList.remove("hidden"); }
+function hideReset() { document.getElementById("resetView").classList.add("hidden"); document.getElementById("loginView").classList.remove("hidden"); }
 function doReset() {
-  const rec = document.getElementById("recInput").value.trim();
+  if (document.getElementById("recInput").value.trim() !== "ARUN-3D-ADMIN") { document.getElementById("err").innerText = "Wrong recovery code."; return; }
   const np = document.getElementById("newPwInput").value.trim();
-  if (rec !== "ARUN-3D-ADMIN") { document.getElementById("err").innerText = "Wrong recovery code."; return; }
-  if (!np) { document.getElementById("err").innerText = "Enter a new password."; return; }
+  if (!np) return;
   try { localStorage.setItem("arun_hub_hash", sha256(np)); } catch(e) {}
   document.getElementById("err").style.color = "#3ddc97";
-  document.getElementById("err").innerText = "Password updated! Please log in.";
+  document.getElementById("err").innerText = "Password updated!";
   hideReset();
 }
 function unlock() {
-  const val = document.getElementById("pwInput").value.trim();
-  if (sha256(val) === getTargetHash()) {
+  if (sha256(document.getElementById("pwInput").value.trim()) === getTargetHash()) {
     document.getElementById("lockScreen").classList.add("hidden");
     document.getElementById("mainApp").classList.remove("hidden");
     initYT();
   } else {
     document.getElementById("err").style.color = "#ff6b6b";
-    document.getElementById("err").innerText = "Wrong password. Try again or click Forgot Password.";
+    document.getElementById("err").innerText = "Wrong password.";
+  }
+}
+function switchTab(t) {
+  document.getElementById("tabGem").classList.toggle("active", t === "gem");
+  document.getElementById("tabAgents").classList.toggle("active", t === "agents");
+  document.getElementById("paneGem").classList.toggle("hidden", t !== "gem");
+  document.getElementById("paneAgents").classList.toggle("hidden", t !== "agents");
+}
+function addMsg(role, txt) {
+  const log = document.getElementById("chatLog");
+  const d = document.createElement("div");
+  d.className = "msg " + role;
+  d.innerText = txt;
+  log.appendChild(d);
+  log.scrollTop = log.scrollHeight;
+  return d;
+}
+function saveGemKey() {
+  const k = document.getElementById("gemKey").value.trim();
+  if (!k) return;
+  try { localStorage.setItem("arun_gemini_key", k); } catch(e) {}
+  addMsg("bot", "Gemini API Key browser mein save ho gayi hai! Ab kuch bhi poochhein.");
+}
+function quickAsk(t) { document.getElementById("gemPrompt").value = t; askGemini(); }
+async function askGemini() {
+  let key = document.getElementById("gemKey").value.trim();
+  if (!key) { try { key = localStorage.getItem("arun_gemini_key") || ""; } catch(e) {} }
+  const inp = document.getElementById("gemPrompt");
+  const prompt = inp.value.trim();
+  if (!prompt) return;
+  addMsg("user", prompt);
+  inp.value = "";
+  if (!key) { addMsg("bot", "Pehle upar apni Gemini API Key paste karke Save dabayein."); return; }
+  const botDiv = addMsg("bot", "Thinking...");
+  const model = document.getElementById("gemModel").value;
+  try {
+    const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(key)}`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }] })
+    });
+    const data = await res.json();
+    botDiv.innerText = data?.candidates?.[0]?.content?.parts?.[0]?.text || JSON.stringify(data, null, 2);
+  } catch (err) {
+    botDiv.innerText = "Error: " + err.message;
   }
 }
 function initYT() {
@@ -221,53 +253,14 @@ function initYT() {
   for (let i = 1; i <= 29; i++) {
     const o = document.createElement("option");
     o.value = i;
-    o.text = `Part ${String(i).padStart(2, '0')} — What If Your House Had an Extra Floor? (Hindi 3D Short)`;
+    o.text = `Part ${String(i).padStart(2, '0')} — Extra Floor (Hindi 3D Short)`;
     sel.appendChild(o);
   }
   genYT();
 }
 function genYT() {
   const p = document.getElementById("partSel").value || 1;
-  document.getElementById("ytOut").innerText =
-`TITLE:
-Ek Raat Mein Ghar Mein Naya Floor Ban Gaya?! 😱 (Part ${p}) #shorts #hindikahani
-
-DESCRIPTION:
-Agar subah uthte hi aapke ghar mein ek rahasyamayi naya floor aa jaye toh kya hoga? Dekhiye Part ${p} is viral 3D Cartoon Story ka! Agle part ke liye Subscribe karein!
-#3dcartoon #hindistory #whatif #youtubeshorts #viralshorts #animation
-
-GOOGLE FLOW THUMBNAIL PROMPT (9:16):
-Pixar-inspired sunny 3D diorama room with a shocked 2D ink-outlined boy (spiky orange hair, yellow raincoat, teal scarf, freckles, thick dark indigo outlines) staring at a glowing floating "FL ${p}" floor plaque, dramatic lighting, vibrant colors, no text clutter.`;
-}
-function saveGemKey() {
-  const k = document.getElementById("gemKey").value.trim();
-  if (!k) return;
-  try { localStorage.setItem("arun_gemini_key", k); } catch(e) {}
-  const out = document.getElementById("gemOut");
-  out.classList.remove("hidden");
-  out.innerText = "Gemini API Key saved locally in your browser (never sent to GitHub or chat).";
-}
-async function askGemini() {
-  let key = document.getElementById("gemKey").value.trim();
-  if (!key) { try { key = localStorage.getItem("arun_gemini_key") || ""; } catch(e) {} }
-  const prompt = document.getElementById("gemPrompt").value.trim();
-  const out = document.getElementById("gemOut");
-  out.classList.remove("hidden");
-  if (!key) { out.innerText = "Please paste your Gemini API Key and click Save Key first."; return; }
-  if (!prompt) { out.innerText = "Please enter a question or instruction for Gemini."; return; }
-  out.innerText = "Thinking...";
-  try {
-    const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(key)}`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }] })
-    });
-    const data = await res.json();
-    const reply = data?.candidates?.[0]?.content?.parts?.[0]?.text || JSON.stringify(data, null, 2);
-    out.innerText = reply;
-  } catch (err) {
-    out.innerText = "Error calling Gemini API: " + err.message;
-  }
+  document.getElementById("ytOut").innerText = `TITLE:\nEk Raat Mein Ghar Mein Naya Floor Ban Gaya?! 😱 (Part ${p}) #shorts #hindikahani\n\nTHUMBNAIL PROMPT:\nPixar-inspired sunny 3D diorama room, shocked 2D ink-outlined boy (spiky orange hair, yellow raincoat, teal scarf, freckles) staring at glowing "FL ${p}" plaque.`;
 }
 </script>
 </body>
