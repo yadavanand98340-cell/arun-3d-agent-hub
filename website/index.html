@@ -254,20 +254,36 @@ async function askGemini() {
   if (!prompt) return;
   addMsg("user", prompt);
   inp.value = "";
-  if (!key) { addMsg("bot", "Pehle upar apni Gemini API Key paste karke Save dabayein."); return; }
-  const botDiv = addMsg("bot", "Thinking...");
-  const model = document.getElementById("gemModel").value;
-  try {
-    const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(key)}`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }] })
-    });
-    const data = await res.json();
-    botDiv.innerText = data?.candidates?.[0]?.content?.parts?.[0]?.text || JSON.stringify(data, null, 2);
-  } catch (err) {
-    botDiv.innerText = "Error: " + err.message;
+  if (!key) { addMsg("bot", "Pehle upar apni Gemini API Key (AIza...) paste karke Save dabayein."); return; }
+  if (!key.startsWith("AIza")) {
+    addMsg("bot", "Error: Yeh valid Gemini API Key nahi hai (Gemini keys 'AIza...' se shuru hoti hain, 'AQ...' token yahan kaam nahi karega). Google AI Studio (aistudio.google.com/apikey) se free 'AIza...' key banakar Save karein.");
+    return;
   }
+  const botDiv = addMsg("bot", "Thinking...");
+  const selected = document.getElementById("gemModel").value;
+  const models = [selected, "gemini-2.5-flash", "gemini-2.0-flash"].filter((v, i, a) => a.indexOf(v) === i);
+  for (const model of models) {
+    try {
+      const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(key)}`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }] })
+      });
+      const data = await res.json();
+      if (res.ok && data?.candidates?.[0]?.content?.parts?.[0]?.text) {
+        botDiv.innerText = data.candidates[0].content.parts[0].text;
+        return;
+      }
+      if (res.status === 400 || res.status === 403) {
+        botDiv.innerText = "API Key Error: " + (data?.error?.message || "Invalid or restricted Gemini API key.");
+        return;
+      }
+    } catch (err) {
+      botDiv.innerText = "Network Error: " + err.message;
+      return;
+    }
+  }
+  botDiv.innerText = "Error: Koi bhi Gemini model respond nahi kar raha. Apni API key quota check karein.";
 }
 function initYT() {
   const sel = document.getElementById("partSel");
