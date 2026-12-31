@@ -163,7 +163,7 @@ function sha256(ascii) {
   return result;
 }
 
-const DEFAULT_HASH = "34184fe31db42dadc642c0dda51b0e39220068565d9aaa3e2d5e0ae8aacdbd0f";
+const DEFAULT_HASH = "7eebee3cf1824cae81ce0ec26827aeaa1d552dfe4a5e561dddd3118dda5aacbf";
 const RECOVERY_HASH = "95a29c140e6a3228ef1f4a562c0b7a78e67e3801b1cbcb77f70b8e578be3e906";
 function getTargetHash() {
   try { return localStorage.getItem("arun_hub_hash") || DEFAULT_HASH; } catch(e) { return DEFAULT_HASH; }
