@@ -1,0 +1,21 @@
+{
+  "admin": "ARUN YADAV",
+  "require_approval": true,
+  "agents": [
+    {
+      "agent_id": "1ef4f916-7642-4e61-af3e-10b97ba0ee84",
+      "role": "Lead Coordinator (Agent A)",
+      "status": "APPROVED",
+      "assigned_parts": [1, 2],
+      "drive_access": true
+    },
+    {
+      "agent_id": "partner-drive-account",
+      "role": "Partner Agent (Other Account)",
+      "status": "APPROVED",
+      "assigned_parts": [5, 6],
+      "drive_access": false
+    }
+  ],
+  "pending_requests": []
+}
