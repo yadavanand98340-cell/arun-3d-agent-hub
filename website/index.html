@@ -82,8 +82,9 @@
   </div>
 
   <div class="tabs">
-    <div id="tabGem" class="tab active" onclick="switchTab('gem')">Gemini Chat (Mobile Style)</div>
-    <div id="tabAgents" class="tab" onclick="switchTab('agents')">Agents &amp; YouTube Studio</div>
+    <div id="tabGem" class="tab active" onclick="switchTab('gem')">Gemini Chat</div>
+    <div id="tabAgents" class="tab" onclick="switchTab('agents')">Agents &amp; YouTube</div>
+    <div id="tabRooms" class="tab" onclick="switchTab('rooms')">Isolated Sandboxes</div>
   </div>
 
   <div id="paneGem">
@@ -119,15 +120,35 @@
       <button class="primary" style="margin-top:8px;" onclick="navigator.clipboard.writeText(document.getElementById('ytOut').innerText); this.innerText='Copied!'; setTimeout(()=>this.innerText='Copy Metadata', 1500);">Copy Metadata</button>
     </div>
     <div class="card">
-      <h3>Active Antigravity Agents (14 Total)</h3>
+      <h3>Active Antigravity Agents (16 Real Agents)</h3>
       <table>
         <thead><tr><th>Agent</th><th>Parts</th><th>Status</th></tr></thead>
         <tbody>
-          <tr><td><strong>Agent A (Lead)</strong></td><td>Part 1–2 (Uploaded), Part 3</td><td><span class="tag run">RENDERING PART 3</span></td></tr>
+          <tr><td><strong>Agent A (Lead)</strong></td><td>Parts 1–3 (Uploaded), Part 4</td><td><span class="tag run">RENDERING PART 4</span></td></tr>
           <tr><td><strong>Partner Agent</strong></td><td>Part 5 (Uploaded), Part 6</td><td><span class="tag done">PART 5 UPLOADED</span></td></tr>
-          <tr><td><strong>12 Local Subagents</strong></td><td>Parts 3–4, 7–29</td><td><span class="tag done">BUILT &amp; VERIFIED</span></td></tr>
+          <tr><td><strong>14 Local Subagents</strong></td><td>Parts 3–4, 7–29</td><td><span class="tag done">BUILT &amp; VERIFIED</span></td></tr>
         </tbody>
       </table>
+    </div>
+  </div>
+
+  <div id="paneRooms" class="hidden">
+    <div class="card">
+      <h3>Google-Style Isolated Agent Rooms (Zero Drive / Zero Secret Access)</h3>
+      <p class="muted">Har agent ko sirf uska apna isolated room milta hai — koi Drive access nahi, koi password access nahi:</p>
+      <table>
+        <thead><tr><th>Room / Sandbox</th><th>Isolation Rule</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td><code>part_01/ .. part_04/</code></td><td>Agent A Local Sandbox</td><td><span class="tag run">ACTIVE</span></td></tr>
+          <tr><td><code>part_07/ .. part_29/</code></td><td>Subagent Isolated Rooms (Drive: OFF)</td><td><span class="tag done">VERIFIED</span></td></tr>
+          <tr><td><code>projects/&lt;new&gt;/</code></td><td>Universal Multi-Project Room</td><td><span class="tag done">READY</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="card">
+      <h3>1-Click Agent Room Invite (Paste in Any Antigravity Chat)</h3>
+      <div class="cmd-box" id="roomInvite">ARUN-3D-ADMIN INVITE: GitHub repo https://github.com/yadavanand98340-cell/arun-3d-agent-hub clone karo. hub/SECURITY_GUIDE.md aur hub/AGENT_HUB_LIVE.md read karo. hub/approve_agent.py request &lt;YOUR_AGENT_ID&gt; "&lt;YOUR_ROLE&gt;" run karke approval lo, aur apne isolated room mein agle 2 unclaimed parts par kaam shuru karo.</div>
+      <button class="primary" style="margin-top:8px;" onclick="navigator.clipboard.writeText(document.getElementById('roomInvite').innerText); this.innerText='Copied!'; setTimeout(()=>this.innerText='Copy Agent Room Invite', 1500);">Copy Agent Room Invite</button>
     </div>
   </div>
 </div>
